@@ -4,6 +4,15 @@ Decision intelligence for Florida advanced air mobility (AAM) planning. AeroCivi
 
 > Status: hackathon prototype for the Florida Polytechnic "Cleared for Takeoff: AI for Florida's Skies" hackathon. Simulated results are not measurements, approvals or validated operations. On December 2, 2026, all four live Gemini planner calls succeeded through Vertex AI and LangGraph. Full public end-to-end live verification remains pending (see [Limitations](#limitations)).
 
+**Public demo:** https://aerocivic-lab-uzlh6i2r3q-uc.a.run.app (Google Cloud Run, one instance). Capability status: the deterministic engines, simulations and the Judge Demo Library are live there. Guarded live Gemini mode is configured (daily budget $1.00, 150 requests per day, 10 per visitor per day, kill switch), but a model-written answer on the public site has not yet been verified end to end. Every answer labels whether the tool choice was made by Gemini or by the deterministic planner, and whether the summary was model-written. The regulatory evidence corpus is not bundled in the public deployment, so regulatory questions return an explicit evidence-unavailable gap and never invented citations.
+
+## Try it in two minutes
+1. Open the public demo and press **Judge demo library** (bottom left).
+2. Run **ST01 Baseline feasibility** (SunTrax): pads bind at about 1.14 aircraft/h against about 13.3 arriving; 0 of 90 simulated runs meet the delay rule (18 conditions x 5 seeds, one configuration). Then **ST02** (grid power 0.9 to 0.6 MW) and **FP06** (when does air match the shuttle?).
+3. Change an input and press **Reset to default**. Missions marked PROPOSED have no result by design.
+4. Open the Ask panel, ask about SunTrax, and expand **Advanced** to see the recorded steps (node, tool, duration, hashes, whether a model was used).
+Nine missions execute offline and deterministically with no AI model: ST01, ST02, ST03, ST05, ST08, ST09, FP01, FP02, FP06 (`experimental/examples/judge_demo/`).
+
 ## Use cases
 - **SunTrax (Polk County):** a conceptual vertiport near the FDOT SunTrax test facility. Where do pads, chargers and power limit throughput? What evidence (e.g. Polk County regulatory documents) is missing? Which experiments would settle it?
 - **Florida Poly affordability:** a secondary scenario on rider affordability for AAM trips (Explore workspace).
@@ -46,7 +55,10 @@ Live AI (optional, billable): see `docs/CLOUD_RECOVERY.md`, `docs/RELEASE_READIN
 - No Polk County regulatory documents are captured.
 - No experiment has been run or approved; nothing here claims regulatory approval, operational readiness or validation.
 - Live Gemini planner smoke testing succeeded on December 2, 2026 (4/4 calls). The investigation identified an evidence coverage gap. Earlier HTTP 403 failures were provider billing-eligibility errors.
-- Public deployment: not yet available.
+- The SunTrax scenario is a reconstructed fixture (1 pad, 2 chargers, 350 kW, 250 kWh, 10 min turnaround, 4.5 min arrival interval, 0.9 MW), not SunTrax telemetry. The throughput bounds are closed-form necessary conditions; the 90 runs are one configuration across 18 conditions and 5 seeds.
+- Florida Poly fares are synthetic; air-taxi and cab journey times are labelled assumptions.
+- The public deployment does not include the evidence corpus (`results/passages.jsonl`); regulatory answers there report an evidence gap.
+- Public live Gemini mode is configured and budget-capped; end-to-end public verification of a model-written answer is pending. Live mode may use up to three Gemini tool-choice steps plus one synthesis call per question.
 
 ## License and attribution
 Apache-2.0, see `LICENSE`. Authors and third-party material: see `NOTICE`. Source documents belong to their publishers. Code was written with AI assistance (Claude by Anthropic); runtime AI is Gemini on Vertex AI, limited to mission interpretation, tool choice and validated synthesis.
