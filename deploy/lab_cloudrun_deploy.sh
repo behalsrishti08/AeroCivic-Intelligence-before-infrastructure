@@ -24,10 +24,12 @@ fi
 # LIVE=yes: the six-workspace product runs with the SAME guarded Vertex analyzer as the production service (ledger, daily USD cap, per-visitor limits, circuit breaker, kill switch AEROCIVIC_LIVE=0).
 #   Needs the production prerequisites (cloudrun_deploy.sh): roles/aiplatform.user on the runtime account, secret aerocivic-salt. Deploying creates NO model call; calls happen only when a visitor asks.
 run gcloud builds submit --config deploy/cloudbuild_lab.yaml --substitutions "_IMAGE=${IMAGE}" .
-# Canary: deploy with no traffic under a tag, check health, then shift traffic. The previous revision stays available for rollback.
-run gcloud run deploy "$SERVICE" --image "$IMAGE" --region "$REGION" --service-account "$SA" ${PUBLIC_FLAG} \
-  --no-traffic --tag canary --max-instances "$MAX_INSTANCES" --min-instances "$MIN_INSTANCES" --concurrency 16 --cpu 2 --memory 1Gi --timeout 120 \
-  --set-env-vars "LAB_STORE=gcs:${BUCKET}/lab,LAB_PUBLIC=1,LAB_ALLOWED_HOSTS=.run.app,LAB_GEO_PER_MIN=60,LAB_STRESS_PER_MIN=6,STRESS_CONCURRENCY=2,LAB_MAX_INV_PER_VISITOR=20,LAB_LOG=json${LIVE_ENV}" ${LIVE_SECRETS} \
+# First deployment: Cloud Run cannot create a service with --no-traffic, so the first revision takes 100% of traffic immediately.
+# Later deployments: canary (no traffic under a tag), check health, then shift traffic. The previous revision stays available for rollback.
+CANARY_FLAGS=""; if gcloud run services describe "$SERVICE" --region "$REGION" >/dev/null 2>&1; then CANARY_FLAGS="--no-traffic --tag canary"; fi
+run gcloud run deploy "$SERVICE" --image "$IMAGE" --region "$REGION" --service-account "$SA" ${PUBLIC_FLAG} ${CANARY_FLAGS} \
+  --max-instances "$MAX_INSTANCES" --min-instances "$MIN_INSTANCES" --concurrency 16 --cpu 2 --memory 1Gi --timeout 120 \
+  --set-env-vars "LAB_STORE=gcs:${BUCKET}/lab,LAB_PUBLIC=1,LAB_ALLOWED_HOSTS=.run.app,LAB_GEO_PER_MIN=60,LAB_STRESS_PER_MIN=30,STRESS_MAX_SECONDS=60,STRESS_CONCURRENCY=2,LAB_MAX_INV_PER_VISITOR=20,LAB_LOG=json${LIVE_ENV}" ${LIVE_SECRETS} \
   --startup-probe httpGet.path=/healthz,periodSeconds=5,failureThreshold=12 --liveness-probe httpGet.path=/healthz,periodSeconds=30
 cat <<'NEXT'
 

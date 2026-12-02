@@ -1,6 +1,7 @@
 """Answer-first summary for Ask AeroCivic (bug e5-e9): what was computed, what it implies, what inputs are missing, what regulatory text is missing, and
 whether a model was involved — four separate states, never folded into one 'evidence gap'. Built only from results already in the answer; adds no facts."""
 from __future__ import annotations
+from pathlib import Path
 
 PAD_NOTE = ("In this simulation an aircraft charges while it occupies a pad, and the pad stays occupied for the charge plus the turnaround. "
             "So no more aircraft can charge at once than there are pads. Separate off-pad charging positions are not modelled (the simulator is frozen; changing this needs an owner decision).")
@@ -16,6 +17,8 @@ def _rate(v):
     return f"{v[0]} of {v[1]}" if isinstance(v, (list, tuple)) and len(v) >= 2 else "n/a"
 
 def _regulatory(out):
+    if not (Path(__file__).resolve().parents[2] / "results" / "passages.jsonl").is_file():   # optional corpus not installed (sanitized release)
+        return dict(state="evidence_unavailable", text="The regulatory evidence corpus is not installed in this deployment, so no captured regulatory text can be searched or cited and no local requirement is reported. This is a limitation of the deployment, not a finding about any place. The calculations are unaffected.")
     inv = out.get("investigation") or {}; gaps = inv.get("gaps") or out.get("gaps") or []; codes = {g.get("code") for g in gaps}
     if codes & {"jurisdiction_not_covered", "no_documents_captured", "coverage_not_captured"} or out.get("status") == "evidence_gap" and not inv:
         j = (out.get("scenario") or {}).get("jurisdiction") or next((g.get("jurisdiction") for g in gaps if g.get("jurisdiction")), None)

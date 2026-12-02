@@ -28,7 +28,10 @@ class State:
         self.bundle = json.loads(self.bundle_path.read_text(encoding="utf-8"))
         b = self.bundle
         self.juris = json.loads((self.root / b["sources"]["juris"]["path"]).read_text(encoding="utf-8"))
-        self.passages = [json.loads(l) for l in (self.root / b["sources"]["passages"]["path"]).read_text(encoding="utf-8").splitlines() if l.strip()]
+        pp = self.root / b["sources"]["passages"]["path"]
+        # The evidence corpus is optional at start-up (the sanitized public release does not redistribute it). Missing means "evidence unavailable", never an empty finding.
+        self.corpus_available = pp.is_file()
+        self.passages = [json.loads(l) for l in pp.read_text(encoding="utf-8").splitlines() if l.strip()] if self.corpus_available else []
         self.page = {(p["doc_id"], int(p["page"])): p["text"] for p in self.passages}
         self.pdfs = {d["doc_id"]: d["pdf_path"] for d in b["knowledge_base"]["documents"] if d.get("pdf_path")}
         self.known_j = {j["name"] for j in b["jurisdictions"]}
@@ -43,6 +46,8 @@ class State:
         return list((self.juris.get(jurisdiction) or {}).get("documents") or [])
 
     def search(self, q, jurisdiction, k=5):
+        if not self.corpus_available:
+            return dict(state="evidence_unavailable", results=[], message="The evidence corpus is not installed in this deployment, so no captured regulatory text can be searched or cited. This is a limitation of the deployment, not a finding about any jurisdiction.")
         docs = set(self.docs_for(jurisdiction))
         if not docs:
             return dict(state="no_documents_captured", results=[], message=f"No documents have been captured for {jurisdiction}, so there is no evidence to search. This is a gap in the knowledge base, not a finding about the jurisdiction.")
