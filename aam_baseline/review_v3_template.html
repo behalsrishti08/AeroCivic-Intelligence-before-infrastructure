@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AAM Planning Evidence Review v3</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--ink:#16202a;--mut:#5b6773;--line:#d9dee4;--ok:#1b7f4b;--warn:#a15c00;--bad:#b3261e;--info:#1f5fa8;--acc:#17324d}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--acc);color:#fff;padding:12px 18px}header h1{margin:0;font-size:17px}header p{margin:2px 0 0;font-size:12px;opacity:.85}
+.banner{padding:8px 18px;font-size:12.5px;border-bottom:1px solid var(--line)}.banner.warn{background:#fff4e0;color:#6b3f00}.banner.fix{background:#fde7e7;color:#7a1710;font-weight:600}.banner.mis{background:#fde7e7;color:#7a1710;font-weight:600}.banner.okb{background:#e8f5ec;color:#14633a}
+main{display:grid;grid-template-columns:240px 1fr;min-height:70vh}aside{border-right:1px solid var(--line);background:#fff;padding:10px;overflow:auto;max-height:calc(100vh - 140px)}
+aside select{width:100%;margin-bottom:8px;padding:5px}.q{display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:6px;padding:6px 8px;margin:0 0 5px;cursor:pointer;font:inherit}
+.q.sel{border-color:var(--info);background:#eaf2fb}.q small{color:var(--mut);display:block}
+section.content{padding:14px 18px;overflow:auto}h2{font-size:15px;margin:0 0 4px}.sub{color:var(--mut);margin-bottom:10px}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.col{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;min-width:0}
+.col h3{margin:0 0 2px;font-size:13px}.meta{font-size:11px;color:var(--mut);margin-bottom:6px;word-break:break-all}.chip{display:inline-block;border-radius:10px;padding:1px 8px;font-size:12px;font-weight:600;border:1px solid}
+.l-Found{color:var(--ok);border-color:var(--ok)}.l-Ambiguous{color:var(--warn);border-color:var(--warn)}.l-Needs{color:var(--bad);border-color:var(--bad)}.l-Not{color:var(--info);border-color:var(--info)}.l-none{color:var(--mut);border-color:var(--line)}
+.hit{border-top:1px solid var(--line);padding:6px 0}.hit button,.lnk{background:none;border:0;color:var(--info);cursor:pointer;font:inherit;font-weight:600;padding:0;text-decoration:underline}a.pdf{font-size:11px;margin-left:6px}
+.tag{font-size:11px;border-radius:4px;padding:0 5px;margin-left:4px;background:#eef1f4;color:var(--mut)}.tag.t{background:#fff0d9;color:#7a4a00}.tag.g{background:#e3f4ea;color:#14633a}.tag.r{background:#fde7e7;color:#8a1a14}
+.note{font-size:12px;color:var(--mut);margin:4px 0}.snip{font-size:12px;color:#33414d}.cite{border-left:3px solid var(--ok);padding:2px 8px;margin:6px 0;background:#f2faf5}.cite.rej{border-color:var(--bad);background:#fdf3f2}
+.box{border:1px solid var(--line);border-radius:6px;padding:6px 8px;margin:6px 0;font-size:12px}.box.unv{border-color:var(--warn);background:#fff8ec}.box.nr{border-color:var(--bad);background:#fdf3f2;font-weight:600}.box h4{margin:0 0 3px;font-size:12px}
+table{border-collapse:collapse;width:100%;font-size:12.5px}th,td{border:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}th{background:#eef1f4}td.bad,li.bad{background:#fde7e7;font-weight:600}
+#viewer{position:fixed;right:0;top:0;bottom:0;width:min(560px,92vw);background:#fff;border-left:2px solid var(--acc);box-shadow:-4px 0 14px rgba(0,0,0,.15);display:none;flex-direction:column}
+#viewer.open{display:flex}#viewer header{display:flex;justify-content:space-between;align-items:center}#viewer button{background:#fff;border:0;border-radius:4px;padding:2px 8px;cursor:pointer}
+#vbody{padding:12px 16px;overflow:auto;white-space:pre-wrap;font:12.5px/1.5 ui-monospace,Menlo,Consolas,monospace}mark{background:#ffe58a}mark.c{background:#b8ebc9}mark.r{background:#f6b8b3}
+.docs{margin-top:16px}@media(max-width:1100px){main{grid-template-columns:1fr}.cols{grid-template-columns:1fr 1fr}aside{max-height:none}}
+</style></head><body>
+<header><h1 id="ttl">AAM Planning Evidence Review v3</h1><p>Locate and cite zoning provisions. Shows evidence and its validation status; makes no legal compliance determination. A human planner decides.</p></header>
+<div id="fix" class="banner fix" style="display:none">SYNTHETIC FIXTURE - NOT RESULTS. This page was built from made-up data to test the interface.</div>
+<div class="banner warn" id="goldwarn">No human gold labels exist yet. Every label below is an unverified system output, not a verified answer. Table pages must be read in the original PDF.</div>
+<div id="cfgbanner"></div>
+<main><aside><select id="jf"></select><div id="qs"></div><p class="note"><button class="lnk" id="cfgbtn">Run configuration</button></p></aside><section class="content" id="content"></section></main>
+<div id="viewer"><header><span id="vt"></span><button id="vc">Close</button></header><div id="vleg" class="note" style="padding:4px 16px"></div><div id="vbody"></div></div>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+__SCRIPT__
+</script></body></html>

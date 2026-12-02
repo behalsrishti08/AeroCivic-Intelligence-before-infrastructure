@@ -1,0 +1,571 @@
+{
+ "id": "dataset-inventory",
+ "read_on": "2026-11-28",
+ "note": "Verification status says exactly what was checked. 'not_researched' means no page was read this session. Nothing here is a statement that a dataset is suitable for planning decisions.",
+ "datasets": [
+  {
+   "id": "fdot_aadt",
+   "domain": "Transportation",
+   "name": "FDOT Annual Average Daily Traffic (SECTADT)",
+   "publisher": "Florida DOT",
+   "url": "(ArcGIS service recorded in lab/geo.py)",
+   "method": "ArcGIS REST query, layer 0, spatial filter",
+   "licence_reuse": "No licence or access text found on the service page",
+   "coverage": "Florida state roads",
+   "publication_update": "Service data last edited 2026-11-23 (service metadata)",
+   "attributes": "YEAR_, ROADWAY, DESC_FRM, DESC_TO, AADT, COUNTY, K/D/T factors",
+   "limitations": "Counts on state roads only; a traffic count is not a capacity or congestion finding",
+   "feasibility_cost": "Integrated; no cost",
+   "user_problem": "Is there a road with counted traffic near the site?",
+   "stakeholders": [
+    "FDOT",
+    "local government"
+   ],
+   "verification_status": "verified_metadata_and_live_query",
+   "integrated": true,
+   "missing": []
+  },
+  {
+   "id": "faa_dof",
+   "domain": "Aviation",
+   "name": "FAA Digital Obstacle File (DOF)",
+   "publisher": "FAA Aeronautical Information Services",
+   "url": "https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dailydof/",
+   "method": "User downloads the zip; local fixed-width parser (lab/dof.py)",
+   "licence_reuse": "No DOF-specific terms read",
+   "coverage": "US; 56-day cycle (DOF_261122 listed, released 2026-11-24)",
+   "publication_update": "56-day cycle",
+   "attributes": "127-character fixed-width record per DOF ReadMe (05-21-2026)",
+   "limitations": "Parser validated only on a synthetic fixture; no real file yet; obstacles are not a clearance finding",
+   "feasibility_cost": "Parser done; needs user to place file; no cost",
+   "user_problem": "Are known obstacles near the pads?",
+   "stakeholders": [
+    "FAA",
+    "local government"
+   ],
+   "verification_status": "format_verified_parser_tested_on_fixture",
+   "integrated": true,
+   "missing": [
+    "real DOF file"
+   ]
+  },
+  {
+   "id": "polk_pa",
+   "domain": "Land development",
+   "name": "Polk County Property Appraiser parcel data",
+   "publisher": "Polk County Property Appraiser",
+   "url": "https://www.polkpa.org/",
+   "method": "Shapefiles/text said to be updated daily",
+   "licence_reuse": "Redistribution terms not read",
+   "coverage": "Polk County",
+   "publication_update": "Daily (per site)",
+   "attributes": "parcel geometry; ownership fields exist and must NOT be collected",
+   "limitations": "Terms unread; ownership data would be unnecessary personal information",
+   "feasibility_cost": "Blocked on terms review",
+   "user_problem": "Parcel size and boundary at site",
+   "stakeholders": [
+    "local government",
+    "developer"
+   ],
+   "verification_status": "researched_terms_unread",
+   "integrated": false,
+   "missing": [
+    "terms",
+    "a parcel-only (no owner) extract"
+   ]
+  },
+  {
+   "id": "polk_zoning_flu",
+   "domain": "Land development",
+   "name": "Polk County / Lakeland zoning and future land use",
+   "publisher": "Polk County; City of Lakeland",
+   "url": "not found",
+   "method": "unknown",
+   "licence_reuse": "unknown",
+   "coverage": "Lakeland, Polk",
+   "publication_update": "unknown",
+   "attributes": "zoning district; future land use",
+   "limitations": "No official Polk zoning or FLU layer was found; the app shows an explicit gap",
+   "feasibility_cost": "Blocked: not found",
+   "user_problem": "Does zoning allow a vertiport?",
+   "stakeholders": [
+    "local government"
+   ],
+   "verification_status": "not_found",
+   "integrated": false,
+   "missing": [
+    "official layer URL"
+   ]
+  },
+  {
+   "id": "orange_flu_zoning",
+   "domain": "Land development",
+   "name": "Orange County FLU and zoning MapServer layers",
+   "publisher": "Orange County, FL",
+   "url": "(layers 21, 51, 82, 83 recorded as candidates)",
+   "method": "ArcGIS MapServer",
+   "licence_reuse": "unread",
+   "coverage": "Orange County, Orlando",
+   "publication_update": "unknown",
+   "attributes": "FLU, zoning",
+   "limitations": "Layer pages could not be fetched from this environment; unverified",
+   "feasibility_cost": "Candidate; verify with probe script on the user's machine",
+   "user_problem": "Zoning and FLU near Orlando",
+   "stakeholders": [
+    "local government"
+   ],
+   "verification_status": "candidate_unverified",
+   "integrated": false,
+   "missing": [
+    "live probe result"
+   ]
+  },
+  {
+   "id": "lakeland_cd",
+   "domain": "Land development",
+   "name": "City of Lakeland community development MapServer",
+   "publisher": "City of Lakeland",
+   "url": "(candidate recorded)",
+   "method": "ArcGIS MapServer",
+   "licence_reuse": "licenseInfo 'Public' (layer list unread)",
+   "coverage": "Lakeland",
+   "publication_update": "unknown",
+   "attributes": "unknown",
+   "limitations": "Layers unread",
+   "feasibility_cost": "Candidate; verify with probe script",
+   "user_problem": "Zoning near Lakeland",
+   "stakeholders": [
+    "local government"
+   ],
+   "verification_status": "candidate_unverified",
+   "integrated": false,
+   "missing": [
+    "layer list"
+   ]
+  },
+  {
+   "id": "lodes",
+   "domain": "Passenger demand",
+   "name": "LEHD Origin-Destination Employment Statistics (LODES v8.4)",
+   "publisher": "US Census Bureau LEHD",
+   "url": "https://lehd.ces.census.gov/data/lodes/LODES8/fl/",
+   "method": "HTTPS download of gzip CSV by state and year (OD, RAC, WAC); census-block level",
+   "licence_reuse": "Terms not read",
+   "coverage": "Florida; years through 2023 (8.4 added 2023, released 2025-12-18 per Census news)",
+   "publication_update": "Annual; tech doc rev 2025-12-03",
+   "attributes": "jobs by home and work census block, with age/earnings/industry bands",
+   "limitations": "Jobs by block are partly synthetic; commuting flows are not air taxi demand",
+   "feasibility_cost": "Feasible: files are free; Florida files are large; needs download by the user (network blocked here)",
+   "user_problem": "Where do people commute between, as a demand indicator?",
+   "stakeholders": [
+    "FDOT",
+    "local government"
+   ],
+   "verification_status": "researched_not_downloaded",
+   "integrated": false,
+   "missing": [
+    "Florida file download",
+    "terms"
+   ]
+  },
+  {
+   "id": "eia_retail",
+   "domain": "Energy",
+   "name": "EIA electricity retail sales and price (API v2)",
+   "publisher": "US Energy Information Administration",
+   "url": "https://www.eia.gov/opendata/",
+   "method": "REST API with a free key (user must register)",
+   "licence_reuse": "API Terms of Service exist ('as is'); reuse terms otherwise unread",
+   "coverage": "State, sector and provider level",
+   "publication_update": "Monthly, quarterly, annual",
+   "attributes": "price (cents/kWh), sales, revenue, customers",
+   "limitations": "EIA says the average retail price is revenue divided by kWh and is not a utility rate or tariff",
+   "feasibility_cost": "Feasible; key required; user to register; no cost",
+   "user_problem": "What does electricity cost, roughly?",
+   "stakeholders": [
+    "utility",
+    "developer"
+   ],
+   "verification_status": "researched_not_integrated",
+   "integrated": false,
+   "missing": [
+    "API key",
+    "reuse terms"
+   ]
+  },
+  {
+   "id": "retail_territories",
+   "domain": "Energy",
+   "name": "Electric retail service territories (HIFLD Open, archived)",
+   "publisher": "DHS HIFLD / ORNL",
+   "url": "https://hifld-geoplatform.hub.arcgis.com/",
+   "method": "ArcGIS FeatureServer (Florida municipal, investor-owned, co-op layers exist) and archived downloads",
+   "licence_reuse": "Metadata states 'distributor assumes no liability'; HIFLD Open was deactivated per the DataLumos archive note; official reuse status unclear",
+   "coverage": "US; Florida layers",
+   "publication_update": "Publication 2024-09-30 (ORNL); archive copy 2025-10-21",
+   "attributes": "utility name, type, counts",
+   "limitations": "Boundaries are approximate; the platform status is uncertain; not a substitute for asking the utility",
+   "feasibility_cost": "Candidate; verify service is live on the user's machine",
+   "user_problem": "Which utility probably serves the site?",
+   "stakeholders": [
+    "utility"
+   ],
+   "verification_status": "candidate_unverified",
+   "integrated": false,
+   "missing": [
+    "live service check",
+    "current official host"
+   ]
+  },
+  {
+   "id": "fgdl",
+   "domain": "Land development",
+   "name": "Florida Geographic Data Library",
+   "publisher": "UF GeoPlan Center with FGDL",
+   "url": "https://fgdl.org/",
+   "method": "Explore Data page (not read)",
+   "licence_reuse": "not stated on the page read",
+   "coverage": "Florida",
+   "publication_update": "unknown",
+   "attributes": "unknown",
+   "limitations": "Home page contained no dataset, access or licence details",
+   "feasibility_cost": "Needs the Explore Data and FAQ pages",
+   "user_problem": "Parcels, land use, wetlands, utilities",
+   "stakeholders": [
+    "local government"
+   ],
+   "verification_status": "researched_page_empty",
+   "integrated": false,
+   "missing": [
+    "dataset list",
+    "terms"
+   ]
+  },
+  {
+   "id": "fema_nfhl",
+   "domain": "Environment",
+   "name": "FEMA National Flood Hazard Layer",
+   "publisher": "FEMA",
+   "url": "(recorded in lab/geo.py)",
+   "method": "ArcGIS REST",
+   "licence_reuse": "documented, unverified",
+   "coverage": "US",
+   "publication_update": "unknown",
+   "attributes": "flood zone",
+   "limitations": "Flood zone is not an approval finding",
+   "feasibility_cost": "Integrated as a registry layer",
+   "user_problem": "Flood exposure",
+   "stakeholders": [
+    "local government",
+    "developer"
+   ],
+   "verification_status": "registry_documented_unverified_live",
+   "integrated": true,
+   "missing": []
+  },
+  {
+   "id": "nwi",
+   "domain": "Environment",
+   "name": "USFWS National Wetlands Inventory",
+   "publisher": "USFWS",
+   "url": "(recorded in lab/geo.py)",
+   "method": "ArcGIS REST",
+   "licence_reuse": "documented",
+   "coverage": "US",
+   "publication_update": "unknown",
+   "attributes": "wetland type",
+   "limitations": "Mapped wetlands are not a delineation",
+   "feasibility_cost": "Integrated as a registry layer",
+   "user_problem": "Wetlands near the site",
+   "stakeholders": [
+    "environmental authorities"
+   ],
+   "verification_status": "registry_documented_unverified_live",
+   "integrated": true,
+   "missing": []
+  },
+  {
+   "id": "census_roads",
+   "domain": "Transportation",
+   "name": "Census TIGER roads",
+   "publisher": "US Census Bureau",
+   "url": "(recorded in lab/geo.py)",
+   "method": "REST",
+   "licence_reuse": "public",
+   "coverage": "US",
+   "publication_update": "annual",
+   "attributes": "road names/classes",
+   "limitations": "Not traffic or capacity",
+   "feasibility_cost": "Integrated",
+   "user_problem": "Nearest roads",
+   "stakeholders": [
+    "local government"
+   ],
+   "verification_status": "live_tested",
+   "integrated": true,
+   "missing": []
+  },
+  {
+   "id": "nrel_vertiport_study",
+   "domain": "Energy",
+   "name": "FAA/NREL Vertiport Electrical Infrastructure Study",
+   "publisher": "NREL for FAA and DOE",
+   "url": "https://www.nrel.gov/docs/fy24osti/86245.pdf",
+   "method": "PDF",
+   "licence_reuse": "'available at no cost'; contract/credit text read in the search snippet only",
+   "coverage": "US case studies",
+   "publication_update": "FY2024",
+   "attributes": "charging demand, grid impact, tools (SMART-DS, DISCO, REopt)",
+   "limitations": "Not read in full",
+   "feasibility_cost": "Priority document for energy; ingest after your reuse review",
+   "user_problem": "What load does a vertiport create?",
+   "stakeholders": [
+    "utility",
+    "developer"
+   ],
+   "verification_status": "identified_not_read",
+   "integrated": false,
+   "missing": [
+    "full reading",
+    "page citations"
+   ]
+  },
+  {
+   "id": "fdot_business_plan",
+   "domain": "Regulations",
+   "name": "FDOT Advanced Air Mobility Business Plan: Florida's Aerial Highway Network (Nov 2025)",
+   "publisher": "FDOT",
+   "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/aviation/aam/fdot-aam-business-plan-_nov_2025_final.pdf",
+   "method": "PDF",
+   "licence_reuse": "Government publication; reuse text not read",
+   "coverage": "Florida",
+   "publication_update": "November 2025",
+   "attributes": "power table, engagement, hub",
+   "limitations": "Table lies between printed spread markers 19-20 and 21-22; source states no per-charger rating",
+   "feasibility_cost": "Free",
+   "user_problem": "Power baseline, engagement",
+   "stakeholders": [
+    "all"
+   ],
+   "verification_status": "table_verified_spread_markers_only",
+   "integrated": false,
+   "missing": [
+    "exact single page",
+    "reuse review"
+   ]
+  },
+  {
+   "id": "faa_infra_page",
+   "domain": "Regulations",
+   "name": "FAA AAM infrastructure page (EB 105A, draft AC 150/5390-4)",
+   "publisher": "FAA Airports",
+   "url": "https://www.faa.gov/airports/new_entrants/aam_infrastructure",
+   "method": "web page",
+   "licence_reuse": "Federal website; reuse not reviewed",
+   "coverage": "US",
+   "publication_update": "updated 2026-10-23",
+   "attributes": "current vs draft guidance, forms, dates",
+   "limitations": "Living page; draft is not binding",
+   "feasibility_cost": "Free",
+   "user_problem": "Which guidance is current?",
+   "stakeholders": [
+    "FAA",
+    "developer",
+    "local government"
+   ],
+   "verification_status": "read_2026-11-28",
+   "integrated": true,
+   "missing": []
+  },
+  {
+   "id": "fl_hb1093",
+   "domain": "Regulations",
+   "name": "Florida HB 1093 (2026)",
+   "publisher": "Florida Legislature",
+   "url": "https://flsenate.gov/Session/Bill/2026/1093/Analyses/h1093z1.EIS.PDF",
+   "method": "statute text",
+   "licence_reuse": "n/a",
+   "coverage": "Florida",
+   "publication_update": "signed 2026-04-20; provisions effective 2026-07-01 (per Holland & Knight, JD Supra)",
+   "attributes": "FDOT may fund public vertiports; model siting code; local ordinance limits (per secondary reports)",
+   "limitations": "Statute text not read; secondary reports only",
+   "feasibility_cost": "Verify on the Legislature's site before use",
+   "user_problem": "Is there a state siting code coming?",
+   "stakeholders": [
+    "local government",
+    "FDOT"
+   ],
+   "verification_status": "secondary_reports_only",
+   "integrated": false,
+   "missing": [
+    "statute text"
+   ]
+  },
+  {
+   "id": "noise_bts",
+   "domain": "Environment",
+   "name": "National Transportation Noise Map",
+   "publisher": "BTS",
+   "url": "https://www.bts.gov/geospatial/national-transportation-noise-map",
+   "method": "download/ArcGIS",
+   "licence_reuse": "not read",
+   "coverage": "US",
+   "publication_update": "unknown",
+   "attributes": "existing road/rail/aviation noise",
+   "limitations": "Existing transportation noise only; not predicted eVTOL noise",
+   "feasibility_cost": "Not researched this session",
+   "user_problem": "Existing noise context",
+   "stakeholders": [
+    "community"
+   ],
+   "verification_status": "not_researched",
+   "integrated": false,
+   "missing": [
+    "everything"
+   ]
+  },
+  {
+   "id": "epa_airdata",
+   "domain": "Environment",
+   "name": "EPA AirData",
+   "publisher": "EPA",
+   "url": "https://www.epa.gov/outdoor-air-quality-data",
+   "method": "download",
+   "licence_reuse": "not read",
+   "coverage": "US",
+   "publication_update": "unknown",
+   "attributes": "monitor data",
+   "limitations": "Not researched",
+   "feasibility_cost": "Not researched",
+   "user_problem": "Air quality context",
+   "stakeholders": [
+    "environmental authorities"
+   ],
+   "verification_status": "not_researched",
+   "integrated": false,
+   "missing": [
+    "everything"
+   ]
+  },
+  {
+   "id": "nsrdb_pvwatts_reopt",
+   "domain": "Energy",
+   "name": "NSRDB, PVWatts, REopt",
+   "publisher": "NREL",
+   "url": "https://pvwatts.nrel.gov/",
+   "method": "API with key",
+   "licence_reuse": "not read",
+   "coverage": "US",
+   "publication_update": "unknown",
+   "attributes": "solar resource, PV estimates",
+   "limitations": "Not integrated; the planner asks the user for peak sun hours instead of inventing them",
+   "feasibility_cost": "Key required; user action",
+   "user_problem": "Solar generation estimate",
+   "stakeholders": [
+    "developer",
+    "utility"
+   ],
+   "verification_status": "not_researched",
+   "integrated": false,
+   "missing": [
+    "API key",
+    "terms"
+   ]
+  },
+  {
+   "id": "aviation_weather",
+   "domain": "Weather",
+   "name": "Aviation Weather Center",
+   "publisher": "NOAA",
+   "url": "https://aviationweather.gov/",
+   "method": "API",
+   "licence_reuse": "not read",
+   "coverage": "US",
+   "publication_update": "real time",
+   "attributes": "METAR/TAF",
+   "limitations": "Not researched",
+   "feasibility_cost": "Not researched",
+   "user_problem": "Operating conditions",
+   "stakeholders": [
+    "operators"
+   ],
+   "verification_status": "not_researched",
+   "integrated": false,
+   "missing": [
+    "everything"
+   ]
+  },
+  {
+   "id": "usaspending",
+   "domain": "Economics",
+   "name": "USAspending",
+   "publisher": "US Treasury",
+   "url": "https://www.usaspending.gov/",
+   "method": "API",
+   "licence_reuse": "not read",
+   "coverage": "US",
+   "publication_update": "unknown",
+   "attributes": "federal awards",
+   "limitations": "Not researched",
+   "feasibility_cost": "Not researched",
+   "user_problem": "Funding precedents",
+   "stakeholders": [
+    "developer"
+   ],
+   "verification_status": "not_researched",
+   "integrated": false,
+   "missing": [
+    "everything"
+   ]
+  },
+  {
+   "id": "ntad",
+   "domain": "Transportation",
+   "name": "National Transportation Atlas Database",
+   "publisher": "USDOT",
+   "url": "https://data-usdot.opendata.arcgis.com/",
+   "method": "ArcGIS Hub",
+   "licence_reuse": "not read",
+   "coverage": "US",
+   "publication_update": "unknown",
+   "attributes": "airports, roads, transit",
+   "limitations": "Not researched beyond earlier lab inventory use",
+   "feasibility_cost": "Partly used",
+   "user_problem": "Airports and transit context",
+   "stakeholders": [
+    "FDOT"
+   ],
+   "verification_status": "partly_used",
+   "integrated": false,
+   "missing": [
+    "terms"
+   ]
+  },
+  {
+   "id": "fdot_landuse_guidebook",
+   "domain": "Regulations",
+   "name": "FDOT AAM Land Use Compatibility and Site Approval Guidebook (Sept 2024)",
+   "publisher": "FDOT",
+   "url": "https://fdot.gov/aviation/advanced-air-mobility",
+   "method": "PDF",
+   "licence_reuse": "not reviewed",
+   "coverage": "Florida",
+   "publication_update": "September 2024",
+   "attributes": "land-use and site-approval topics for local governments",
+   "limitations": "Listed on FDOT's AAM page (title and date confirmed); direct PDF not retrievable here, so its contents are not read. A different document from the Business Plan.",
+   "feasibility_cost": "Free",
+   "user_problem": "Seed planning questions",
+   "stakeholders": [
+    "local",
+    "fdot"
+   ],
+   "verification_status": "listed_not_opened",
+   "integrated": false,
+   "missing": [
+    "PDF",
+    "page-level text",
+    "reuse review"
+   ]
+  }
+ ]
+}

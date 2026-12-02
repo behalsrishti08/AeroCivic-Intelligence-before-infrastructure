@@ -1,0 +1,413 @@
+{
+ "id": "aam-projects",
+ "read_on": "2026-11-28",
+ "method": "Web search and page reads on 2026-11-28 via search-result extracts. Only what a cited source states is recorded; causes of delays or failures are NOT inferred. 'primary' = published by the responsible organization; others are news or trade reports.",
+ "coverage_note": "No documented REJECTED or CANCELLED vertiport siting decision has been verified yet; one reported plan that will not meet its original date is listed. This list is a seed, not a census.",
+ "entries": [
+  {
+   "id": "suntrax-vertiports",
+   "name": "SunTrax AAM vertiports",
+   "location": "SunTrax, Polk County, Florida",
+   "organizations": [
+    "FDOT",
+    "Florida Governor's office"
+   ],
+   "type": "under_construction",
+   "dates": {
+    "announced": "2025-10-17"
+   },
+   "status": "Construction of the first of two vertiports was announced as under way on 2025-10-17 (FDOT release). A 2026-04-30 trade report says one is built and a second is under construction; not verified against a primary source.",
+   "infrastructure": "Two vertiports as the start of a statewide network (per FDOT release).",
+   "documented_challenges": [],
+   "outcome": null,
+   "lessons_documented": [],
+   "sources": [
+    {
+     "title": "FDOT news release 2025-10-17",
+     "url": "https://www.fdot.gov/info/co/news/2025/10172025",
+     "publisher": "FDOT",
+     "date": "2025-10-17",
+     "primary": true
+    },
+    {
+     "title": "Florida HB 1093 vertiport law",
+     "url": "https://dronexl.co/2026/04/30/florida-hb-1093-vertiport-law-air-taxi-2026/",
+     "publisher": "DroneXL",
+     "date": "2026-04-30",
+     "primary": false
+    }
+   ],
+   "missing": [
+    "power capacity or charger count",
+    "cost",
+    "opening date"
+   ]
+  },
+  {
+   "id": "mco-vertipad",
+   "name": "Orlando International Airport vertipad / vertistop",
+   "location": "Orlando International Airport (MCO), Florida",
+   "organizations": [
+    "FDOT",
+    "Greater Orlando Aviation Authority",
+    "Joby Aviation"
+   ],
+   "type": "built_demonstration",
+   "dates": {
+    "board_approval": "2026-07-15",
+    "first_use": "2026-11-04"
+   },
+   "status": "FDOT's 2026-11-04 release reports a Joby test flight and first use of MCO's dedicated Vertipad, described as the first on-site at a commercial airport. The GOAA board approved a vertistop in July 2026 subject to FAA approval and FDOT support. Whether the two names refer to one facility is not stated in the sources read.",
+   "infrastructure": "Dedicated takeoff and landing area for AAM aircraft (per FDOT).",
+   "documented_challenges": [],
+   "outcome": "Demonstration flight completed per FDOT.",
+   "lessons_documented": [],
+   "sources": [
+    {
+     "title": "FDOT news release 2026-11-04",
+     "url": "https://www.fdot.gov/info/co/news/2026/11042026/",
+     "publisher": "FDOT",
+     "date": "2026-11-04",
+     "primary": true
+    },
+    {
+     "title": "GOAA board approves eVTOL vertistop development",
+     "url": "https://airportimprovement.com/article/goaa-board-approves-e-vtol-vertistop-development/",
+     "publisher": "Airport Improvement",
+     "date": "2026-07-15",
+     "primary": false
+    }
+   ],
+   "missing": [
+    "electrical details",
+    "FAA determination details",
+    "cost"
+   ]
+  },
+  {
+   "id": "orlando-aam-plan",
+   "name": "City of Orlando AAM Transportation Plan",
+   "location": "Orlando, Florida",
+   "organizations": [
+    "City of Orlando",
+    "VHB",
+    "FAA",
+    "FDOT",
+    "GOAA"
+   ],
+   "type": "planning_study",
+   "dates": {
+    "tabletop_workshop": "2023-12-05"
+   },
+   "status": "Phase 1 (regional collaboration) complete per the city page; Phase 2 policy review ongoing; workshop findings 'under review' on the page. First vertiport tabletop on 2023-12-05 had over 100 attendees.",
+   "infrastructure": "Conceptual downtown vertiport used for an economic impact analysis.",
+   "documented_challenges": [
+    "The page lists priorities (community impact, equity, environment, regional connectivity) but no specific stakeholder concerns."
+   ],
+   "outcome": "Workshop input is expected to inform vertiport standards in the land development code; no timeline given.",
+   "lessons_documented": [],
+   "sources": [
+    {
+     "title": "City of Orlando, Advanced Air Mobility",
+     "url": "https://www.orlando.gov/Our-Government/Orlando-plans-for-a-future-ready-city/Advanced-Air-Mobility",
+     "publisher": "City of Orlando",
+     "date": "undated",
+     "primary": true
+    }
+   ],
+   "missing": [
+    "final findings",
+    "adoption date of code changes"
+   ]
+  },
+  {
+   "id": "orange-county-feasibility",
+   "name": "Orange County AAM feasibility study",
+   "location": "Orange County, Florida",
+   "organizations": [
+    "Orange County",
+    "VHB"
+   ],
+   "type": "planning_study",
+   "dates": {},
+   "status": "Described by the consultant; date not stated on the page.",
+   "infrastructure": "Parcel-based GIS analysis of vertiport potential; staff GIS viewer.",
+   "documented_challenges": [
+    "Property-rights exposure addressed through an air-rights framework."
+   ],
+   "outcome": "Framework for assessing AAM effects on future development air rights; ongoing noise-assessment methodology work.",
+   "lessons_documented": [],
+   "sources": [
+    {
+     "title": "VHB Orange County AAM Feasibility",
+     "url": "https://www.vhb.com/transportation-agencies/aviation/orange-county-aam-feasibility/",
+     "publisher": "VHB (consultant)",
+     "date": "undated",
+     "primary": false
+    }
+   ],
+   "missing": [
+    "date",
+    "criteria",
+    "viewer features",
+    "the study document itself"
+   ]
+  },
+  {
+   "id": "st-pete-task-force",
+   "name": "St. Petersburg AAM task force (Albert Whitted Airport)",
+   "location": "St. Petersburg, Florida",
+   "organizations": [
+    "City of St. Petersburg"
+   ],
+   "type": "task_force",
+   "dates": {
+    "update": "2025-11-19",
+    "final_report": "2026-01-22"
+   },
+   "status": "Task force delivered a final report to City Council and was sunset by unanimous resolution (reported by local news).",
+   "infrastructure": "Candidate area identified by a city consultant at the airport.",
+   "documented_challenges": [
+    "The task force chair said the city code has no vertiport criteria and heliport zoning needs more specific criteria (reported 2025-11-19).",
+    "Incorporating a large vertiport with electrical infrastructure into the city-owned facility could prove challenging, with added parking needed (as reported)."
+   ],
+   "outcome": "Further discussion expected at a later date.",
+   "lessons_documented": [],
+   "sources": [
+    {
+     "title": "Where will eVTOLs land in St. Petersburg?",
+     "url": "https://wusf.org/text/transportation/2025-11-19/where-will-evtols-land-in-st-petersburg",
+     "publisher": "WUSF / St Pete Catalyst",
+     "date": "2025-11-19",
+     "primary": false
+    },
+    {
+     "title": "Advanced air mobility task force gives final recommendations",
+     "url": "https://stpetecatalyst.com/advanced-air-mobility-task-force-gives-final-recommendations/",
+     "publisher": "St Pete Catalyst",
+     "date": "2026-01/02",
+     "primary": false
+    }
+   ],
+   "missing": [
+    "final report text",
+    "recommendation details"
+   ]
+  },
+  {
+   "id": "west-palm-beach-cityplace",
+   "name": "CityPlace vertistop rule amendment",
+   "location": "West Palm Beach, Florida",
+   "organizations": [
+    "West Palm Beach City Commission",
+    "Related Ross"
+   ],
+   "type": "local_approval",
+   "dates": {},
+   "status": "Commissioners unanimously approved amending the CityPlace development's rules to permit an air-taxi landing pad on a parking garage (reported by Bisnow; date not shown in the extract).",
+   "infrastructure": "Rooftop landing pad on a garage.",
+   "documented_challenges": [],
+   "outcome": "Rule amendment approved.",
+   "lessons_documented": [],
+   "sources": [
+    {
+     "title": "West Palm Beach Commissioners OK Related Ross' Plans For Air Taxi Stop",
+     "url": "https://www.bisnow.com/news/south-florida/commercial-real-estate/west-palm-beach-commissioners-backs-related-ross-plans-for-air-taxi-stop",
+     "publisher": "Bisnow",
+     "date": "undated",
+     "primary": false
+    }
+   ],
+   "missing": [
+    "date",
+    "conditions",
+    "FAA review status"
+   ]
+  },
+  {
+   "id": "arlington-tx",
+   "name": "Arlington, Texas air taxi launch plan",
+   "location": "Arlington, Texas",
+   "organizations": [
+    "City of Arlington",
+    "Overair"
+   ],
+   "type": "delayed_or_dropped",
+   "dates": {
+    "announced": "2024-10",
+    "reported": "2025-12-02"
+   },
+   "status": "Reported by Planetizen (summarizing a local outlet) that the city will not have air taxis ready for the 2026 World Cup.",
+   "infrastructure": "Not stated.",
+   "documented_challenges": [
+    "As reported, the city would not be able to secure FAA permits in time for a 2026 launch."
+   ],
+   "outcome": "Not launched for the World Cup per the report.",
+   "lessons_documented": [],
+   "sources": [
+    {
+     "title": "Arlington, Texas Kills Plan to Launch Flying Taxis Before World Cup",
+     "url": "https://www.planetizen.com/node/136480",
+     "publisher": "Planetizen",
+     "date": "2025-12-02",
+     "primary": false
+    }
+   ],
+   "missing": [
+    "primary source (city or Arlington Report)",
+    "whether the plan continues in another form"
+   ]
+  },
+  {
+   "id": "sugar-land-study",
+   "name": "Sugar Land vertiport viability study",
+   "location": "Sugar Land, Texas",
+   "organizations": [
+    "City of Sugar Land",
+    "Woolpert"
+   ],
+   "type": "planning_study",
+   "dates": {
+    "approved": "2025-06-17"
+   },
+   "status": "Council unanimously approved a $195,674 study (reported by ABC13 / Community Impact).",
+   "infrastructure": "Not stated.",
+   "documented_challenges": [],
+   "outcome": null,
+   "lessons_documented": [],
+   "sources": [
+    {
+     "title": "Sugar Land City Council approves $195K vertiport study",
+     "url": "https://abc13.com/post/electric-planes-texas-sugar-land-city-council-approves-195k-vertiport-study-support-potential-air-taxi-service/16844434/",
+     "publisher": "ABC13",
+     "date": "2025-06-25",
+     "primary": false
+    }
+   ],
+   "missing": [
+    "study results"
+   ]
+  },
+  {
+   "id": "austin-project-amp",
+   "name": "Austin / LIFT 'Project AMP' application",
+   "location": "Austin, Texas",
+   "organizations": [
+    "City of Austin",
+    "LIFT Aircraft"
+   ],
+   "type": "application_unsuccessful",
+   "dates": {
+    "application": "2025"
+   },
+   "status": "Community Impact reports the partners' application to the FAA's eVTOL testing initiative was unsuccessful.",
+   "infrastructure": "Proposed network of hubs and smaller vertistops.",
+   "documented_challenges": [],
+   "outcome": "Application not selected (as reported).",
+   "lessons_documented": [],
+   "sources": [
+    {
+     "title": "Austin leaders look to local preparations as air taxis take off in Texas",
+     "url": "https://communityimpact.com/central-austin/transportation/austin-leaders-look-to-local-preparations-as-air-taxis-take-off-in-texas/",
+     "publisher": "Community Impact",
+     "date": "2025/2026",
+     "primary": false
+    }
+   ],
+   "missing": [
+    "reasons (none stated in the extract)",
+    "date"
+   ]
+  },
+  {
+   "id": "johns-creek",
+   "name": "Johns Creek vertiport zoning text amendment",
+   "location": "Johns Creek, Georgia",
+   "organizations": [
+    "Johns Creek Planning Commission"
+   ],
+   "type": "local_approval",
+   "dates": {
+    "vote": "2026-06-02"
+   },
+   "status": "Planning commission voted 7-0 to recommend a special-use permitting pathway for vertiports in select commercial and industrial districts. Source is an automated meeting-summary site; low reliability.",
+   "infrastructure": "Zoning text only.",
+   "documented_challenges": [],
+   "outcome": "Recommendation only; council action not verified.",
+   "lessons_documented": [],
+   "sources": [
+    {
+     "title": "Planning commission approves framework to permit eVTOL vertiports in Johns Creek",
+     "url": "https://citizenportal.ai/articles/8994160/planning-commission-approves-framework-to-permit-evtol-vertiports-in-johns-creek",
+     "publisher": "citizenportal.ai",
+     "date": "2026-06-02",
+     "primary": false
+    }
+   ],
+   "missing": [
+    "council decision",
+    "primary meeting record"
+   ]
+  },
+  {
+   "id": "fdot-aam-working-group-2022",
+   "name": "FDOT AAM Working Group (2022)",
+   "location": "Florida statewide",
+   "organizations": [
+    "FDOT",
+    "about 50 stakeholders incl. City of Orlando"
+   ],
+   "type": "stakeholder_process",
+   "dates": {
+    "year": "2022"
+   },
+   "status": "Four statewide sessions; four focus areas (public education and engagement, infrastructure and zoning, system planning and access, airspace and safety); recommendations by government role (per the City of Orlando page).",
+   "infrastructure": "n/a",
+   "documented_challenges": [],
+   "outcome": "Recommendations issued; text not read.",
+   "lessons_documented": [],
+   "sources": [
+    {
+     "title": "City of Orlando, Advanced Air Mobility",
+     "url": "https://www.orlando.gov/Our-Government/Orlando-plans-for-a-future-ready-city/Advanced-Air-Mobility",
+     "publisher": "City of Orlando",
+     "date": "undated",
+     "primary": true
+    }
+   ],
+   "missing": [
+    "the working group report"
+   ]
+  }
+ ],
+ "guidance_resources": [
+  {
+   "id": "utah-udot-toolkit",
+   "title": "Utah DOT vertiport planning toolkit page",
+   "url": "https://airmobility.udot.utah.gov/we-want-to-develop-a-vertiport/",
+   "date": "undated",
+   "note": "Developer steps, questions and law/resource spreadsheets; page only read."
+  },
+  {
+   "id": "ncdot-energy-audit",
+   "title": "Advance Mobility NC, AAM Readiness Energy Audit Guidebook",
+   "url": "https://connect.ncdot.gov/municipalities/State-Airport-Aid/Documents/AAM-Readiness-Energy-Audit-Guidebook.pdf",
+   "date": "September 2025",
+   "note": "Preliminary energy audit for airports; found by search, not read beyond the opening."
+  },
+  {
+   "id": "nrel-faa-vertiport-electrical",
+   "title": "FAA Vertiport Electrical Infrastructure Study (NREL)",
+   "url": "https://www.nrel.gov/docs/fy24osti/86245.pdf",
+   "date": "FY2024",
+   "note": "Priority source for energy intelligence; not read in full here."
+  },
+  {
+   "id": "utc-vertiport-siting-guide",
+   "title": "Feasibility of Vertiport Siting and Land Use Planning (guide)",
+   "url": "https://rosap.ntl.bts.gov/view/dot/80399/dot_80399_DS1.pdf",
+   "date": "January 2025",
+   "note": "Found by search; not read."
+  }
+ ]
+}

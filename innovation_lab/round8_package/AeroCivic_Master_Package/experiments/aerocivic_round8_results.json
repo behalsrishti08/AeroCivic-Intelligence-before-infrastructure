@@ -1,0 +1,167 @@
+{
+  "holdout": {
+    "none": {
+      "pass_count": 48,
+      "mean_max_wait": 142.788,
+      "worst_wait": 363,
+      "mean_wait": 82.05191666666667,
+      "mean_finish": 281.13,
+      "mean_done": 23.968,
+      "mean_storage_kwh": 0.0
+    },
+    "immediate": {
+      "pass_count": 121,
+      "mean_max_wait": 104.342,
+      "worst_wait": 320,
+      "mean_wait": 48.04816666666667,
+      "mean_finish": 243.87,
+      "mean_done": 24,
+      "mean_storage_kwh": 1053.75
+    },
+    "conserve": {
+      "pass_count": 88,
+      "mean_max_wait": 118.81,
+      "worst_wait": 325,
+      "mean_wait": 62.35191666666667,
+      "mean_finish": 257.67,
+      "mean_done": 24,
+      "mean_storage_kwh": 663.9166666666666
+    },
+    "queue_aware": {
+      "pass_count": 115,
+      "mean_max_wait": 106.346,
+      "worst_wait": 320,
+      "mean_wait": 49.7915,
+      "mean_finish": 246.25,
+      "mean_done": 24,
+      "mean_storage_kwh": 995.0833333333334
+    },
+    "rl_0": {
+      "pass_count": 107,
+      "mean_max_wait": 113.02,
+      "worst_wait": 338,
+      "mean_wait": 54.764833333333335,
+      "mean_finish": 253.03,
+      "mean_done": 24,
+      "mean_storage_kwh": 839.4166666666666
+    },
+    "rl_1": {
+      "pass_count": 98,
+      "mean_max_wait": 113.622,
+      "worst_wait": 320,
+      "mean_wait": 55.620666666666665,
+      "mean_finish": 253.56,
+      "mean_done": 24,
+      "mean_storage_kwh": 797.9166666666666
+    },
+    "rl_2": {
+      "pass_count": 104,
+      "mean_max_wait": 112.65,
+      "worst_wait": 325,
+      "mean_wait": 54.92733333333334,
+      "mean_finish": 252.83,
+      "mean_done": 24,
+      "mean_storage_kwh": 827.3333333333334
+    },
+    "paired_rl_vs_immediate": [
+      {
+        "wins": 52,
+        "losses": 291
+      },
+      {
+        "wins": 61,
+        "losses": 298
+      },
+      {
+        "wins": 64,
+        "losses": 296
+      }
+    ]
+  },
+  "shifted": {
+    "none": {
+      "pass_count": 38,
+      "mean_max_wait": 166.454,
+      "worst_wait": 394,
+      "mean_wait": 96.04608333333333,
+      "mean_finish": 304.75,
+      "mean_done": 23.85,
+      "mean_storage_kwh": 0.0
+    },
+    "immediate": {
+      "pass_count": 89,
+      "mean_max_wait": 126.51,
+      "worst_wait": 387,
+      "mean_wait": 59.08116666666667,
+      "mean_finish": 267.8,
+      "mean_done": 23.966,
+      "mean_storage_kwh": 1050.25
+    },
+    "conserve": {
+      "pass_count": 61,
+      "mean_max_wait": 141.306,
+      "worst_wait": 387,
+      "mean_wait": 74.52408333333334,
+      "mean_finish": 281.5,
+      "mean_done": 23.97,
+      "mean_storage_kwh": 710.0
+    },
+    "queue_aware": {
+      "pass_count": 85,
+      "mean_max_wait": 129.016,
+      "worst_wait": 390,
+      "mean_wait": 61.154916666666665,
+      "mean_finish": 270.4,
+      "mean_done": 23.968,
+      "mean_storage_kwh": 993.5833333333334
+    },
+    "rl_0": {
+      "pass_count": 75,
+      "mean_max_wait": 136.346,
+      "worst_wait": 387,
+      "mean_wait": 66.9645,
+      "mean_finish": 277.51,
+      "mean_done": 23.958,
+      "mean_storage_kwh": 822.5
+    },
+    "rl_1": {
+      "pass_count": 73,
+      "mean_max_wait": 136.246,
+      "worst_wait": 387,
+      "mean_wait": 67.03758333333333,
+      "mean_finish": 277.42,
+      "mean_done": 23.968,
+      "mean_storage_kwh": 821.8333333333334
+    },
+    "rl_2": {
+      "pass_count": 73,
+      "mean_max_wait": 135.308,
+      "worst_wait": 410,
+      "mean_wait": 66.31841666666666,
+      "mean_finish": 276.57,
+      "mean_done": 23.968,
+      "mean_storage_kwh": 839.1666666666666
+    },
+    "paired_rl_vs_immediate": [
+      {
+        "wins": 43,
+        "losses": 310
+      },
+      {
+        "wins": 41,
+        "losses": 308
+      },
+      {
+        "wins": 51,
+        "losses": 295
+      }
+    ]
+  },
+  "training_episodes": 12000,
+  "evaluation_episodes": 7000,
+  "q_states": [
+    1966,
+    2007,
+    1975
+  ]
+}

@@ -1,0 +1,127 @@
+{
+ "artifact_sha256": {
+  "run_C.json": "cc784f80ace00d63fcab60b4842fda6692efdffb04935baa4e9adaf2ca18878a",
+  "trace_C.jsonl": "0e7157e9f94fe186ab7c40da88a22b337b93c1f200215835b0bc77082e05b572",
+  "c_probes_google_gemini-2.5-flash.json": "e2e043c5420697eda66f423832ac9af1e93ab856858851cbe9bfda0667aafff8",
+  "run_B2_bge.json": "bbc42cedfd6e2ef3a796987922fc48940bd29c37f011fbf0268f127d0c5b9300",
+  "passages.jsonl": "a13a147fed40ab6356337c92391c0179312e66d0aeb1cf5d6fbfa3c6c14b5414"
+ },
+ "citations": {
+  "total": 31,
+  "valid": 26,
+  "rejected": [
+   {
+    "q": "PBC-02",
+    "page": 135,
+    "words": 26,
+    "outcome": "not verbatim only because of a line-break hyphen (\"2017-\\n025\")",
+    "ui_would_highlight": false
+   },
+   {
+    "q": "PBC-03",
+    "page": 136,
+    "words": 43,
+    "outcome": "verbatim but 43 words > 40",
+    "ui_would_highlight": false
+   },
+   {
+    "q": "PBC-05",
+    "page": 190,
+    "words": 63,
+    "outcome": "verbatim but 63 words > 40",
+    "ui_would_highlight": false
+   },
+   {
+    "q": "PBC-06",
+    "page": 135,
+    "words": 68,
+    "outcome": "verbatim but 68 words > 40",
+    "ui_would_highlight": false
+   },
+   {
+    "q": "PBC-09",
+    "page": 136,
+    "words": 43,
+    "outcome": "verbatim but 43 words > 40",
+    "ui_would_highlight": false
+   }
+  ],
+  "ui_highlight_works": 0,
+  "ui_highlight_denominator": 26
+ },
+ "retrieval_identity": {
+  "C_top5_equals_B2_bge": 10,
+  "C_top5_equals_B1_lsa": 0,
+  "n": 10
+ },
+ "labels": {
+  "model": [
+   "Found",
+   "Found",
+   "Found",
+   "Found",
+   "Found",
+   "Found",
+   "NoEvidence",
+   "Found",
+   "Found",
+   "Found"
+  ],
+  "final": [
+   "Found",
+   "Needs review",
+   "Found",
+   "Found",
+   "Found",
+   "Found",
+   "Needs review",
+   "Found",
+   "Found",
+   "Found"
+  ],
+  "uncertainty": [
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low",
+   "low"
+  ],
+  "empty_uncertainty_reasons": [
+   "PBC-03",
+   "PBC-04",
+   "PBC-05",
+   "PBC-06",
+   "PBC-08",
+   "PBC-09",
+   "PBC-10"
+  ]
+ },
+ "accounting_run_C": {
+  "logical_calls": 10,
+  "http_requests": 10,
+  "http_ok": 10,
+  "http_failed": 0,
+  "retries": 0,
+  "prompt_tokens": 51926,
+  "completion_tokens": 4840,
+  "total_tokens": 56766,
+  "requests_without_usage": 0,
+  "provider_cost_usd_reported": 0.027678,
+  "cost_reports": 10,
+  "finish_reasons": {
+   "stop": 10
+  },
+  "caps": {
+   "max_requests": 25,
+   "max_total_tokens": 150000,
+   "max_output_tokens": 900
+  },
+  "note": "counts come from the provider's usage field; failed requests have no usage and may still be billed",
+  "budget_exhausted": null
+ }
+}

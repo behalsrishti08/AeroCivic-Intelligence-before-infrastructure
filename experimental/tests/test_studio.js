@@ -1,0 +1,12 @@
+const assert = require('assert'); const S = require('../web/studio.js'); const X = require('../web/experiment.js');
+const a = S.throughput(900), b = S.throughput(600);
+assert.deepStrictEqual([a.required_kw, a.shortfall_kw, a.throughput_per_hour, a.meets_demand], [900, 0, 12, true]);
+assert.deepStrictEqual([b.required_kw, b.shortfall_kw, b.throughput_per_hour, b.meets_demand], [900, 300, 8, false]);
+assert(/HYPOTHETICAL/.test(a.label)); assert.throws(() => S.throughput(-1)); assert.throws(() => S.throughput(900, { util: 0 }));
+const base = X.build(null, { power_kw: 600 }) || [];
+const ex6 = S.enrich(base, null, { power_kw: 600 }), ex9 = S.enrich(base, null, { power_kw: 900 });
+assert(ex6.some(e => e.id === 'E6') && !ex9.some(e => e.id === 'E6'), 'power experiment appears only on a shortfall');
+for (const e of ex6) for (const k of ['question', 'hypothesis', 'linked', 'independent', 'measurements', 'success', 'critBasis', 'auth', 'who', 'impact', 'status']) assert(e[k] && e[k].length, e.id + ' missing ' + k);
+assert(ex6.every(e => /not run, not approved/.test(e.status)));
+const md = S.packetMd(ex6, { scenario: 't' }); assert(/E6/.test(md) && /Nothing below has been run/.test(md));
+console.log('studio ok', ex6.length, 'experiments');

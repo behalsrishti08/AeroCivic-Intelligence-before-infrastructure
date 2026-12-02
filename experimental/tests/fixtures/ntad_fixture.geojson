@@ -1,0 +1,5 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-81.9,28.1]},"properties":{"IDENT":"TST1","FAC_NAME":"FIXTURE AIRPORT ONE","SITE_TYPE_CODE":"AIRPORT","STATE_CODE":"FL"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-81.8,28.2]},"properties":{"IDENT":"TST2","FAC_NAME":"FIXTURE HELIPORT TWO","SITE_TYPE_CODE":"HELIPORT","STATE_CODE":"FL"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-80.1,26.7]},"properties":{"IDENT":"TST3","FAC_NAME":"FIXTURE SEAPLANE THREE","SITE_TYPE_CODE":"SEAPLANE BASE","STATE_CODE":"FL"}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[-84.4,33.6]},"properties":{"IDENT":"TST4","FAC_NAME":"FIXTURE OUTSIDE FLORIDA","SITE_TYPE_CODE":"AIRPORT","STATE_CODE":"GA"}}]}

@@ -1,0 +1,162 @@
+{
+ "assumptions": {
+  "charger_kw": 500,
+  "service_min": 30,
+  "arrivals": 24,
+  "interval_min": 5,
+  "grid_caps_kw": [
+   2000,
+   2500,
+   3000,
+   3500,
+   4000
+  ],
+  "min_pads": 4,
+  "max_wait_min": 20,
+  "outage": {
+   "start_min": 60,
+   "hours": 2.0,
+   "external_kw": 1000,
+   "battery_kwh": 2000
+  },
+  "random_seeds": 200,
+  "note": "SYNTHETIC. Chargers beyond grid_cap/charger_kw cannot run concurrently (managed charging). Grid capacity is a design variable here; real utility capacity is unknown and must come from the utility."
+ },
+ "configurations_evaluated": 385,
+ "feasible": 128,
+ "pareto": [
+  {
+   "pads": 5,
+   "chargers": 5,
+   "grid_cap_kw": 2500,
+   "effective_concurrent_chargers": 5,
+   "installed_kw": 2500,
+   "avg_wait_min": 9.6,
+   "max_wait_min": 20,
+   "random_p95_wait_min_mean": 28.1,
+   "random_p95_wait_min_worst": 61.2,
+   "last_completion_min": 165,
+   "outage_demand_kwh": 3916.7,
+   "outage_uncovered_kwh": 0.0
+  },
+  {
+   "pads": 6,
+   "chargers": 6,
+   "grid_cap_kw": 3000,
+   "effective_concurrent_chargers": 6,
+   "installed_kw": 3000,
+   "avg_wait_min": 0,
+   "max_wait_min": 0,
+   "random_p95_wait_min_mean": 15.5,
+   "random_p95_wait_min_worst": 42.3,
+   "last_completion_min": 145,
+   "outage_demand_kwh": 3625.0,
+   "outage_uncovered_kwh": 0.0
+  },
+  {
+   "pads": 7,
+   "chargers": 7,
+   "grid_cap_kw": 3500,
+   "effective_concurrent_chargers": 7,
+   "installed_kw": 3500,
+   "avg_wait_min": 0,
+   "max_wait_min": 0,
+   "random_p95_wait_min_mean": 8.1,
+   "random_p95_wait_min_worst": 29.2,
+   "last_completion_min": 145,
+   "outage_demand_kwh": 3625.0,
+   "outage_uncovered_kwh": 0.0
+  },
+  {
+   "pads": 8,
+   "chargers": 8,
+   "grid_cap_kw": 4000,
+   "effective_concurrent_chargers": 8,
+   "installed_kw": 4000,
+   "avg_wait_min": 0,
+   "max_wait_min": 0,
+   "random_p95_wait_min_mean": 4.2,
+   "random_p95_wait_min_worst": 18.4,
+   "last_completion_min": 145,
+   "outage_demand_kwh": 3625.0,
+   "outage_uncovered_kwh": 0.0
+  }
+ ],
+ "charger_sweep_8_pads": {
+  "2": {
+   "pads": 8,
+   "chargers": 2,
+   "grid_cap_kw": 4000,
+   "effective_concurrent_chargers": 2,
+   "installed_kw": 1000,
+   "avg_wait_min": 110,
+   "max_wait_min": 220,
+   "random_p95_wait_min_mean": 201.6,
+   "random_p95_wait_min_worst": 247.4,
+   "last_completion_min": 365,
+   "outage_demand_kwh": 2000.0,
+   "outage_uncovered_kwh": 0.0
+  },
+  "4": {
+   "pads": 8,
+   "chargers": 4,
+   "grid_cap_kw": 4000,
+   "effective_concurrent_chargers": 4,
+   "installed_kw": 2000,
+   "avg_wait_min": 25,
+   "max_wait_min": 50,
+   "random_p95_wait_min_mean": 52.1,
+   "random_p95_wait_min_worst": 91.2,
+   "last_completion_min": 195,
+   "outage_demand_kwh": 4000.0,
+   "outage_uncovered_kwh": 0.0
+  },
+  "6": {
+   "pads": 8,
+   "chargers": 6,
+   "grid_cap_kw": 4000,
+   "effective_concurrent_chargers": 6,
+   "installed_kw": 3000,
+   "avg_wait_min": 0,
+   "max_wait_min": 0,
+   "random_p95_wait_min_mean": 15.5,
+   "random_p95_wait_min_worst": 42.3,
+   "last_completion_min": 145,
+   "outage_demand_kwh": 3625.0,
+   "outage_uncovered_kwh": 0.0
+  },
+  "8": {
+   "pads": 8,
+   "chargers": 8,
+   "grid_cap_kw": 4000,
+   "effective_concurrent_chargers": 8,
+   "installed_kw": 4000,
+   "avg_wait_min": 0,
+   "max_wait_min": 0,
+   "random_p95_wait_min_mean": 4.2,
+   "random_p95_wait_min_worst": 18.4,
+   "last_completion_min": 145,
+   "outage_demand_kwh": 3625.0,
+   "outage_uncovered_kwh": 0.0
+  },
+  "12": {
+   "pads": 8,
+   "chargers": 12,
+   "grid_cap_kw": 4000,
+   "effective_concurrent_chargers": 8,
+   "installed_kw": 6000,
+   "avg_wait_min": 0,
+   "max_wait_min": 0,
+   "random_p95_wait_min_mean": 4.2,
+   "random_p95_wait_min_worst": 18.4,
+   "last_completion_min": 145,
+   "outage_demand_kwh": 3625.0,
+   "outage_uncovered_kwh": 0.0
+  }
+ },
+ "findings": [
+  "Concurrent charging is limited by min(chargers, grid_cap/charger_kw): chargers beyond that add installed kW but no throughput.",
+  "Feasibility uses the deterministic arrival pattern; random-arrival p95 shows how fragile a 'zero wait' result is.",
+  "Not validated against real arrivals, aircraft energy needs, equipment downtime or real utility limits."
+ ]
+}

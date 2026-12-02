@@ -1,0 +1,2219 @@
+{
+ "reproduction": {
+  "hash_check": {
+   "aerocivic_experiments.py": true,
+   "aerocivic_round2.py": true,
+   "aerocivic_round3.py": true,
+   "aerocivic_round4.py": true,
+   "aerocivic_round5.py": true,
+   "aerocivic_experiment_results.json": true,
+   "aerocivic_round2_results.json": true,
+   "aerocivic_round3_results.json": true,
+   "aerocivic_round4_results.json": true,
+   "aerocivic_round5_results.json": true
+  },
+  "byte_identical": {
+   "aerocivic_experiment_results.json": {
+    "identical": true,
+    "returncode": 0,
+    "seconds": 0.0
+   },
+   "aerocivic_round2_results.json": {
+    "identical": true,
+    "returncode": 0,
+    "seconds": 0.2
+   },
+   "aerocivic_round3_results.json": {
+    "identical": true,
+    "returncode": 0,
+    "seconds": 0.6
+   },
+   "aerocivic_round4_results.json": {
+    "identical": true,
+    "returncode": 0,
+    "seconds": 4.8
+   },
+   "aerocivic_round5_results.json": {
+    "identical": true,
+    "returncode": 0,
+    "seconds": 12.6
+   }
+  }
+ },
+ "counts": {
+  "round1": {
+   "candidates_computed": 165,
+   "reported": 165,
+   "matching_computed": 42,
+   "matching_reported": 42,
+   "pareto_reported": 9,
+   "note": "'candidates' is a hard-coded constant in the script; it equals the real product size (5x11x3=165), so it is correct, but it is not computed."
+  },
+  "round2": {
+   "designs": 63,
+   "patterns": 22,
+   "runs_reported": 2772,
+   "runs_expected": 2772,
+   "passing_reported": 4,
+   "passing_recount": 4,
+   "note": "burst pattern has 30 arrivals, the others 24"
+  },
+  "round3": {
+   "rows": 900,
+   "runs_reported": 9000,
+   "runs_expected": 9000,
+   "designs": [
+    "alternative",
+    "baseline",
+    "reinforced"
+   ],
+   "combos_per_design": 300
+  },
+  "round4": {
+   "candidates": 150,
+   "train_runs_reported": 81000,
+   "train_runs_expected": 81000,
+   "holdout_runs_reported": 1080,
+   "total": 82080,
+   "feasible_recount": 9,
+   "frontier": [
+    [
+     8,
+     8,
+     2
+    ]
+   ]
+  },
+  "round5": {
+   "candidates": 400,
+   "runs_reported": 219240,
+   "runs_expected": 219240,
+   "feasible_reported": 75,
+   "feasible_recount": 75,
+   "frontier": [
+    [
+     8,
+     4,
+     3,
+     2
+    ],
+    [
+     8,
+     7,
+     2,
+     2
+    ]
+   ],
+   "heldout": [
+    {
+     "design": [
+      8,
+      4,
+      3,
+      2
+     ],
+     "passed": 1080,
+     "total": 1080,
+     "worst_wait": 40,
+     "worst_finish": 180
+    },
+    {
+     "design": [
+      8,
+      7,
+      2,
+      2
+     ],
+     "passed": 1080,
+     "total": 1080,
+     "worst_wait": 37,
+     "worst_finish": 175
+    }
+   ],
+   "note": "the Round 4 count 82,080 = 150 x 540 + 1 x 1080; the Round 5 count 219,240 = 402 x 540 + 2 x 1080 (the two extra designs are the original and the Round 4 design)"
+  }
+ },
+ "pareto": {
+  "round2": {
+   "feasible": 4,
+   "frontier_recomputed": [
+    [
+     7,
+     4,
+     2
+    ]
+   ],
+   "frontier_reported": [
+    [
+     7,
+     4,
+     2
+    ]
+   ]
+  },
+  "round4": {
+   "feasible": 9,
+   "frontier_recomputed": [
+    [
+     8,
+     8,
+     2
+    ]
+   ],
+   "frontier_reported": [
+    [
+     8,
+     8,
+     2
+    ]
+   ]
+  },
+  "round5": {
+   "feasible": 75,
+   "frontier_recomputed": [
+    [
+     8,
+     4,
+     3,
+     2
+    ],
+    [
+     8,
+     7,
+     2,
+     2
+    ]
+   ],
+   "frontier_reported": [
+    [
+     8,
+     4,
+     3,
+     2
+    ],
+    [
+     8,
+     7,
+     2,
+     2
+    ]
+   ],
+   "dominance_rule": "all four resources minimised equally (chargers, grid MW, storage MWh, discharge MW); no cost weights; a design is dominated only if another feasible design is <= in all four and different",
+   "feasible_designs_sorted_by_grid": [
+    [
+     8,
+     4,
+     3,
+     2,
+     30
+    ],
+    [
+     8,
+     4,
+     4,
+     2,
+     28
+    ],
+    [
+     8,
+     4,
+     4,
+     3,
+     28
+    ],
+    [
+     8,
+     4,
+     4,
+     4,
+     28
+    ],
+    [
+     8,
+     5,
+     3,
+     2,
+     28
+    ],
+    [
+     8,
+     5,
+     3,
+     3,
+     28
+    ],
+    [
+     8,
+     5,
+     3,
+     4,
+     28
+    ],
+    [
+     8,
+     5,
+     4,
+     2,
+     28
+    ],
+    [
+     8,
+     5,
+     4,
+     3,
+     28
+    ],
+    [
+     8,
+     5,
+     4,
+     4,
+     28
+    ],
+    [
+     8,
+     6,
+     3,
+     2,
+     28
+    ],
+    [
+     8,
+     6,
+     3,
+     3,
+     28
+    ],
+    [
+     8,
+     6,
+     3,
+     4,
+     28
+    ],
+    [
+     8,
+     6,
+     4,
+     2,
+     28
+    ],
+    [
+     8,
+     6,
+     4,
+     3,
+     28
+    ],
+    [
+     8,
+     6,
+     4,
+     4,
+     28
+    ],
+    [
+     8,
+     7,
+     2,
+     2,
+     36
+    ],
+    [
+     8,
+     7,
+     2,
+     3,
+     36
+    ],
+    [
+     8,
+     7,
+     2,
+     4,
+     36
+    ],
+    [
+     8,
+     7,
+     3,
+     2,
+     28
+    ],
+    [
+     8,
+     7,
+     3,
+     3,
+     28
+    ],
+    [
+     8,
+     7,
+     3,
+     4,
+     28
+    ],
+    [
+     8,
+     7,
+     4,
+     2,
+     28
+    ],
+    [
+     8,
+     7,
+     4,
+     3,
+     28
+    ],
+    [
+     8,
+     7,
+     4,
+     4,
+     28
+    ],
+    [
+     9,
+     4,
+     3,
+     2,
+     30
+    ],
+    [
+     9,
+     4,
+     4,
+     2,
+     28
+    ],
+    [
+     9,
+     4,
+     4,
+     3,
+     16
+    ],
+    [
+     9,
+     4,
+     4,
+     4,
+     16
+    ],
+    [
+     9,
+     5,
+     3,
+     2,
+     28
+    ],
+    [
+     9,
+     5,
+     3,
+     3,
+     16
+    ],
+    [
+     9,
+     5,
+     3,
+     4,
+     16
+    ],
+    [
+     9,
+     5,
+     4,
+     2,
+     28
+    ],
+    [
+     9,
+     5,
+     4,
+     3,
+     16
+    ],
+    [
+     9,
+     5,
+     4,
+     4,
+     16
+    ],
+    [
+     9,
+     6,
+     3,
+     2,
+     16
+    ],
+    [
+     9,
+     6,
+     3,
+     3,
+     16
+    ],
+    [
+     9,
+     6,
+     3,
+     4,
+     16
+    ],
+    [
+     9,
+     6,
+     4,
+     2,
+     16
+    ],
+    [
+     9,
+     6,
+     4,
+     3,
+     16
+    ],
+    [
+     9,
+     6,
+     4,
+     4,
+     16
+    ],
+    [
+     9,
+     7,
+     2,
+     2,
+     36
+    ],
+    [
+     9,
+     7,
+     2,
+     3,
+     41
+    ],
+    [
+     9,
+     7,
+     2,
+     4,
+     41
+    ],
+    [
+     9,
+     7,
+     3,
+     2,
+     16
+    ],
+    [
+     9,
+     7,
+     3,
+     3,
+     16
+    ],
+    [
+     9,
+     7,
+     3,
+     4,
+     16
+    ],
+    [
+     9,
+     7,
+     4,
+     2,
+     16
+    ],
+    [
+     9,
+     7,
+     4,
+     3,
+     16
+    ],
+    [
+     9,
+     7,
+     4,
+     4,
+     16
+    ],
+    [
+     10,
+     4,
+     3,
+     2,
+     30
+    ],
+    [
+     10,
+     4,
+     4,
+     2,
+     28
+    ],
+    [
+     10,
+     4,
+     4,
+     3,
+     10
+    ],
+    [
+     10,
+     4,
+     4,
+     4,
+     10
+    ],
+    [
+     10,
+     5,
+     3,
+     2,
+     28
+    ],
+    [
+     10,
+     5,
+     3,
+     3,
+     10
+    ],
+    [
+     10,
+     5,
+     3,
+     4,
+     10
+    ],
+    [
+     10,
+     5,
+     4,
+     2,
+     28
+    ],
+    [
+     10,
+     5,
+     4,
+     3,
+     10
+    ],
+    [
+     10,
+     5,
+     4,
+     4,
+     10
+    ],
+    [
+     10,
+     6,
+     3,
+     2,
+     16
+    ],
+    [
+     10,
+     6,
+     3,
+     3,
+     10
+    ],
+    [
+     10,
+     6,
+     3,
+     4,
+     10
+    ],
+    [
+     10,
+     6,
+     4,
+     2,
+     16
+    ],
+    [
+     10,
+     6,
+     4,
+     3,
+     10
+    ],
+    [
+     10,
+     6,
+     4,
+     4,
+     10
+    ],
+    [
+     10,
+     7,
+     2,
+     2,
+     36
+    ],
+    [
+     10,
+     7,
+     2,
+     3,
+     41
+    ],
+    [
+     10,
+     7,
+     2,
+     4,
+     41
+    ],
+    [
+     10,
+     7,
+     3,
+     2,
+     16
+    ],
+    [
+     10,
+     7,
+     3,
+     3,
+     10
+    ],
+    [
+     10,
+     7,
+     3,
+     4,
+     10
+    ],
+    [
+     10,
+     7,
+     4,
+     2,
+     16
+    ],
+    [
+     10,
+     7,
+     4,
+     3,
+     10
+    ],
+    [
+     10,
+     7,
+     4,
+     4,
+     10
+    ]
+   ],
+   "search_space_edges": {
+    "grid_mw_tested": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "note": "grid 3 and 8 MW were NOT in the Round 5 space; 4 MW is the lowest tested, so 'the minimum feasible grid' is a property of the search space, not a finding"
+   },
+   "frontier_all_feasible_have_8_chargers": false,
+   "feasible_by_chargers": {
+    "6": 0,
+    "7": 0,
+    "8": 25,
+    "9": 25,
+    "10": 25
+   }
+  }
+ },
+ "round1_recheck": {
+  "configs": 42,
+  "pareto_independent": 9,
+  "matches_reported": true,
+  "flaw": "peak_mw = chargers x 0.5 x utilization, so a lower utilization always lowers peak with no cost; the Pareto set therefore contains only utilization 0.5. Utilization is a free variable, not a design choice (the round-1 'key discovery' is confirmed and explained)."
+ },
+ "holdout_independence": {
+  "distinct_train_patterns": 30,
+  "distinct_holdout_patterns": 60,
+  "patterns_in_both": 0,
+  "same_conditions_in_both": true,
+  "what_hold_out_tests": "different random jitter of arrival times (each arrival shifted by -5, 0 or +5 min) on the SAME 54 disruption conditions. It does not test different disruption timing, severity beyond 0.25-0.75, durations beyond 60-120, battery state, aircraft energy variability or arrival rates outside 4-6 min.",
+  "fixed_disruption_start_min": 30
+ },
+ "interruptions_baseline_metrics": {
+  "original_7_4_2_1": {
+   "search_seeds": {
+    "runs": 540,
+    "pass_original": 498,
+    "pass_strict": 498,
+    "worst_wait": 69.0,
+    "worst_finish": 185.0,
+    "worst_delay": 69.0,
+    "interrupted_runs": 158,
+    "max_interrupted_jobs": 2,
+    "max_paused_job_steps": 4,
+    "max_unmet_kwh": 0.0,
+    "incomplete_runs": 0,
+    "conservation_max_err": 2.7284841053187847e-12,
+    "soc_violations": 0,
+    "power_violations": 0
+   },
+   "original_holdout_seeds": {
+    "runs": 1080,
+    "pass_original": 985,
+    "pass_strict": 985,
+    "worst_wait": 71.0,
+    "worst_finish": 185.0,
+    "worst_delay": 71.0,
+    "interrupted_runs": 316,
+    "max_interrupted_jobs": 3,
+    "max_paused_job_steps": 6,
+    "max_unmet_kwh": 0.0,
+    "incomplete_runs": 0,
+    "conservation_max_err": 3.637978807091713e-12,
+    "soc_violations": 0,
+    "power_violations": 0
+   }
+  },
+  "round4_8_8_2_1": {
+   "search_seeds": {
+    "runs": 540,
+    "pass_original": 540,
+    "pass_strict": 540,
+    "worst_wait": 28.0,
+    "worst_finish": 175.0,
+    "worst_delay": 28.0,
+    "interrupted_runs": 20,
+    "max_interrupted_jobs": 1,
+    "max_paused_job_steps": 1,
+    "max_unmet_kwh": 0.0,
+    "incomplete_runs": 0,
+    "conservation_max_err": 2.7284841053187847e-12,
+    "soc_violations": 0,
+    "power_violations": 0
+   },
+   "original_holdout_seeds": {
+    "runs": 1080,
+    "pass_original": 1080,
+    "pass_strict": 1080,
+    "worst_wait": 31.0,
+    "worst_finish": 175.0,
+    "worst_delay": 31.0,
+    "interrupted_runs": 50,
+    "max_interrupted_jobs": 1,
+    "max_paused_job_steps": 1,
+    "max_unmet_kwh": 0.0,
+    "incomplete_runs": 0,
+    "conservation_max_err": 3.637978807091713e-12,
+    "soc_violations": 0,
+    "power_violations": 0
+   }
+  },
+  "round5A_8_4_3_2": {
+   "search_seeds": {
+    "runs": 540,
+    "pass_original": 540,
+    "pass_strict": 537,
+    "worst_wait": 30.0,
+    "worst_finish": 175.0,
+    "worst_delay": 48.0,
+    "interrupted_runs": 77,
+    "max_interrupted_jobs": 4,
+    "max_paused_job_steps": 10,
+    "max_unmet_kwh": 0.0,
+    "incomplete_runs": 0,
+    "conservation_max_err": 3.637978807091713e-12,
+    "soc_violations": 0,
+    "power_violations": 0
+   },
+   "original_holdout_seeds": {
+    "runs": 1080,
+    "pass_original": 1080,
+    "pass_strict": 1068,
+    "worst_wait": 40.0,
+    "worst_finish": 180.0,
+    "worst_delay": 52.0,
+    "interrupted_runs": 167,
+    "max_interrupted_jobs": 4,
+    "max_paused_job_steps": 11,
+    "max_unmet_kwh": 0.0,
+    "incomplete_runs": 0,
+    "conservation_max_err": 3.637978807091713e-12,
+    "soc_violations": 0,
+    "power_violations": 0
+   }
+  },
+  "round5B_8_7_2_2": {
+   "search_seeds": {
+    "runs": 540,
+    "pass_original": 540,
+    "pass_strict": 540,
+    "worst_wait": 36.0,
+    "worst_finish": 175.0,
+    "worst_delay": 36.0,
+    "interrupted_runs": 36,
+    "max_interrupted_jobs": 4,
+    "max_paused_job_steps": 10,
+    "max_unmet_kwh": 0.0,
+    "incomplete_runs": 0,
+    "conservation_max_err": 2.7284841053187847e-12,
+    "soc_violations": 0,
+    "power_violations": 0
+   },
+   "original_holdout_seeds": {
+    "runs": 1080,
+    "pass_original": 1080,
+    "pass_strict": 1080,
+    "worst_wait": 37.0,
+    "worst_finish": 175.0,
+    "worst_delay": 37.0,
+    "interrupted_runs": 83,
+    "max_interrupted_jobs": 4,
+    "max_paused_job_steps": 11,
+    "max_unmet_kwh": 0.0,
+    "incomplete_runs": 0,
+    "conservation_max_err": 3.637978807091713e-12,
+    "soc_violations": 0,
+    "power_violations": 0
+   }
+  }
+ },
+ "sensitivity": {
+  "eff90": {
+   "conditions": 54,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {
+    "efficiency": 0.9
+   },
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 67,
+   "survive_strict_rule": 67,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 540,
+     "pass_original": 477,
+     "pass_strict": 477,
+     "worst_wait": 75.0,
+     "worst_finish": 180.0,
+     "worst_delay": 75.0,
+     "interrupted_runs": 203,
+     "max_interrupted_jobs": 4,
+     "max_paused_job_steps": 7,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 4.547473508864641e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 27.0,
+     "worst_finish": 175.0,
+     "worst_delay": 27.0,
+     "interrupted_runs": 40,
+     "max_interrupted_jobs": 1,
+     "max_paused_job_steps": 1,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 540,
+     "pass_original": 513,
+     "pass_strict": 513,
+     "worst_wait": 58.0,
+     "worst_finish": 180.0,
+     "worst_delay": 58.0,
+     "interrupted_runs": 112,
+     "max_interrupted_jobs": 4,
+     "max_paused_job_steps": 12,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 6.366462912410498e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 42.0,
+     "worst_finish": 175.0,
+     "worst_delay": 42.0,
+     "interrupted_runs": 72,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 7,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 12
+  },
+  "eff80": {
+   "conditions": 54,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {
+    "efficiency": 0.8
+   },
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 54,
+   "survive_strict_rule": 54,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 540,
+     "pass_original": 465,
+     "pass_strict": 465,
+     "worst_wait": 79.0,
+     "worst_finish": 195.0,
+     "worst_delay": 79.0,
+     "interrupted_runs": 215,
+     "max_interrupted_jobs": 5,
+     "max_paused_job_steps": 9,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 5.4569682106375694e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 27.0,
+     "worst_finish": 175.0,
+     "worst_delay": 27.0,
+     "interrupted_runs": 40,
+     "max_interrupted_jobs": 1,
+     "max_paused_job_steps": 1,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 540,
+     "pass_original": 507,
+     "pass_strict": 507,
+     "worst_wait": 69.0,
+     "worst_finish": 180.0,
+     "worst_delay": 69.0,
+     "interrupted_runs": 115,
+     "max_interrupted_jobs": 4,
+     "max_paused_job_steps": 11,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 5.4569682106375694e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 540,
+     "pass_original": 527,
+     "pass_strict": 527,
+     "worst_wait": 53.0,
+     "worst_finish": 180.0,
+     "worst_delay": 53.0,
+     "interrupted_runs": 88,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 8,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 13
+  },
+  "reserve20": {
+   "conditions": 54,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {
+    "soc_min": 0.2
+   },
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 54,
+   "survive_strict_rule": 54,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 540,
+     "pass_original": 465,
+     "pass_strict": 465,
+     "worst_wait": 79.0,
+     "worst_finish": 195.0,
+     "worst_delay": 79.0,
+     "interrupted_runs": 215,
+     "max_interrupted_jobs": 5,
+     "max_paused_job_steps": 9,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 5.4569682106375694e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 27.0,
+     "worst_finish": 175.0,
+     "worst_delay": 27.0,
+     "interrupted_runs": 40,
+     "max_interrupted_jobs": 1,
+     "max_paused_job_steps": 1,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 540,
+     "pass_original": 507,
+     "pass_strict": 507,
+     "worst_wait": 69.0,
+     "worst_finish": 180.0,
+     "worst_delay": 69.0,
+     "interrupted_runs": 115,
+     "max_interrupted_jobs": 4,
+     "max_paused_job_steps": 11,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 5.4569682106375694e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 540,
+     "pass_original": 527,
+     "pass_strict": 527,
+     "worst_wait": 53.0,
+     "worst_finish": 180.0,
+     "worst_delay": 53.0,
+     "interrupted_runs": 88,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 8,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 13
+  },
+  "soc50": {
+   "conditions": 54,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {
+    "soc0": 0.5
+   },
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 11,
+   "survive_strict_rule": 11,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 540,
+     "pass_original": 440,
+     "pass_strict": 440,
+     "worst_wait": 89.0,
+     "worst_finish": 210.0,
+     "worst_delay": 89.0,
+     "interrupted_runs": 241,
+     "max_interrupted_jobs": 5,
+     "max_paused_job_steps": 8,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 4.547473508864641e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 540,
+     "pass_original": 537,
+     "pass_strict": 537,
+     "worst_wait": 48.0,
+     "worst_finish": 175.0,
+     "worst_delay": 48.0,
+     "interrupted_runs": 76,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 6,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 540,
+     "pass_original": 468,
+     "pass_strict": 468,
+     "worst_wait": 82.0,
+     "worst_finish": 185.0,
+     "worst_delay": 82.0,
+     "interrupted_runs": 206,
+     "max_interrupted_jobs": 5,
+     "max_paused_job_steps": 12,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 4.547473508864641e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 540,
+     "pass_original": 506,
+     "pass_strict": 506,
+     "worst_wait": 69.0,
+     "worst_finish": 180.0,
+     "worst_delay": 69.0,
+     "interrupted_runs": 137,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 7,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 13
+  },
+  "start0": {
+   "conditions": 54,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {
+    "disruption_start": 0.0
+   },
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 75,
+   "survive_strict_rule": 75,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 540,
+     "pass_original": 510,
+     "pass_strict": 510,
+     "worst_wait": 63.0,
+     "worst_finish": 180.0,
+     "worst_delay": 63.0,
+     "interrupted_runs": 0,
+     "max_interrupted_jobs": 0,
+     "max_paused_job_steps": 0,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 4.547473508864641e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 27.0,
+     "worst_finish": 175.0,
+     "worst_delay": 27.0,
+     "interrupted_runs": 0,
+     "max_interrupted_jobs": 0,
+     "max_paused_job_steps": 0,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 41.0,
+     "worst_finish": 175.0,
+     "worst_delay": 41.0,
+     "interrupted_runs": 54,
+     "max_interrupted_jobs": 4,
+     "max_paused_job_steps": 8,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 4.547473508864641e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 39.0,
+     "worst_finish": 175.0,
+     "worst_delay": 39.0,
+     "interrupted_runs": 38,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 7,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 12
+  },
+  "start60": {
+   "conditions": 54,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {
+    "disruption_start": 60.0
+   },
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 75,
+   "survive_strict_rule": 75,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 540,
+     "pass_original": 513,
+     "pass_strict": 513,
+     "worst_wait": 58.0,
+     "worst_finish": 200.0,
+     "worst_delay": 58.0,
+     "interrupted_runs": 212,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 6,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 24.0,
+     "worst_finish": 175.0,
+     "worst_delay": 24.0,
+     "interrupted_runs": 58,
+     "max_interrupted_jobs": 2,
+     "max_paused_job_steps": 2,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 24.0,
+     "worst_finish": 175.0,
+     "worst_delay": 24.0,
+     "interrupted_runs": 58,
+     "max_interrupted_jobs": 2,
+     "max_paused_job_steps": 2,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 24.0,
+     "worst_finish": 175.0,
+     "worst_delay": 24.0,
+     "interrupted_runs": 46,
+     "max_interrupted_jobs": 2,
+     "max_paused_job_steps": 2,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 12
+  },
+  "start120": {
+   "conditions": 54,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {
+    "disruption_start": 120.0
+   },
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 75,
+   "survive_strict_rule": 75,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 17.0,
+     "worst_finish": 180.0,
+     "worst_delay": 17.0,
+     "interrupted_runs": 66,
+     "max_interrupted_jobs": 1,
+     "max_paused_job_steps": 3,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 5.4569682106375694e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 11.0,
+     "worst_finish": 175.0,
+     "worst_delay": 11.0,
+     "interrupted_runs": 0,
+     "max_interrupted_jobs": 0,
+     "max_paused_job_steps": 0,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 11.0,
+     "worst_finish": 175.0,
+     "worst_delay": 11.0,
+     "interrupted_runs": 0,
+     "max_interrupted_jobs": 0,
+     "max_paused_job_steps": 0,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 4.547473508864641e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 11.0,
+     "worst_finish": 175.0,
+     "worst_delay": 11.0,
+     "interrupted_runs": 0,
+     "max_interrupted_jobs": 0,
+     "max_paused_job_steps": 0,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 12
+  },
+  "start240": {
+   "conditions": 54,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {
+    "disruption_start": 240.0
+   },
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 75,
+   "survive_strict_rule": 75,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 17.0,
+     "worst_finish": 175.0,
+     "worst_delay": 17.0,
+     "interrupted_runs": 0,
+     "max_interrupted_jobs": 0,
+     "max_paused_job_steps": 0,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 11.0,
+     "worst_finish": 175.0,
+     "worst_delay": 11.0,
+     "interrupted_runs": 0,
+     "max_interrupted_jobs": 0,
+     "max_paused_job_steps": 0,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 11.0,
+     "worst_finish": 175.0,
+     "worst_delay": 11.0,
+     "interrupted_runs": 0,
+     "max_interrupted_jobs": 0,
+     "max_paused_job_steps": 0,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 11.0,
+     "worst_finish": 175.0,
+     "worst_delay": 11.0,
+     "interrupted_runs": 0,
+     "max_interrupted_jobs": 0,
+     "max_paused_job_steps": 0,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 12
+  },
+  "severe": {
+   "conditions": 36,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {},
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 0,
+   "survive_strict_rule": 0,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 360,
+     "pass_original": 60,
+     "pass_strict": 60,
+     "worst_wait": 107.0,
+     "worst_finish": 220.0,
+     "worst_delay": 107.0,
+     "interrupted_runs": 360,
+     "max_interrupted_jobs": 5,
+     "max_paused_job_steps": 20,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 360,
+     "pass_original": 102,
+     "pass_strict": 102,
+     "worst_wait": 107.0,
+     "worst_finish": 210.0,
+     "worst_delay": 107.0,
+     "interrupted_runs": 342,
+     "max_interrupted_jobs": 5,
+     "max_paused_job_steps": 20,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 360,
+     "pass_original": 225,
+     "pass_strict": 210,
+     "worst_wait": 87.0,
+     "worst_finish": 205.0,
+     "worst_delay": 87.0,
+     "interrupted_runs": 306,
+     "max_interrupted_jobs": 7,
+     "max_paused_job_steps": 29,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 360,
+     "pass_original": 180,
+     "pass_strict": 180,
+     "worst_wait": 101.0,
+     "worst_finish": 210.0,
+     "worst_delay": 102.0,
+     "interrupted_runs": 279,
+     "max_interrupted_jobs": 7,
+     "max_paused_job_steps": 53,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 6.366462912410498e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 8
+  },
+  "long": {
+   "conditions": 54,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {},
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 75,
+   "survive_strict_rule": 72,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 540,
+     "pass_original": 348,
+     "pass_strict": 348,
+     "worst_wait": 108.0,
+     "worst_finish": 250.0,
+     "worst_delay": 108.0,
+     "interrupted_runs": 242,
+     "max_interrupted_jobs": 5,
+     "max_paused_job_steps": 8,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 7.275957614183426e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 27.0,
+     "worst_finish": 175.0,
+     "worst_delay": 27.0,
+     "interrupted_runs": 40,
+     "max_interrupted_jobs": 1,
+     "max_paused_job_steps": 1,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 534,
+     "worst_wait": 27.0,
+     "worst_finish": 185.0,
+     "worst_delay": 48.0,
+     "interrupted_runs": 160,
+     "max_interrupted_jobs": 4,
+     "max_paused_job_steps": 11,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 32.0,
+     "worst_finish": 175.0,
+     "worst_delay": 32.0,
+     "interrupted_runs": 72,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 6,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 13
+  },
+  "lost3": {
+   "conditions": 18,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {},
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 50,
+   "survive_strict_rule": 48,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 180,
+     "pass_original": 138,
+     "pass_strict": 138,
+     "worst_wait": 69.0,
+     "worst_finish": 180.0,
+     "worst_delay": 69.0,
+     "interrupted_runs": 126,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 6,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 180,
+     "pass_original": 171,
+     "pass_strict": 171,
+     "worst_wait": 48.0,
+     "worst_finish": 175.0,
+     "worst_delay": 48.0,
+     "interrupted_runs": 72,
+     "max_interrupted_jobs": 2,
+     "max_paused_job_steps": 3,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 180,
+     "pass_original": 171,
+     "pass_strict": 171,
+     "worst_wait": 48.0,
+     "worst_finish": 175.0,
+     "worst_delay": 48.0,
+     "interrupted_runs": 72,
+     "max_interrupted_jobs": 2,
+     "max_paused_job_steps": 3,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 4.547473508864641e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 180,
+     "pass_original": 171,
+     "pass_strict": 171,
+     "worst_wait": 48.0,
+     "worst_finish": 175.0,
+     "worst_delay": 48.0,
+     "interrupted_runs": 72,
+     "max_interrupted_jobs": 2,
+     "max_paused_job_steps": 3,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 5
+  },
+  "surge": {
+   "conditions": 36,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {},
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 19,
+   "survive_strict_rule": 18,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 360,
+     "pass_original": 94,
+     "pass_strict": 94,
+     "worst_wait": 108.0,
+     "worst_finish": 180.0,
+     "worst_delay": 108.0,
+     "interrupted_runs": 204,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 5,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 360,
+     "pass_original": 240,
+     "pass_strict": 240,
+     "worst_wait": 61.0,
+     "worst_finish": 140.0,
+     "worst_delay": 61.0,
+     "interrupted_runs": 144,
+     "max_interrupted_jobs": 2,
+     "max_paused_job_steps": 3,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 360,
+     "pass_original": 240,
+     "pass_strict": 231,
+     "worst_wait": 61.0,
+     "worst_finish": 155.0,
+     "worst_delay": 61.0,
+     "interrupted_runs": 147,
+     "max_interrupted_jobs": 4,
+     "max_paused_job_steps": 8,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.7284841053187847e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 360,
+     "pass_original": 258,
+     "pass_strict": 256,
+     "worst_wait": 61.0,
+     "worst_finish": 145.0,
+     "worst_delay": 61.0,
+     "interrupted_runs": 140,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 4,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.637978807091713e-12,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 8
+  },
+  "dt1": {
+   "conditions": 54,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {
+    "dt_min": 1
+   },
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 75,
+   "survive_strict_rule": 75,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 540,
+     "pass_original": 496,
+     "pass_strict": 496,
+     "worst_wait": 69.0,
+     "worst_finish": 180.0,
+     "worst_delay": 69.0,
+     "interrupted_runs": 206,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 30,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 1.1823431123048067e-11,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 25.0,
+     "worst_finish": 173.0,
+     "worst_delay": 25.0,
+     "interrupted_runs": 72,
+     "max_interrupted_jobs": 2,
+     "max_paused_job_steps": 14,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 1.0913936421275139e-11,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 25.0,
+     "worst_finish": 177.0,
+     "worst_delay": 39.0,
+     "interrupted_runs": 111,
+     "max_interrupted_jobs": 6,
+     "max_paused_job_steps": 50,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 1.4551915228366852e-11,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 26.0,
+     "worst_finish": 173.0,
+     "worst_delay": 29.0,
+     "interrupted_runs": 78,
+     "max_interrupted_jobs": 5,
+     "max_paused_job_steps": 42,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 1.8189894035458565e-11,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 48
+  },
+  "energy_var": {
+   "conditions": 54,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {
+    "dt_min": 1,
+    "vary_energy": true
+   },
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 75,
+   "survive_strict_rule": 75,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 540,
+     "pass_original": 498,
+     "pass_strict": 498,
+     "worst_wait": 69.0,
+     "worst_finish": 186.0,
+     "worst_delay": 69.0,
+     "interrupted_runs": 206,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 48,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 1.4551915228366852e-11,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 27.0,
+     "worst_finish": 179.0,
+     "worst_delay": 27.0,
+     "interrupted_runs": 68,
+     "max_interrupted_jobs": 2,
+     "max_paused_job_steps": 15,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 1.1823431123048067e-11,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 27.0,
+     "worst_finish": 180.0,
+     "worst_delay": 40.0,
+     "interrupted_runs": 107,
+     "max_interrupted_jobs": 5,
+     "max_paused_job_steps": 60,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 1.6370904631912708e-11,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 31.0,
+     "worst_finish": 179.0,
+     "worst_delay": 31.0,
+     "interrupted_runs": 73,
+     "max_interrupted_jobs": 5,
+     "max_paused_job_steps": 66,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 1.3642420526593924e-11,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 47
+  },
+  "realistic": {
+   "conditions": 54,
+   "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309
+   ],
+   "kw": {
+    "dt_min": 1,
+    "efficiency": 0.9,
+    "soc_min": 0.1,
+    "soc0": 0.9,
+    "vary_energy": true
+   },
+   "feasible_designs_tested": 75,
+   "survive_original_rule": 45,
+   "survive_strict_rule": 45,
+   "named": {
+    "original_7_4_2_1": {
+     "runs": 540,
+     "pass_original": 471,
+     "pass_strict": 471,
+     "worst_wait": 79.0,
+     "worst_finish": 203.0,
+     "worst_delay": 79.0,
+     "interrupted_runs": 241,
+     "max_interrupted_jobs": 5,
+     "max_paused_job_steps": 80,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 2.637534635141492e-11,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round4_8_8_2_1": {
+     "runs": 540,
+     "pass_original": 540,
+     "pass_strict": 540,
+     "worst_wait": 29.0,
+     "worst_finish": 179.0,
+     "worst_delay": 29.0,
+     "interrupted_runs": 80,
+     "max_interrupted_jobs": 3,
+     "max_paused_job_steps": 21,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 1.1823431123048067e-11,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5A_8_4_3_2": {
+     "runs": 540,
+     "pass_original": 501,
+     "pass_strict": 501,
+     "worst_wait": 69.0,
+     "worst_finish": 186.0,
+     "worst_delay": 69.0,
+     "interrupted_runs": 141,
+     "max_interrupted_jobs": 6,
+     "max_paused_job_steps": 73,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 3.001332515850663e-11,
+     "soc_violations": 0,
+     "power_violations": 0
+    },
+    "round5B_8_7_2_2": {
+     "runs": 540,
+     "pass_original": 525,
+     "pass_strict": 525,
+     "worst_wait": 53.0,
+     "worst_finish": 186.0,
+     "worst_delay": 53.0,
+     "interrupted_runs": 132,
+     "max_interrupted_jobs": 5,
+     "max_paused_job_steps": 72,
+     "max_unmet_kwh": 0.0,
+     "incomplete_runs": 0,
+     "conservation_max_err": 1.2732925824820995e-11,
+     "soc_violations": 0,
+     "power_violations": 0
+    }
+   },
+   "seconds": 50
+  }
+ }
+}

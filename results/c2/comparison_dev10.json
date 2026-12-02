@@ -1,0 +1,409 @@
+{
+ "report": "C-v0.1 vs C-v0.2 development comparison (Dev-10, same stored retrieval)",
+ "synthetic": false,
+ "synthetic_notice": null,
+ "inputs": {
+  "c1": "results/run_C.json",
+  "c2": "results/c2/run_C2_dev10_google_gemini-2.5-flash.json",
+  "c2_spec": "C-v0.2/88607d9a79a4",
+  "c2_model": "google/gemini-2.5-flash",
+  "c1_spec": "C-v0.1/26ee306a69d6",
+  "c1_model": "google/gemini-2.5-flash"
+ },
+ "caveats": [
+  "development questions were used to design C-v0.2: before/after only, not an evaluation",
+  "valid quotation != correct claim; semantic_entailment is not_checked in both systems",
+  "wording flags are heuristic (false positives and negatives expected)",
+  "claim coverage is undefined for C-v0.1 (no claims)",
+  "C-v0.1 latency was not recorded",
+  "no human gold labels exist yet: nothing here is accuracy"
+ ],
+ "aggregate": {
+  "questions": 10,
+  "c1": {
+   "citations_recorded_valid": 26,
+   "citations_recorded_rejected": 5,
+   "citations_valid_qv1": 27,
+   "total_cost_usd": 0.027678,
+   "labels": {
+    "Found": 8,
+    "Needs review": 2
+   }
+  },
+  "c2": {
+   "claims": 2,
+   "claims_with_valid_citation": 2,
+   "claims_supported": 2,
+   "claims_partial": 0,
+   "claims_unsupported": 0,
+   "dependency_failures": 0,
+   "claims_structurally_validated": 2,
+   "citations_valid": 2,
+   "citations_rejected": 0,
+   "wording_flags_high": 0,
+   "wording_flags_review": 0,
+   "review_status": {
+    "Needs review": 8,
+    "Supported with review flags": 2
+   },
+   "labels": {
+    "Found": 2,
+    "Needs review": 8
+   },
+   "total_cost_usd": 0.044957,
+   "total_latency_s": 56.227,
+   "accounting": {
+    "logical_calls": 13,
+    "http_requests": 12,
+    "http_ok": 11,
+    "http_failed": 1,
+    "retries": 0,
+    "prompt_tokens": 59938,
+    "completion_tokens": 13160,
+    "total_tokens": 73098,
+    "requests_without_usage": 0,
+    "provider_cost_usd_reported": 0.044957,
+    "cost_reports": 11,
+    "finish_reasons": {
+     "stop": 3,
+     "length": 8
+    },
+    "caps": {
+     "max_requests": 12,
+     "max_total_tokens": 150000,
+     "max_output_tokens": 1600
+    },
+    "note": "counts come from the provider's usage field; failed requests have no usage and may still be billed",
+    "cost_control": {
+     "kind": "client-side conservative upper bound; NOT a provider-side hard cap",
+     "max_cost_usd": 0.11,
+     "upper_bound_spent_usd": 0.054,
+     "price_in_per_m": 0.3,
+     "price_out_per_m": 2.5,
+     "price_margin": 1.3,
+     "attempts_charged_worst_case": 1,
+     "token_estimate_exceeded": 0,
+     "est_scale": 1.0
+    },
+    "budget_exhausted": "HTTP request cap reached (12/12, retries included)"
+   },
+   "claim_coverage": {
+    "numerator": 2,
+    "denominator": 2,
+    "fraction": 1.0
+   }
+  },
+  "c1_acceptance_recorded": {
+   "numerator": 26,
+   "denominator": 31,
+   "fraction": 0.839
+  },
+  "c2_acceptance": {
+   "numerator": 2,
+   "denominator": 2,
+   "fraction": 1.0
+  }
+ },
+ "per_question": [
+  {
+   "id": "PBC-01",
+   "c1": {
+    "label": "Found",
+    "citations_valid_recorded": 1,
+    "citations_rejected_recorded": 0,
+    "citations_valid_qv1": 1,
+    "cost_usd": 0.0021777,
+    "latency_s": null
+   },
+   "c2": {
+    "label": "Found",
+    "model_label": "Found",
+    "review_status": "Supported with review flags",
+    "claims": 1,
+    "claims_with_valid_citation": 1,
+    "claims_supported": 1,
+    "claims_partial": 0,
+    "claims_unsupported": 0,
+    "dependency_failures": 0,
+    "claims_structurally_validated": 1,
+    "citations_valid": 1,
+    "citations_rejected": 0,
+    "wording_flags_high": 0,
+    "wording_flags_review": 0,
+    "unresolved_cross_refs_on_cited_pages": 1,
+    "cost_usd": 0.0022853,
+    "latency_s": 1.876
+   }
+  },
+  {
+   "id": "PBC-02",
+   "c1": {
+    "label": "Needs review",
+    "citations_valid_recorded": 0,
+    "citations_rejected_recorded": 1,
+    "citations_valid_qv1": 1,
+    "cost_usd": 0.0022184,
+    "latency_s": null
+   },
+   "c2": {
+    "label": "Found",
+    "model_label": "Found",
+    "review_status": "Supported with review flags",
+    "claims": 1,
+    "claims_with_valid_citation": 1,
+    "claims_supported": 1,
+    "claims_partial": 0,
+    "claims_unsupported": 0,
+    "dependency_failures": 0,
+    "claims_structurally_validated": 1,
+    "citations_valid": 1,
+    "citations_rejected": 0,
+    "wording_flags_high": 0,
+    "wording_flags_review": 0,
+    "unresolved_cross_refs_on_cited_pages": 1,
+    "cost_usd": 0.0022735,
+    "latency_s": 1.49
+   }
+  },
+  {
+   "id": "PBC-03",
+   "c1": {
+    "label": "Found",
+    "citations_valid_recorded": 4,
+    "citations_rejected_recorded": 1,
+    "citations_valid_qv1": 4,
+    "cost_usd": 0.0036031,
+    "latency_s": null
+   },
+   "c2": {
+    "label": "Needs review",
+    "model_label": null,
+    "review_status": "Needs review",
+    "claims": 0,
+    "claims_with_valid_citation": 0,
+    "claims_supported": 0,
+    "claims_partial": 0,
+    "claims_unsupported": 0,
+    "dependency_failures": 0,
+    "claims_structurally_validated": 0,
+    "citations_valid": 0,
+    "citations_rejected": 0,
+    "wording_flags_high": 0,
+    "wording_flags_review": 0,
+    "unresolved_cross_refs_on_cited_pages": 0,
+    "cost_usd": 0.00412178,
+    "latency_s": 13.506
+   }
+  },
+  {
+   "id": "PBC-04",
+   "c1": {
+    "label": "Found",
+    "citations_valid_recorded": 5,
+    "citations_rejected_recorded": 0,
+    "citations_valid_qv1": 5,
+    "cost_usd": 0.0033268,
+    "latency_s": null
+   },
+   "c2": {
+    "label": "Needs review",
+    "model_label": null,
+    "review_status": "Needs review",
+    "claims": 0,
+    "claims_with_valid_citation": 0,
+    "claims_supported": 0,
+    "claims_partial": 0,
+    "claims_unsupported": 0,
+    "dependency_failures": 0,
+    "claims_structurally_validated": 0,
+    "citations_valid": 0,
+    "citations_rejected": 0,
+    "wording_flags_high": 0,
+    "wording_flags_review": 0,
+    "unresolved_cross_refs_on_cited_pages": 0,
+    "cost_usd": 0.00427117,
+    "latency_s": 13.074
+   }
+  },
+  {
+   "id": "PBC-05",
+   "c1": {
+    "label": "Found",
+    "citations_valid_recorded": 5,
+    "citations_rejected_recorded": 1,
+    "citations_valid_qv1": 5,
+    "cost_usd": 0.0032586,
+    "latency_s": null
+   },
+   "c2": {
+    "label": "Needs review",
+    "model_label": null,
+    "review_status": "Needs review",
+    "claims": 0,
+    "claims_with_valid_citation": 0,
+    "claims_supported": 0,
+    "claims_partial": 0,
+    "claims_unsupported": 0,
+    "dependency_failures": 0,
+    "claims_structurally_validated": 0,
+    "citations_valid": 0,
+    "citations_rejected": 0,
+    "wording_flags_high": 0,
+    "wording_flags_review": 0,
+    "unresolved_cross_refs_on_cited_pages": 0,
+    "cost_usd": 0.0043323,
+    "latency_s": 12.808
+   }
+  },
+  {
+   "id": "PBC-06",
+   "c1": {
+    "label": "Found",
+    "citations_valid_recorded": 1,
+    "citations_rejected_recorded": 1,
+    "citations_valid_qv1": 1,
+    "cost_usd": 0.0024914,
+    "latency_s": null
+   },
+   "c2": {
+    "label": "Needs review",
+    "model_label": null,
+    "review_status": "Needs review",
+    "claims": 0,
+    "claims_with_valid_citation": 0,
+    "claims_supported": 0,
+    "claims_partial": 0,
+    "claims_unsupported": 0,
+    "dependency_failures": 0,
+    "claims_structurally_validated": 0,
+    "citations_valid": 0,
+    "citations_rejected": 0,
+    "wording_flags_high": 0,
+    "wording_flags_review": 0,
+    "unresolved_cross_refs_on_cited_pages": 0,
+    "cost_usd": 0.00419914,
+    "latency_s": 12.365
+   }
+  },
+  {
+   "id": "PBC-07",
+   "c1": {
+    "label": "Needs review",
+    "citations_valid_recorded": 0,
+    "citations_rejected_recorded": 0,
+    "citations_valid_qv1": null,
+    "cost_usd": 0.0018019,
+    "latency_s": null
+   },
+   "c2": {
+    "label": "Needs review",
+    "model_label": "NoEvidence",
+    "review_status": "Needs review",
+    "claims": 0,
+    "claims_with_valid_citation": 0,
+    "claims_supported": 0,
+    "claims_partial": 0,
+    "claims_unsupported": 0,
+    "dependency_failures": 0,
+    "claims_structurally_validated": 0,
+    "citations_valid": 0,
+    "citations_rejected": 0,
+    "wording_flags_high": 0,
+    "wording_flags_review": 0,
+    "unresolved_cross_refs_on_cited_pages": 0,
+    "cost_usd": 0.00137211,
+    "latency_s": 0.797
+   }
+  },
+  {
+   "id": "PBC-08",
+   "c1": {
+    "label": "Found",
+    "citations_valid_recorded": 3,
+    "citations_rejected_recorded": 0,
+    "citations_valid_qv1": 3,
+    "cost_usd": 0.0028811,
+    "latency_s": null
+   },
+   "c2": {
+    "label": "Needs review",
+    "model_label": null,
+    "review_status": "Needs review",
+    "claims": 0,
+    "claims_with_valid_citation": 0,
+    "claims_supported": 0,
+    "claims_partial": 0,
+    "claims_unsupported": 0,
+    "dependency_failures": 0,
+    "claims_structurally_validated": 0,
+    "citations_valid": 0,
+    "citations_rejected": 0,
+    "wording_flags_high": 0,
+    "wording_flags_review": 0,
+    "unresolved_cross_refs_on_cited_pages": 0,
+    "cost_usd": null,
+    "latency_s": 0.287
+   }
+  },
+  {
+   "id": "PBC-09",
+   "c1": {
+    "label": "Found",
+    "citations_valid_recorded": 6,
+    "citations_rejected_recorded": 1,
+    "citations_valid_qv1": 6,
+    "cost_usd": 0.0037113,
+    "latency_s": null
+   },
+   "c2": {
+    "label": "Needs review",
+    "model_label": null,
+    "review_status": "Needs review",
+    "claims": 0,
+    "claims_with_valid_citation": 0,
+    "claims_supported": 0,
+    "claims_partial": 0,
+    "claims_unsupported": 0,
+    "dependency_failures": 0,
+    "claims_structurally_validated": 0,
+    "citations_valid": 0,
+    "citations_rejected": 0,
+    "wording_flags_high": 0,
+    "wording_flags_review": 0,
+    "unresolved_cross_refs_on_cited_pages": 0,
+    "cost_usd": null,
+    "latency_s": 0.0
+   }
+  },
+  {
+   "id": "PBC-10",
+   "c1": {
+    "label": "Found",
+    "citations_valid_recorded": 1,
+    "citations_rejected_recorded": 0,
+    "citations_valid_qv1": 1,
+    "cost_usd": 0.0022075,
+    "latency_s": null
+   },
+   "c2": {
+    "label": "Needs review",
+    "model_label": null,
+    "review_status": "Needs review",
+    "claims": 0,
+    "claims_with_valid_citation": 0,
+    "claims_supported": 0,
+    "claims_partial": 0,
+    "claims_unsupported": 0,
+    "dependency_failures": 0,
+    "claims_structurally_validated": 0,
+    "citations_valid": 0,
+    "citations_rejected": 0,
+    "wording_flags_high": 0,
+    "wording_flags_review": 0,
+    "unresolved_cross_refs_on_cited_pages": 0,
+    "cost_usd": null,
+    "latency_s": 0.0
+   }
+  }
+ ]
+}

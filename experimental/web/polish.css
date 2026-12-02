@@ -1,0 +1,29 @@
+/* Visual and usability polish. Scoped to body.ux2; no logic. */
+body.ux2 .body{padding-bottom:96px}                       /* content never hides behind the primary action bar */
+body.ux2 .ask-fab{bottom:84px;right:14px}
+body.ux2 #ux-map-toggle{position:absolute;top:12px;right:12px;z-index:5;background:#fff;border:1px solid #cbd5e1;border-radius:20px;padding:7px 14px;font:600 13px system-ui;color:#134074;cursor:pointer;box-shadow:0 2px 8px rgba(15,23,42,.15)}
+body.ux2 #ux-map-toggle:focus-visible{outline:3px solid #134074;outline-offset:2px}
+body.ux2 #canvas{position:relative}
+/* map is the hero while exploring; when investigating, the map shrinks so results get room */
+@media(min-width:821px){
+ body.ux2[data-stage=plan] .shell{grid-template-columns:minmax(0,50fr) minmax(420px,50fr)}
+ body.ux2[data-stage=plan].map-compact .shell,body.ux2[data-stage=understand].map-compact .shell{grid-template-columns:minmax(0,26fr) minmax(460px,74fr)}
+ body.ux2.map-hidden .shell{grid-template-columns:0 minmax(0,1fr)!important}
+ body.ux2.map-hidden #canvas{visibility:hidden;overflow:hidden}
+ body.ux2.map-hidden #ux-map-toggle{visibility:visible;position:fixed;left:12px;top:70px}
+}
+@media(max-width:820px){
+ body.ux2[data-stage=plan].map-compact .shell,body.ux2[data-stage=understand].map-compact .shell{grid-template-rows:22vh 1fr}
+ body.ux2.map-hidden .shell{grid-template-rows:0 1fr!important}
+ body.ux2.map-hidden #canvas{visibility:hidden}
+ body.ux2.map-hidden #ux-map-toggle{visibility:visible;position:fixed;left:12px;top:64px}
+ body.ux2 #bottom{display:none}                         /* camera tools collapse on small screens; Map layers button remains */
+}
+/* results: calmer type */
+#qi-card .qi-answer{font-size:14.5px;font-weight:400;line-height:1.5;color:#334155}
+#qi-card{border-radius:14px;box-shadow:0 1px 3px rgba(15,23,42,.06)}
+#qi-card .qi-v{font-variant-numeric:tabular-nums}
+@media(max-width:480px){#qi-card .qi-tiles{grid-template-columns:1fr 1fr}#qi-card .qi-tile:last-child{grid-column:1/-1}#qi-card .qi-bar{grid-template-columns:100px 1fr 46px}#qi-card .qi-row>*{flex:1 1 100%}}
+@media(prefers-reduced-motion:no-preference){#canvas,.shell{transition:grid-template-columns .25s}}
+body.ux2 #ux-view-toggle{position:absolute;top:56px;right:12px;z-index:5;background:#fff;border:1px solid #cbd5e1;border-radius:20px;padding:7px 14px;font:600 13px system-ui;color:#134074;cursor:pointer;box-shadow:0 2px 8px rgba(15,23,42,.15)}body.ux2 #ux-view-toggle:focus-visible{outline:3px solid #134074;outline-offset:2px}body.ux2.map-hidden #ux-view-toggle{display:none}
+@media(max-width:820px){body.ux2 .ask-fab{padding:8px 12px;font-size:12.5px}body.ux2[data-stage=plan] .ask-fab,body.ux2[data-stage=understand] .ask-fab{bottom:88px;right:8px}body.ux2 #ux-view-toggle{top:48px;right:8px;padding:5px 10px}body.ux2 #ux-map-toggle{right:8px;padding:5px 10px}}

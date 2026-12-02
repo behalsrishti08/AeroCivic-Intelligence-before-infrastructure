@@ -1,0 +1,269 @@
+{
+ "kind": "live_smoke",
+ "stage": "S",
+ "question": "For a 4-pad vertiport with 8 chargers near the SunTrax test facility, what could delay the project, are any FAA-recorded obstacles nearby, and who should the developer coordinate with first?",
+ "jurisdiction": "Polk County",
+ "context": {
+  "location": {
+   "lat": 28.10376,
+   "lon": -81.88522
+  },
+  "assumptions": {
+   "pads": 4,
+   "charging_units": 8,
+   "terminal": true
+  }
+ },
+ "status": "evidence_gap",
+ "stop_reason": "step_budget_exhausted",
+ "engine": {
+  "engine": "langgraph",
+  "python": "3.14.7",
+  "executable": "~/Desktop/AAM-Planning-Evidence/.venv/bin/python",
+  "langgraph_version": "1.2.24"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "llm_calls": 4,
+ "cost_usd_settled": 0.003755,
+ "wall_seconds": 5.06,
+ "model_events": [
+  {
+   "kind": "call",
+   "ms": 1132,
+   "input_tokens": 1081,
+   "output_tokens": 74,
+   "finish": "stop",
+   "cost_usd": 0.000728,
+   "usage_reported": true
+  },
+  {
+   "kind": "call",
+   "ms": 1292,
+   "input_tokens": 1299,
+   "output_tokens": 97,
+   "finish": "stop",
+   "cost_usd": 0.000904,
+   "usage_reported": true
+  },
+  {
+   "kind": "call",
+   "ms": 987,
+   "input_tokens": 1978,
+   "output_tokens": 60,
+   "finish": "stop",
+   "cost_usd": 0.001063,
+   "usage_reported": true
+  },
+  {
+   "kind": "call",
+   "ms": 1224,
+   "input_tokens": 1978,
+   "output_tokens": 59,
+   "finish": "stop",
+   "cost_usd": 0.001059,
+   "usage_reported": true
+  }
+ ],
+ "evidence_pages": [],
+ "gaps": [],
+ "trace": [
+  {
+   "seq": 1,
+   "node": "plan",
+   "tool": "planner",
+   "ms": 1132,
+   "error": null,
+   "llm_call": true,
+   "cost_usd": 0.0007282990000000001
+  },
+  {
+   "seq": 2,
+   "node": "act",
+   "tool": "obstacles_near",
+   "ms": 106,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 3,
+   "node": "assess",
+   "tool": "rules",
+   "ms": 0,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 4,
+   "node": "plan",
+   "tool": "planner",
+   "ms": 1292,
+   "error": null,
+   "llm_call": true,
+   "cost_usd": 0.0009040460000000001
+  },
+  {
+   "seq": 5,
+   "node": "act",
+   "tool": "development_findings",
+   "ms": 289,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 6,
+   "node": "assess",
+   "tool": "rules",
+   "ms": 0,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 7,
+   "node": "plan",
+   "tool": "planner",
+   "ms": 987,
+   "error": null,
+   "llm_call": true,
+   "cost_usd": 0.001063062
+  },
+  {
+   "seq": 8,
+   "node": "act",
+   "tool": "official_sources",
+   "ms": 0,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 9,
+   "node": "assess",
+   "tool": "rules",
+   "ms": 0,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 10,
+   "node": "plan",
+   "tool": "planner",
+   "ms": 1224,
+   "error": null,
+   "llm_call": true,
+   "cost_usd": 0.001059487
+  },
+  {
+   "seq": 11,
+   "node": "act",
+   "tool": "stakeholder_dependencies",
+   "ms": 1,
+   "error": "rejected_args: unknown jurisdiction",
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 12,
+   "node": "assess",
+   "tool": "rules",
+   "ms": 0,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 13,
+   "node": "finish",
+   "tool": "assemble",
+   "ms": 0,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "accounting": {
+  "planner_events": 4,
+  "requests_attempted": 4,
+  "requests_succeeded": 4,
+  "requests_rejected": 0,
+  "planner_events_not_sent": 0,
+  "billable_input_tokens": 6336,
+  "billable_output_tokens": 290,
+  "per_request": [
+   {
+    "n": 1,
+    "kind": "call",
+    "ms": 1132,
+    "http_status": null,
+    "input_tokens": 1081,
+    "output_tokens": 74,
+    "cost_usd": 0.000728,
+    "provider_error": null
+   },
+   {
+    "n": 2,
+    "kind": "call",
+    "ms": 1292,
+    "http_status": null,
+    "input_tokens": 1299,
+    "output_tokens": 97,
+    "cost_usd": 0.000904,
+    "provider_error": null
+   },
+   {
+    "n": 3,
+    "kind": "call",
+    "ms": 987,
+    "http_status": null,
+    "input_tokens": 1978,
+    "output_tokens": 60,
+    "cost_usd": 0.001063,
+    "provider_error": null
+   },
+   {
+    "n": 4,
+    "kind": "call",
+    "ms": 1224,
+    "http_status": null,
+    "input_tokens": 1978,
+    "output_tokens": 59,
+    "cost_usd": 0.001059,
+    "provider_error": null
+   }
+  ],
+  "cumulative_settled_usd": 0.003755,
+  "ledger": [
+   {
+    "t": 1796229943.673166,
+    "outcome": "ok",
+    "cost_usd": 0.0007282990000000001,
+    "cumulative_usd": 0.000728
+   },
+   {
+    "t": 1796229945.0735118,
+    "outcome": "ok",
+    "cost_usd": 0.0009040460000000001,
+    "cumulative_usd": 0.001632
+   },
+   {
+    "t": 1796229946.3524811,
+    "outcome": "ok",
+    "cost_usd": 0.001063062,
+    "cumulative_usd": 0.002695
+   },
+   {
+    "t": 1796229947.579066,
+    "outcome": "ok",
+    "cost_usd": 0.001059487,
+    "cumulative_usd": 0.003755
+   }
+  ],
+  "error_classes": []
+ },
+ "determination": "none",
+ "note": "Execution events are the real tool trace. No private reasoning is requested or stored. Not an evaluation result."
+}

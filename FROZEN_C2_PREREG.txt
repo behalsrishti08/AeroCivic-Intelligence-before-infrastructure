@@ -1,0 +1,15 @@
+# C-v0.2 pre-registration freeze (D8C). sha256, then path relative to the repo root. Verified by c2_stage_test.py before any live request.
+# Frozen: probe inputs, pass criteria, validators, C-v0.2 module, stage runner. Any edit after this line was written invalidates live stages until the user re-freezes.
+b92f39f2b1afbb83c8a996ac894fe14b490ec18ae0ef9c74086f7a3d78daf767  aam_baseline/c2_probes_v1.json
+17c7d724f8484c5c181ddcab4a59052411ef2eb3a68908b787d7b653df2c090f  aam_baseline/c2_probe_criteria.py
+fdbd1667c9f5ad472a7c219ab047fdc9129770e6a2a51f90a8b410da24f2d650  aam_baseline/c2_stage_test.py
+007381c7f5b37bdd8e802480c554e97ba56dd4c2fe1fe82b3fb1b8fb49e381ca  aam_baseline/system_c2_llm.py
+c3c495d189acf0fccfb844de921d779ff2fd7f6455f7b3eabcef5fd30fca0361  aam_baseline/quote_match.py
+f031fab048ce6838cb45f94542138b0346a538f63dbf38b8ab77737dc25e51df  aam_baseline/c2_checks.py
+622faa599f1a7ada5747b0b9193e2ba02a0e1f7ab64166ac47577db01f17afa0  aam_baseline/xref_index.py
+e23f709d5a7e3d4b51c400c4c391fe260fdb33aeff363aa582c5ab08295d6cb2  aam_baseline/system_c_llm.py
+cc784f80ace00d63fcab60b4842fda6692efdffb04935baa4e9adaf2ca18878a  results/run_C.json
+0e7157e9f94fe186ab7c40da88a22b337b93c1f200215835b0bc77082e05b572  results/trace_C.jsonl
+a13a147fed40ab6356337c92391c0179312e66d0aeb1cf5d6fbfa3c6c14b5414  results/passages.jsonl
+b37314ca6020ff067484ae5a2d6ac9c231fd20837de6c787a1a48fe5422965ea  results/juris.json
+99ab92b4df3bb523d2c45b635cb25d1279440a3b8e483e9387e7b1b887e4ff6a  results/annotations_run1.xlsx

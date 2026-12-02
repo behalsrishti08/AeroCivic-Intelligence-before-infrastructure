@@ -1,0 +1,14 @@
+{
+  "id": "nasa-vertiport-considerations",
+  "source": {"title": "Advanced Air Mobility Vertiport Considerations: A List and Overview", "authors": ["Nancy Mendonca", "James R. Murphy", "Michael D. Patterson", "Rex Alexander", "Gabriela Juarez", "Clint Harper"],
+    "publisher": "NASA (NTRS 20220007100), AIAA AVIATION Forum", "date": "2022-06-27", "url": "https://ntrs.nasa.gov/citations/20220007100"},
+  "categories": ["siting", "design", "regulations", "safety", "environmental impact", "social acceptance", "equity", "operational integration"],
+  "count_stated": "over 450 considerations from subject matter experts (NASA AAM Ecosystem Working Groups, October 2021)",
+  "individual_considerations_ingested": 0,
+  "reuse": "Distribution: Public. NTRS record says portions may include copyright-protected material; no specific licence stated. NOT reviewed. Do not ingest or redistribute the list until the user records a reuse review.",
+  "limits": ["Expert-derived and not jurisdiction-specific.", "How considerations were screened is not described on the record.", "Useful as a breadth checklist; not ground truth for compliance."],
+  "coverage_map_basis": "interpretation",
+  "issue_to_category": {"airspace-notice": ["regulations", "operational integration"], "landing-area-notice": ["regulations"], "state-site-approval": ["regulations", "siting"], "design-criteria": ["design", "safety"], "land-use": ["siting", "regulations"],
+    "hazard-zones": ["siting", "safety"], "noise-environment": ["environmental impact", "social acceptance"], "power-charging": ["design", "operational integration"], "ground-access": ["operational integration", "siting"],
+    "accessibility-community": ["equity", "social acceptance"], "research-handoff": ["operational integration"]}
+}

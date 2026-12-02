@@ -1,0 +1,14 @@
+{
+ "engine": "local-shim",
+ "hashes": {
+  "airspace-notice": "edd8737a998232f4",
+  "landing-area-notice": "53e134971de5f15f",
+  "design-criteria": "037ef6cb98094eee",
+  "land-use": "4e5bc36e07e82127",
+  "hazard-zones": "c61ab40aabc25fef",
+  "noise-environment": "2ec1f6074b232af3",
+  "power-charging": "23916dccf62659d9",
+  "ground-access": "71ad5be86200c3b0",
+  "accessibility-community": "8878f74f817b051b"
+ }
+}

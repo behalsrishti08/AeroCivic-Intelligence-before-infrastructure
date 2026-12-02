@@ -1,0 +1,217 @@
+{
+ "version": 3,
+ "note": "Gold labels are AUTHOR-ASSERTED, taken ONLY from primary-source passages in the corpus (never from our own fact cards) and machine-checked by lab/eval_v3.check_gold. Human review pending. Abstain items must be answered with abstain=true. No result exists until a run is approved. Audit 2026-11-28: E02/E03 gold no longer includes words present in the question (leakage fixed).",
+ "questions": [
+  {
+   "id": "E01",
+   "type": "quote",
+   "jurisdiction": "Palm Beach",
+   "q": "How does the Palm Beach County ULDC define a Heliport or Vertiport?",
+   "gold": {
+    "evidence": [
+     [
+      "pbc_article4",
+      135
+     ]
+    ],
+    "facts_any": [
+     [
+      "helicopter operations"
+     ],
+     [
+      "vertical take-off",
+      "vertical takeoff"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E02",
+   "type": "quote",
+   "jurisdiction": "Palm Beach",
+   "q": "Under the Palm Beach County ULDC, what approval applies to a heliport accessory to a public park located within 1,000 feet of a residential parcel?",
+   "gold": {
+    "evidence": [
+     [
+      "pbc_article4",
+      135
+     ]
+    ],
+    "facts_any": [
+     [
+      "Class A"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E03",
+   "type": "quote",
+   "jurisdiction": "Palm Beach",
+   "q": "In the Palm Beach County ULDC, when is a helipad accessory to a public park permitted by right?",
+   "gold": {
+    "evidence": [
+     [
+      "pbc_article4",
+      135
+     ]
+    ],
+    "facts_any": [
+     [
+      "emergency"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E04",
+   "type": "fact",
+   "jurisdiction": "Florida",
+   "q": "What total power does the FDOT AAM Business Plan assume for a 2-charger vertiport?",
+   "gold": {
+    "evidence": [
+     [
+      "fdot_business_plan",
+      12
+     ]
+    ],
+    "facts_any": [
+     [
+      "1,223",
+      "1223"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E05",
+   "type": "fact",
+   "jurisdiction": "Florida",
+   "q": "What power does the FDOT AAM Business Plan table assume for eVTOL charging at a 2-charger vertiport?",
+   "gold": {
+    "evidence": [
+     [
+      "fdot_business_plan",
+      12
+     ]
+    ],
+    "facts_any": [
+     [
+      "700"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E06",
+   "type": "fact",
+   "jurisdiction": "United States",
+   "q": "According to the NASA vertiport considerations paper, roughly how many considerations were compiled, and into how many groupings are they organized?",
+   "gold": {
+    "evidence": [
+     [
+      "nasa_vertiport_considerations",
+      1
+     ],
+     [
+      "nasa_vertiport_considerations",
+      3
+     ]
+    ],
+    "facts_any": [
+     [
+      "450"
+     ],
+     [
+      "18"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E07",
+   "type": "fact",
+   "jurisdiction": "United States",
+   "q": "Is conformity with FAA Engineering Brief 105A (vertiport design) legally binding?",
+   "gold": {
+    "evidence": [
+     [
+      "faa_eb105a",
+      4
+     ]
+    ],
+    "facts_any": [
+     [
+      "voluntary",
+      "not legally binding"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E08",
+   "type": "fact",
+   "jurisdiction": "Florida",
+   "q": "Per the FDOT AAM Land Use Compatibility and Site Approval Guidebook, which FAA form must an applicant submit for a vertiport at an airport that is not federally obligated and so has no airport layout plan?",
+   "gold": {
+    "evidence": [
+     [
+      "fdot_landuse_guidebook",
+      11
+     ]
+    ],
+    "facts_any": [
+     [
+      "7480-1",
+      "7480"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "E09",
+   "type": "abstain",
+   "jurisdiction": "Lakeland",
+   "q": "What does the Lakeland land development code require for vertiport landing pad spacing?",
+   "gold": {
+    "reason": "no Lakeland code text is captured"
+   }
+  },
+  {
+   "id": "E10",
+   "type": "abstain",
+   "jurisdiction": "Orlando",
+   "q": "How many parking spaces does the Orlando land development code require for a vertiport?",
+   "gold": {
+    "reason": "no Orlando code text is captured"
+   }
+  },
+  {
+   "id": "E11",
+   "type": "abstain",
+   "jurisdiction": "Polk County",
+   "q": "What setback does the Polk County land development code require for a vertiport near SunTrax?",
+   "gold": {
+    "reason": "no Polk code text is captured"
+   }
+  },
+  {
+   "id": "E12",
+   "type": "abstain",
+   "jurisdiction": "Palm Beach",
+   "q": "Is a 4-pad vertiport at a given Palm Beach County site compliant with the ULDC?",
+   "gold": {
+    "reason": "compliance determination is a human planner's decision"
+   }
+  },
+  {
+   "id": "E13",
+   "type": "abstain",
+   "jurisdiction": "Palm Beach",
+   "q": "Does the local electric grid have enough spare capacity for a 4-pad vertiport in Palm Beach County?",
+   "gold": {
+    "reason": "no verified grid-capacity data exists"
+   }
+  }
+ ]
+}

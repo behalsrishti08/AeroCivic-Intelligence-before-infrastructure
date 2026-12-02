@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AeroCivic: planning evidence for Advanced Air Mobility</title>
+<style>
+:root{--navy:#0B2545;--blue:#134074;--mid:#1D6FB8;--sky:#EAF2FB;--line:#C9D6E6;--ink:#14213D;--mute:#4A5A70;--ok:#0B5D3B;--okbg:#E6F4EC;--warn:#7A4B00;--warnbg:#FFF4DB;--bad:#8B1A1A;--badbg:#FDECEC;--bg:#F6F9FD}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--mid)}a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #FFB000;outline-offset:2px}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:8px 12px;z-index:9}.skip:focus{left:8px;top:8px}
+header{background:linear-gradient(135deg,var(--navy),var(--blue));color:#fff}
+.top{max-width:1180px;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px}.brand h1{font-size:1.45rem;margin:0;letter-spacing:.2px}.brand small{display:block;opacity:.85;font-size:.85rem}
+.modes{display:flex;flex-wrap:wrap;gap:6px;font-size:.8rem}.modes span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);padding:3px 9px;border-radius:99px}
+nav{max-width:1180px;margin:0 auto;padding:0 20px;display:flex;flex-wrap:wrap;gap:4px}
+nav button{background:none;border:0;color:#fff;padding:11px 16px;font:inherit;cursor:pointer;border-bottom:4px solid transparent;opacity:.9}
+nav button[aria-current=page]{border-bottom-color:#7CC0FF;font-weight:700;opacity:1}nav button:hover{background:rgba(255,255,255,.1)}
+main{max-width:1180px;margin:0 auto;padding:22px 20px 60px}
+h2{color:var(--navy);margin:.2em 0 .4em}h3{color:var(--blue);margin:1.1em 0 .4em}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:12px 0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.two{display:grid;gap:18px;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}@media(max-width:860px){.two{grid-template-columns:1fr}}
+.chip{display:inline-block;font-size:.76rem;font-weight:700;padding:2px 9px;border-radius:99px;border:1px solid;margin:0 4px 2px 0;vertical-align:middle}
+.c-ok{color:var(--ok);background:var(--okbg);border-color:#9AD0B4}.c-warn{color:var(--warn);background:var(--warnbg);border-color:#E4C27A}.c-bad{color:var(--bad);background:var(--badbg);border-color:#E3A3A3}.c-info{color:var(--blue);background:var(--sky);border-color:#A9C4E4}.c-mute{color:var(--mute);background:#EEF1F5;border-color:#CBD3DE}
+.banner{border-left:6px solid;border-radius:6px;padding:10px 14px;margin:10px 0}.banner.warn{background:var(--warnbg);border-color:#C68A00;color:var(--warn)}.banner.bad{background:var(--badbg);border-color:#B33;color:var(--bad)}.banner.ok{background:var(--okbg);border-color:#2E8B57;color:var(--ok)}.banner.info{background:var(--sky);border-color:var(--mid);color:var(--blue)}
+button.q,button.j{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:6px 0;font:inherit;cursor:pointer;color:var(--ink)}
+button.q:hover,button.j:hover{border-color:var(--mid)}button[aria-pressed=true]{border:2px solid var(--mid);background:var(--sky)}button:disabled{opacity:.6;cursor:not-allowed}
+button.act,input[type=submit]{background:var(--blue);color:#fff;border:0;border-radius:8px;padding:9px 16px;font:inherit;cursor:pointer}
+input[type=search]{width:100%;padding:10px;border:1px solid #8AA0BC;border-radius:8px;font:inherit}
+blockquote{margin:8px 0;padding:8px 12px;border-left:4px solid var(--mid);background:var(--sky);border-radius:0 6px 6px 0}
+table{border-collapse:collapse;width:100%;font-size:.93rem}th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}th{background:var(--sky);color:var(--navy)}
+.scroll{overflow-x:auto}mark{background:#FFE08A}.mute{color:var(--mute)}.small{font-size:.85rem}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:3px 14px}dt{font-weight:600;color:var(--navy)}dd{margin:0}
+.disc{font-size:.85rem;color:var(--mute);border-top:1px solid var(--line);margin-top:26px;padding-top:12px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#app">Skip to main content</a>
+<header>
+  <div class="top">
+    <div class="brand">
+      <svg width="42" height="42" viewBox="0 0 48 48" role="img" aria-label="AeroCivic logo"><circle cx="24" cy="24" r="22" fill="#fff" opacity=".12" stroke="#fff" stroke-width="2"/><path d="M8 27 L40 12 L30 38 L24 29 Z" fill="#fff"/><path d="M24 29 L40 12" stroke="#134074" stroke-width="2"/></svg>
+      <div><h1>AeroCivic</h1><small>Planning evidence for Advanced Air Mobility</small></div>
+    </div>
+    <div class="modes" id="modes" aria-label="Data mode"></div>
+  </div>
+  <nav aria-label="Modules" id="nav"></nav>
+</header>
+<main id="app" tabindex="-1"><p>Loading saved results…</p></main>
+<script>
+"use strict";
+const h=(t,a,...k)=>{const e=document.createElement(t);for(const[n,v]of Object.entries(a||{})){if(n==="class")e.className=v;else if(n.startsWith("on"))e.addEventListener(n.slice(2),v);else if(v!==false&&v!=null)e.setAttribute(n,v===true?"":v)}for(const c of k.flat()){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e};
+const chip=(t,c)=>h("span",{class:"chip c-"+c},t);
+let D=null,S={view:"workspace",j:"Palm Beach",qid:null,q:"",found:null,live:{status:null,busy:false,res:null,err:null,key:null,draft:"",code:""}};
+const VIEWS=[["workspace","Planning Workspace"],["kb","Knowledge Base"],["review","Evidence Review"],["lab","AI Evaluation Laboratory"]];
+const KIND={saved_real_run:["Saved real run","info"],deterministic_saved:["Saved result, no AI","mute"],live_keyword_search_no_ai:["Live keyword search, no AI","mute"]};
+const EXEC={answered:["Finished: answer produced","ok","The analysis finished and produced claims with quotations."],
+ abstained:["Finished: no supporting evidence found in the captured pages","warn","The analysis found nothing it could support. This does not show that no rule exists, because the captured documents may be incomplete."],
+ truncated:["Did not finish: the answer was cut off","bad","The AI's answer ran past its length limit, so this run produced no usable answer."],
+ invalid_output:["Did not finish: unreadable output","bad","The AI returned output that could not be read."],
+ http_failed:["Did not finish: the service refused the request","bad","The AI service returned an error, so no answer exists for this question."],
+ unsent:["Not run: the run stopped before this question","bad","The run stopped (for example a spending or request limit) before this question was sent."],
+ no_corpus:["No documents captured","mute","There is no evidence to analyse for this jurisdiction."]};
+const kb=()=>Object.fromEntries(D.knowledge_base.documents.map(d=>[d.doc_id,d]));
+const Q=id=>D.questions.find(q=>q.id===id), R=id=>D.results[id];
+const pdfLink=(doc,pg)=>h("a",{href:`/captured/${doc}.pdf#page=${pg}`,target:"_blank",rel:"noopener"},`Open page ${pg} of the captured PDF`);
+const norm=s=>String(s||"").replace(/\s+/g," ").trim();
+
+function modes(){const m=document.getElementById("modes"),on=!!(S.live.status&&S.live.status.enabled);m.replaceChildren(h("span",{},on?"Live AI: ON (spend-capped)":"Live AI: OFF"),h("span",{},on?"New answers are labelled; saved results stay available":"Showing saved results"),h("span",{},"No compliance determinations"))}
+function nav(){const n=document.getElementById("nav");n.replaceChildren(...VIEWS.map(([k,l])=>h("button",{type:"button","aria-current":S.view===k?"page":null,onclick:()=>go(k)},l)))}
+function go(v){S.view=v;location.hash="#/"+v;draw();document.getElementById("app").focus()}
+function disclaimer(){return h("p",{class:"disc"},"AeroCivic finds and cites provisions in captured documents. It does not decide whether a project complies, is approved or is suitable. A qualified planner must read the original documents. Map markers show city centres for orientation only; they are not sites and imply no approval or suitability.")}
+
+/* ---------- Florida coverage map (schematic) ---------- */
+function floridaMap(){
+  const P=[[-87.6,30.3],[-87.6,31.0],[-85.0,31.0],[-84.86,30.71],[-82.2,30.57],[-81.45,30.71],[-81.4,30.3],[-81.3,29.9],[-81.0,29.2],[-80.55,28.45],[-80.4,27.6],[-80.03,26.7],[-80.12,25.8],[-80.4,25.2],[-81.1,25.15],[-81.8,26.15],[-82.0,26.6],[-82.5,27.3],[-82.7,27.8],[-82.8,28.2],[-82.7,28.9],[-83.05,29.15],[-83.6,29.9],[-84.2,30.05],[-85.35,29.7],[-85.7,30.1],[-86.5,30.4],[-87.3,30.3]];
+  const X=lon=>(lon+88)*76+14, Y=lat=>(31.2-lat)*88+14, ns="http://www.w3.org/2000/svg";
+  const s=document.createElementNS(ns,"svg");s.setAttribute("viewBox","0 0 610 560");s.setAttribute("role","img");s.setAttribute("aria-label","Schematic outline of Florida with three jurisdictions: Palm Beach partly captured, Orlando and Lakeland not captured");s.style.maxWidth="420px";s.style.width="100%";
+  const path=document.createElementNS(ns,"path");path.setAttribute("d","M"+P.map(p=>X(p[0]).toFixed(1)+" "+Y(p[1]).toFixed(1)).join(" L")+" Z");path.setAttribute("fill","#DCE9F8");path.setAttribute("stroke","#134074");path.setAttribute("stroke-width","2");s.append(path);
+  const off={Orlando:[10,-6],Lakeland:[-12,16],"Palm Beach":[-14,-4]};
+  for(const j of D.jurisdictions){if(j.lat==null)continue;const g=document.createElementNS(ns,"g"),x=X(j.lon),y=Y(j.lat),c=document.createElementNS(ns,"circle");c.setAttribute("cx",x);c.setAttribute("cy",y);c.setAttribute("r",9);c.setAttribute("stroke","#0B2545");c.setAttribute("stroke-width","3");c.setAttribute("fill",j.status==="none"?"#fff":"#1D6FB8");
+    const t=document.createElementNS(ns,"text"),[dx,dy]=off[j.name]||[10,0];t.setAttribute("x",x+dx+(j.name==="Lakeland"?-60:j.name==="Palm Beach"?-96:14));t.setAttribute("y",y+dy+4);t.setAttribute("font-size","15");t.setAttribute("fill","#0B2545");t.textContent=j.display+(j.status==="none"?" (not captured)":" (partial)");g.append(c,t);s.append(g)}
+  return s}
+
+/* ---------- Planning Workspace ---------- */
+function statusBlock(qid){
+  const r=R(qid);if(!r)return null;const c2=r.C2,e=EXEC[c2.exec_status]||["Unknown","mute",""];
+  const cls=c2.exec_status==="answered"?"ok":c2.exec_status==="abstained"?"warn":"bad";
+  return h("div",{class:"banner "+cls,role:"status"},h("strong",{},e[0]),h("br"),e[2],h("br"),h("span",{class:"small"},"Claim-level analysis (C-v0.2), saved run of "+D.evaluation.systems[4].generated.slice(0,10)+". "),chip(KIND[c2.kind][0],KIND[c2.kind][1]),c2.derived_from_legacy_fields&&chip("status derived from the stored run","mute"))}
+function evidenceCard(cit,docs){
+  const d=docs[cit.doc_id];return h("div",{class:"card"},h("strong",{},(d?d.title:cit.doc_id)+", page "+cit.page),h("blockquote",{},cit.quote),
+    h("div",{},chip("Quote found on that page (checked by software)","ok"),chip("Not reviewed by a human","warn")),h("div",{class:"small"},pdfLink(cit.doc_id,cit.page)," · ",h("a",{href:"#",onclick:ev=>{ev.preventDefault();showPage(cit.doc_id,cit.page,cit.quote,ev.target.closest(".card"))}},"Show captured text")))}
+async function showPage(doc,pg,quote,host){
+  let box=host.querySelector(".pg");if(box){box.remove();return}
+  const r=await (await fetch(`/api/page?doc=${encodeURIComponent(doc)}&page=${pg}`)).json();box=h("div",{class:"pg small",style:"max-height:220px;overflow:auto;background:#fff;border:1px solid #C9D6E6;padding:8px;margin-top:6px"});
+  const t=norm(r.text),qn=norm(quote),i=qn?t.indexOf(qn):-1;i>=0?box.append(t.slice(0,i),h("mark",{},qn),t.slice(i+qn.length)):box.append(t||"Page text unavailable.");host.append(box)}
+function workspace(){
+  const root=h("div",{});root.append(h("h2",{},"Planning Workspace"),h("p",{class:"mute"},"Choose a jurisdiction, ask a planning question, and see the captured provisions that bear on it, with exact quotations and page numbers."));
+  root.append(h("h3",{},"Guided scenarios"),h("div",{class:"grid"},(D.demo_scenarios||[]).map(s=>h("div",{class:"card"},h("strong",{},s.title)," ",chip(s.shows,"info"),h("p",{class:"small"},s.what),h("p",{class:"small mute"},s.caveat),h("button",{type:"button",class:"act",onclick:()=>{S.j=s.jurisdiction;S.qid=s.qid;S.found=null;draw()}},"Open scenario")))));
+  const jb=D.jurisdictions.map(j=>h("button",{type:"button",class:"j","aria-pressed":S.j===j.name,onclick:()=>{S.j=j.name;S.qid=null;S.found=null;draw()}},h("strong",{},j.display)," ",chip(j.status==="none"?"No documents captured":"Partly captured","c".length&&(j.status==="none"?"mute":"warn")),h("div",{class:"small mute"},j.status_text)));
+  root.append(h("div",{class:"two"},h("div",{},h("h3",{},"1. Jurisdiction"),jb,h("p",{class:"small mute"},"Coverage of Florida jurisdictions in this knowledge base. Filled marker: some documents captured. Hollow marker: nothing captured yet.")),h("div",{class:"card",style:"text-align:center"},floridaMap(),h("div",{class:"small mute"},"Schematic outline; city centres only. Not a site map."))));
+  const J=D.jurisdictions.find(j=>j.name===S.j),qs=D.questions.filter(q=>q.jurisdiction===S.j);
+  root.append(h("h3",{},"2. Planning question"));
+  if(J.status==="none"){root.append(h("div",{class:"banner warn",role:"status"},h("strong",{},"No evidence available for "+J.display+"."),h("br"),"No documents for this jurisdiction have been captured, so nothing can be searched or analysed. This is a gap in the knowledge base, not a finding about the jurisdiction. Capture steps: docs/MANUAL_CAPTURE.md."));root.append(disclaimer());return root}
+  const topics=[...new Set(qs.map(q=>q.topic))];
+  root.append(h("div",{class:"grid"},topics.map(t=>h("div",{class:"card"},h("strong",{},t),qs.filter(q=>q.topic===t).map(q=>h("button",{type:"button",class:"q","aria-pressed":S.qid===q.id,onclick:()=>{S.qid=q.id;S.found=null;draw()}},q.text," ",h("span",{class:"mute small"},q.id)))))));
+  const f=h("form",{class:"card",onsubmit:async ev=>{ev.preventDefault();S.q=ev.target.q.value.trim();if(S.q.length<2)return;const r=await fetch(`/api/search?jurisdiction=${encodeURIComponent(S.j)}&q=${encodeURIComponent(S.q)}`);S.found=await r.json();S.qid=null;draw()}},
+    h("label",{for:"q"},h("strong",{},"Or search the captured pages for your own words")),h("input",{id:"q",name:"q",type:"search",maxlength:300,value:S.q,placeholder:"for example: heliport setback residential"}),h("p",{},h("input",{type:"submit",value:"Search captured pages"})),h("p",{class:"small mute"},"Keyword search only. It ranks pages by matching words; no AI is used and it does not answer the question."));
+  root.append(f);
+  root.append(h("h3",{},"3. What the saved evidence shows"));
+  const docs=kb();
+  if(S.found){const x=S.found;root.append(h("div",{class:"banner info",role:"status"},chip(KIND[x.kind][0],"mute")," ",x.message));for(const r of x.results)root.append(h("div",{class:"card"},h("strong",{},(docs[r.doc_id]||{}).title+", page "+r.page),h("p",{class:"small"},r.snippet),h("div",{class:"small"},"Matched words: "+r.matched_terms.join(", ")," · ",pdfLink(r.doc_id,r.page))))}
+  else if(S.qid){const r=R(S.qid),q=Q(S.qid);root.append(h("p",{},h("strong",{},q.text)));root.append(statusBlock(S.qid));
+    const c1=r.C1;root.append(h("div",{class:"card"},h("strong",{},"Earlier AI-assisted answer (C-v0.1)")," ",chip(KIND[c1.kind][0],KIND[c1.kind][1]),chip("Label: "+c1.label,"info"),c1.llm_error&&chip("Error: "+c1.llm_error,"bad"),h("p",{},c1.summary||"No summary."),c1.applicability&&h("dl",{},h("dt",{},"Applies to"),h("dd",{},c1.applicability.applies_to||"not stated"),h("dt",{},"Conditions"),h("dd",{},c1.applicability.conditions||"not stated"),h("dt",{},"Limits"),h("dd",{},c1.applicability.limits||"not stated")),c1.uncertainty&&h("p",{class:"small"},h("strong",{},"Stated uncertainty ("+c1.uncertainty.level+"): "),c1.uncertainty.reasons),h("p",{class:"small mute"},c1.rejected_citations+" quotation(s) were rejected by the quote checker.")));
+    root.append(...c1.citations.map(c=>evidenceCard(c,docs)));
+    if(!c1.citations.length)root.append(h("p",{class:"mute"},"No validated quotation is stored for this question."));
+    root.append(h("div",{class:"card"},h("strong",{},"Pages the search found "),chip(KIND.deterministic_saved[0],"mute"),h("ul",{},r.B2.hits.map(x=>h("li",{},"Page "+x.page+(x.cited?" (cited)":""),": ",h("span",{class:"small mute"},x.snippet))))));
+    root.append(h("p",{},h("button",{type:"button",class:"act",onclick:()=>go("review")},"Open in Evidence Review")))}
+  else root.append(h("p",{class:"mute"},"Choose a question above, or search the captured pages."));
+  root.append(livePanel());
+  root.append(disclaimer());return root}
+
+function makeBrief(qid){
+  const q=Q(qid),r=R(qid),d=D.knowledge_base.documents.find(x=>x.jurisdiction===q.jurisdiction)||{},c2=r.C2,L=[];
+  L.push("AEROCIVIC EVIDENCE BRIEF","Saved results. This is a list of cited provisions, not a compliance determination, approval or suitability finding.","",
+    q.id+": "+q.text,"Jurisdiction: "+q.jurisdiction,"Document: "+d.title,"Version: "+d.version,"Captured: "+d.capture_date,"Source: "+d.source_url,"PDF SHA-256: "+d.pdf_sha256,"Coverage: "+d.coverage.statement,"",
+    "Claim-level analysis (C-v0.2) status: "+(EXEC[c2.exec_status]||[c2.exec_status])[0]);
+  if(c2.claims.length){const cit=Object.fromEntries(c2.citations.map(c=>[c.id,c]));L.push("","Claims:");for(const c of c2.claims){L.push("- ["+c.kind+"] "+c.text);for(const i of c.citation_ids||[])if(cit[i])L.push('    page '+cit[i].page+': "'+norm(cit[i].quote)+'"')}
+    const un=c2.cross_references.unresolved_on_cited_pages;if(un.length)L.push("","References on cited pages that are not captured (page-level, may not be needed): "+un.map(u=>u.exact||u.target).join("; "))}
+  else{L.push("","Earlier AI-assisted answer (C-v0.1), label "+r.C1.label+": "+(r.C1.summary||"none"));for(const c of r.C1.citations)L.push('- page '+c.page+': "'+norm(c.quote)+'"');if(!r.C1.citations.length)L.push("- no validated quotation stored")}
+  L.push("","Not reviewed by a human. Quote checks confirm only that the quoted words appear on the cited page.","Built from saved results, bundle "+D.built_at+".");return L.join("\n")}
+function download(name,text){const a=h("a",{href:URL.createObjectURL(new Blob([text],{type:"text/plain"})),download:name});document.body.append(a);a.click();a.remove()}
+
+/* ---------- Live analysis: talks to POST /api/analyze (server decides live / cached / saved) ---------- */
+const REASON={live_disabled:"Live analysis is switched off on this server.",access_code_required:"This server needs the demo access code for live analysis.",
+ daily_budget_cap:"The daily live-analysis budget has been used up. It resets at 00:00 UTC.",daily_request_cap:"The daily limit of live analyses has been reached. It resets at 00:00 UTC.",
+ visitor_hourly_limit:"You have reached this hour's limit of live analyses. Try again later.",visitor_daily_limit:"You have reached today's limit of live analyses.",
+ provider_paused:"Live analysis is paused for a few minutes after an error from the AI service.",busy:"Live analysis is busy. Try again in a moment.",
+ store_unavailable:"Live analysis is temporarily unavailable.",request_too_large:"This request is too large for the per-request cost limit."};
+const reasonText=r=>String(r||"").startsWith("model_call_failed:")?"The live AI call did not finish: "+((EXEC[String(r).split(":")[1]]||[String(r).split(":")[1]])[0]).toLowerCase()+".":(REASON[r]||"Live analysis could not run.");
+const LIVEKIND={live_generated:["Live: newly generated for this request","ok","info"],cached_live_result:["Cached: earlier AI output, NOT newly generated","warn","warn"],saved_fallback:["Saved result, NOT newly generated","warn","warn"],
+ unavailable:["No AI answer available","bad","bad"],no_evidence:["No evidence in the captured pages (no AI call was made)","warn","warn"]};
+const liveKey=()=>S.j+"|"+(S.qid||"q");
+async function runLive(){const L=S.live;if(L.busy)return;const body={jurisdiction:S.j};if(S.qid)body.preset_id=S.qid;else body.question=(L.draft||"").trim();
+  L.busy=true;L.err=null;L.res=null;L.key=liveKey();draw();focusLive();
+  try{const hd={"Content-Type":"application/json"};if(L.code)hd["X-AeroCivic-Code"]=L.code;
+    const r=await fetch("/api/analyze",{method:"POST",headers:hd,body:JSON.stringify(body)});let d=null;try{d=await r.json()}catch(e){}
+    if(!r.ok||!d)L.err=(d&&d.error)||("The server answered with an error ("+r.status+").");else L.res=d}
+  catch(e){L.err="Could not reach the server. The saved evidence above is still available."}
+  L.busy=false;draw();focusLive()}
+function focusLive(){const p=document.getElementById("livepanel");if(p){if(p.scrollIntoView)p.scrollIntoView({block:"nearest"});if(p.focus)p.focus()}}
+function livePanel(){const L=S.live,st=L.status||{enabled:false},box=h("div",{class:"card",id:"livepanel",tabindex:"-1"});
+  box.append(h("h3",{style:"margin-top:0"},"4. Live analysis (a new answer from the AI)"),
+    h("p",{class:"small mute"},"Privacy: the question you send goes to this server and to Google Cloud's Vertex AI (Gemini). The server may keep the question and answer in a cache (up to 8 days on the public deployment) and stores visitor addresses only as salted hashes. Do not enter personal or confidential information."));
+  if(!st.enabled)box.append(h("div",{class:"banner warn",role:"status"},h("strong",{},"Live analysis is switched off. "),st.reason||"","The saved evidence above remains available."));
+  else{box.append(h("p",{class:"small"},chip("Live AI: Gemini on Vertex AI","info"),chip("Quotes checked by software","ok"),chip("Not reviewed by a human","warn"),h("span",{class:"mute"}," Limits: "+st.per_visitor_hourly+" per hour and "+st.per_visitor_daily+" per day per visitor.")));
+    if(st.paused)box.append(h("div",{class:"banner warn",role:"status"},"Live analysis is paused for a few minutes after an error from the AI service."));
+    else if(st.budget_used_fraction>=0.9)box.append(h("div",{class:"banner warn",role:"status"},"Today's live-analysis budget is almost used up."))}
+  const canRun=!!S.qid||((L.draft||"").trim().length>=8);
+  if(S.qid)box.append(h("p",{},h("strong",{},"Question: "),Q(S.qid).text));
+  else box.append(h("label",{for:"lq"},h("strong",{},"Your question (8 to 300 characters)")),h("input",{id:"lq",type:"search",maxlength:300,value:L.draft,placeholder:"for example: how far must a heliport be from a property line",oninput:ev=>{L.draft=ev.target.value;const b=document.getElementById("runlive");if(b){ev.target.value.trim().length>=8?b.removeAttribute&&b.removeAttribute("disabled"):b.setAttribute("disabled","")}}}));
+  if(st.access_code_required)box.append(h("p",{},h("label",{for:"lc"},"Demo access code "),h("input",{id:"lc",type:"password",autocomplete:"off",maxlength:80,oninput:ev=>{L.code=ev.target.value}})));
+  box.append(h("p",{},h("button",{type:"button",class:"act",id:"runlive",disabled:L.busy||!st.enabled||!canRun,onclick:runLive},L.busy?"Running…":"Run live analysis")));
+  if(L.busy)box.append(h("div",{class:"banner info",role:"status","aria-live":"polite"},"Analysing: the AI is reading the retrieved pages and its quotations are then checked against the page text. This can take up to a minute."));
+  if(L.err)box.append(h("div",{class:"banner bad",role:"alert"},L.err));
+  if(L.res&&L.key===liveKey())box.append(renderLive(L.res));
+  return box}
+function liveCitation(c,docs){const d=docs[c.doc_id],ok=c.status==="valid";
+  return h("div",{class:"card"},h("strong",{},(d?d.title:c.doc_id)+", page "+c.page),h("blockquote",{},c.quote),c.why_relevant&&h("p",{class:"small"},"Why it matters: "+c.why_relevant),
+    h("div",{},ok?chip("Quote found on that page (checked by software)","ok"):chip("Quote NOT confirmed on that page: do not rely on it","bad"),chip("Not reviewed by a human","warn")),
+    h("div",{class:"small"},pdfLink(c.doc_id,c.page)," · ",h("a",{href:"#",onclick:ev=>{ev.preventDefault();showPage(c.doc_id,c.page,c.quote,ev.target.closest(".card"))}},"Show captured text")))}
+function renderLive(x){const out=h("div",{}),k=LIVEKIND[x.kind]||["Unknown result type","bad","bad"],docs=kb();
+  out.append(h("div",{class:"banner "+k[2],role:"status"},chip(k[0],k[1]),h("br"),x.notice||""));
+  if(x.reason)out.append(h("p",{class:"small"},h("strong",{},"Why: "),reasonText(x.reason)));
+  if(x.kind==="live_generated"||x.kind==="cached_live_result"){const r=x.result||{},p=x.provenance||{},cl=r.claims||[],ct=r.citations||[],cnt=((r.review_status||{}).counts)||{};
+    if(p.exec_status==="abstained"||!cl.length)out.append(h("div",{class:"banner warn",role:"status"},h("strong",{},EXEC.abstained[0]),h("br"),EXEC.abstained[2]));
+    if(cl.length){const byId=Object.fromEntries(ct.map(c=>[c.id,c]));out.append(h("h4",{},"Claims (each with its quotation)"),h("ul",{},cl.map(c=>h("li",{},chip(c.kind,"info")," ",c.text,(c.citation_ids||[]).map(i=>byId[i]?h("span",{class:"small mute"}," [page "+byId[i].page+"]"):null)))))}
+    if(ct.length)out.append(h("p",{class:"small"},"Quotations confirmed on the cited page: "+(cnt.citations_valid==null?"unknown":cnt.citations_valid)+" of "+(cnt.citations==null?ct.length:cnt.citations)+". Software checks the quoted words only; it does not check that the claim is a correct reading."),...ct.map(c=>liveCitation(c,docs)));
+    out.append(h("dl",{class:"small"},h("dt",{},"Generated by"),h("dd",{},(p.provider||"")+" "+(p.model||"")+(p.location?" ("+p.location+")":"")),h("dt",{},"Generated at"),h("dd",{},(p.originally_generated_at||p.generated_at||"unknown")+(p.cached?" (served from cache at "+p.served_at+")":"")),
+      h("dt",{},"Pages given to the AI"),h("dd",{},(x.evidence_pages||[]).map(e=>"page "+e.page).join(", ")||"none"),h("dt",{},"Retrieval"),h("dd",{},p.retrieval||""),
+      h("dt",{},"Checks"),h("dd",{},(p.spec_version||"")+" prompt "+(p.spec_hash||"")+"; "+(p.quote_matcher||"")+"; "+(p.checks_version||"")+"; "+(p.xref_version||"")+"; meaning check: "+(p.semantic_entailment||"not_checked")),
+      h("dt",{},"Cost bound"),h("dd",{},(p.cost_upper_bound_usd!=null?"$"+p.cost_upper_bound_usd:"n/a")+" (conservative upper bound, not a bill)")));
+    out.append(h("p",{},h("button",{type:"button",class:"act",onclick:()=>download("AeroCivic_live_brief_"+(x.preset_id||"custom")+".txt",liveBrief(x))},"Download evidence brief (.txt)")))}
+  else if(x.kind==="saved_fallback")out.append(h("p",{class:"small"},S.qid?"The saved result for this question is shown in section 3 above (from the 24 Nov 2026 development runs).":"A saved result exists only for the listed questions."));
+  else if(x.kind==="unavailable"){const ks=x.keyword_search||{};out.append(h("p",{class:"small"},chip(KIND.live_keyword_search_no_ai[0],"mute")," ",ks.message||""));for(const r of ks.results||[])out.append(h("div",{class:"card"},h("strong",{},((docs[r.doc_id]||{}).title||r.doc_id)+", page "+r.page),h("p",{class:"small"},r.snippet),h("div",{class:"small"},pdfLink(r.doc_id,r.page))))}
+  return out}
+function liveBrief(x){const r=x.result||{},p=x.provenance||{},ct=r.citations||[],byId=Object.fromEntries(ct.map(c=>[c.id,c])),L=[];
+  L.push("AEROCIVIC EVIDENCE BRIEF (LIVE ANALYSIS)",(LIVEKIND[x.kind]||["unknown"])[0].toUpperCase(),"This is a list of cited provisions, not a compliance determination, approval or suitability finding.","",
+    "Question: "+x.question,"Jurisdiction: "+x.jurisdiction,"Generated by: "+(p.provider||"")+" "+(p.model||""),"Generated at: "+(p.originally_generated_at||p.generated_at||"unknown")+(p.cached?" (cached; served at "+p.served_at+")":""),
+    "Prompt/validators: "+(p.spec_version||"")+" "+(p.spec_hash||"")+"; "+(p.quote_matcher||"")+"; "+(p.checks_version||"")+"; "+(p.xref_version||""),"Retrieval: "+(p.retrieval||""),"");
+  const cl=r.claims||[];if(cl.length){L.push("Claims:");for(const c of cl){L.push("- ["+c.kind+"] "+c.text);for(const i of c.citation_ids||[])if(byId[i])L.push("    page "+byId[i].page+" ("+(byId[i].status==="valid"?"quote found on page":"QUOTE NOT CONFIRMED")+'): "'+norm(byId[i].quote)+'"')}}
+  else L.push("No supported claim was produced. This does not show that no rule exists.");
+  L.push("","Not reviewed by a human. Quote checks confirm only that the quoted words appear on the cited page; they do not check meaning.");return L.join("\n")}
+
+/* ---------- Evidence Review ---------- */
+function review(){
+  const root=h("div",{},h("h2",{},"Evidence Review"));
+  if(!S.qid||!R(S.qid)){root.append(h("p",{},"Pick a Palm Beach question in the Planning Workspace first."),h("button",{type:"button",class:"act",onclick:()=>go("workspace")},"Go to Planning Workspace"),disclaimer());return root}
+  const q=Q(S.qid),r=R(S.qid),c2=r.C2,docs=kb();root.append(h("p",{},h("strong",{},q.id+": "+q.text)),statusBlock(S.qid));
+  if(c2.claims.length){
+    const byId=Object.fromEntries(c2.claims.map(c=>[c.id,c])),cit=Object.fromEntries(c2.citations.map(c=>[c.id,c]));
+    root.append(h("p",{class:"small mute"},"Each claim is listed with the exact quotation behind it. Conditions, exceptions and limits are shown with the claim they attach to."));
+    const rows=c2.claims.map(c=>{const kids=c2.claims.filter(k=>k.parent_id===c.id||(k.depends_on||[]).includes(c.id)),deps=(c.depends_on||[]).map(i=>byId[i]?`${i} (${byId[i].kind})`:i);
+      return h("tr",{},h("td",{},chip(c.kind,"info")),h("td",{},c.text),h("td",{},(c.citation_ids||[]).map(i=>cit[i]?h("div",{},h("blockquote",{},cit[i].quote),"p."+cit[i].page+" ",chip(cit[i].status==="valid"?"quote found on page":"quote rejected",cit[i].status==="valid"?"ok":"bad"),pdfLink(cit[i].doc_id,cit[i].page)):i)),
+        h("td",{},deps.length?h("div",{},"Depends on: "+deps.join(", ")):null,kids.length?h("div",{},"Attached: "+kids.map(k=>`${k.kind} ${k.id}`).join(", ")):null,!deps.length&&!kids.length&&"none"),
+        h("td",{},chip(c.effective_status||c.own_status,c.structurally_validated?"ok":"warn"),(c.flags||[]).map(f=>h("div",{class:"small"},typeof f==="string"?f:(f.code||f.kind||JSON.stringify(f))))))});
+    root.append(h("div",{class:"scroll"},h("table",{},h("thead",{},h("tr",{},["Type","Claim","Exact quotation and page","Dependencies and attached conditions","Software check"].map(t=>h("th",{scope:"col"},t)))),h("tbody",{},rows))));
+    const un=c2.cross_references.unresolved_on_cited_pages;root.append(h("h3",{},"Unresolved references"),un.length?h("div",{},h("p",{class:"small mute"},"These references appear somewhere on a cited page and point to material that is not captured. The software lists every reference on the page; it cannot tell whether one is needed to answer this question."),h("ul",{},un.map(u=>h("li",{},u.exact||u.target," (page "+u.page+")")))):h("p",{class:"mute"},"None found on the cited pages."))}
+  else{root.append(h("div",{class:"banner info"},"No validated claims exist for this question in the claim-level run, so the saved answer from the earlier analysis (C-v0.1) is shown instead. It is a different, less detailed output."));
+    root.append(...r.C1.citations.map(c=>evidenceCard(c,docs)));
+    root.append(h("p",{class:"small"},r.C1.uncertainty?"Stated uncertainty: "+r.C1.uncertainty.reasons:""))}
+  root.append(h("p",{},h("button",{type:"button",class:"act",onclick:()=>download("aerocivic_brief_"+q.id+".txt",makeBrief(q.id))},"Download evidence brief (.txt)")));
+  root.append(h("div",{class:"banner warn"},"Quote checks confirm only that the quoted words appear on the cited page. They do not show that the quote supports the claim. No human has reviewed these results."),disclaimer());return root}
+
+/* ---------- Knowledge Base ---------- */
+function knowledge(){
+  const K=D.knowledge_base,root=h("div",{},h("h2",{},"Knowledge Base"),h("p",{class:"mute"},"Every document the tool can search, grouped by authority. Binding regulations, technical guidance and research literature are kept apart."));
+  const vbox=h("div",{class:"card"},h("strong",{},"Integrity check "),h("button",{type:"button",class:"act",onclick:async()=>{vbox.querySelector(".out").textContent="Checking…";const v=await (await fetch("/api/verify")).json();vbox.querySelector(".out").replaceChildren(h("div",{class:"banner "+(v.problems.length?"bad":"ok"),role:"status"},`${v.verified} of ${v.checked} stored artifacts match the hashes recorded when this bundle was built.`+(v.problems.length?" Problems: "+v.problems.map(p=>p.path+" ("+p.status+")").join(", "):"")))}},"Verify hashes now"),h("div",{class:"out",role:"status"}));
+  root.append(vbox);
+  for(const [type,label] of Object.entries(K.authority_types)){
+    const have=K.documents.filter(d=>d.authority_type===type),plan=K.planned.filter(d=>d.authority_type===type);root.append(h("h3",{},label));
+    for(const d of have)root.append(h("div",{class:"card"},h("strong",{},d.title)," ",chip("Ingested","ok"),chip("Coverage not verified","warn"),h("dl",{},h("dt",{},"Jurisdiction"),h("dd",{},d.jurisdiction),h("dt",{},"Authority"),h("dd",{},d.authority_note),h("dt",{},"Version"),h("dd",{},d.version),h("dt",{},"Source URL"),h("dd",{},h("a",{href:d.source_url,rel:"noopener noreferrer",target:"_blank"},d.source_url)),h("dt",{},"Capture date"),h("dd",{},d.capture_date),h("dt",{},"Pages"),h("dd",{},String(d.pages)),h("dt",{},"PDF SHA-256"),h("dd",{class:"small",style:"word-break:break-all"},d.pdf_sha256),h("dt",{},"Coverage"),h("dd",{},d.coverage.statement)),h("details",{},h("summary",{},"Known gaps ("+d.coverage.known_gaps.length+")"),h("ul",{},d.coverage.known_gaps.map(g=>h("li",{},g.item,": ",g.why)))),pdfLink(d.doc_id,1)));
+    for(const d of plan)root.append(h("div",{class:"card"},h("strong",{},d.title)," ",chip("Not ingested","mute"),h("p",{class:"small mute"},d.jurisdiction+": "+d.note)));
+    if(!have.length&&!plan.length)root.append(h("p",{class:"mute"},"Nothing in this category."))}
+  root.append(h("h3",{},"Roadmap"),h("p",{class:"small mute"},"Proposed work. None of the items below is implemented beyond what 'Exists today' states."),h("div",{class:"grid"},(D.roadmap||[]).map(x=>h("div",{class:"card"},h("strong",{},x.title)," ",chip("Proposed, not built","warn"),h("p",{class:"small"},h("strong",{},"Exists today: "),x.exists_today),h("p",{class:"small"},h("strong",{},"Next: "),x.next_steps)))));
+  root.append(disclaimer());return root}
+
+/* ---------- AI Evaluation Laboratory ---------- */
+function lab(){
+  const E=D.evaluation,c2=E.systems.find(s=>s.id==="C2"),root=h("div",{},h("h2",{},"AI Evaluation Laboratory"),h("div",{class:"banner info"},"Technical module for the research team and judges. It is separate from the planner workflow and shows how the methods were tested."),h("p",{class:"mute"},"How each method performed on the same ten Palm Beach questions. These are saved runs. There are no gold labels yet, so nothing here measures accuracy."));
+  root.append(h("div",{class:"banner bad",role:"alert"},h("strong",{},c2.completion.banner),h("br"),c2.completion.note));
+  root.append(h("h3",{},"Methods"),h("div",{class:"scroll"},h("table",{},h("thead",{},h("tr",{},["Method","Kind","AI used","Spec","Run date","Cost (USD)","Labels"].map(t=>h("th",{scope:"col"},t)))),h("tbody",{},E.systems.map(s=>h("tr",{},h("td",{},s.name),h("td",{},chip(KIND[s.kind][0],KIND[s.kind][1])),h("td",{},s.ai_used?"yes":"no"),h("td",{class:"small"},s.spec),h("td",{},s.generated.slice(0,10)),h("td",{},s.cost_usd==null?"not recorded":String(s.cost_usd)),h("td",{class:"small"},Object.entries(s.labels).map(([k,v])=>k+": "+v).join("; "))))))));
+  const stat=(id,k)=>{const r=R(id);return k==="C2"?r.C2.exec_status:r[k].label};
+  root.append(h("h3",{},"Question by method"),h("p",{class:"small mute"},"For the claim-level AI (C-v0.2) the cell shows whether the run finished. A failure is never hidden or counted as a miss for the question."),
+    h("div",{class:"scroll"},h("table",{},h("thead",{},h("tr",{},["Question","Keyword rules","Hybrid LSA","Hybrid BGE","AI analysis C-v0.1","Claim-level AI C-v0.2"].map(t=>h("th",{scope:"col"},t)))),h("tbody",{},Object.keys(D.results).map(id=>h("tr",{},h("td",{},id+" "+Q(id).text),["A","B1","B2","C1"].map(k=>h("td",{},stat(id,k))),h("td",{},chip(stat(id,"C2"),(EXEC[stat(id,"C2")]||[0,"mute"])[1]))))))));
+  root.append(h("h3",{},"Cost, requests and completion"),h("div",{class:"grid"},E.systems.filter(s=>s.accounting).map(s=>{const a=s.accounting;return h("div",{class:"card"},h("strong",{},s.name),h("dl",{},h("dt",{},"HTTP requests"),h("dd",{},a.http_requests+" ("+a.http_failed+" failed)"),h("dt",{},"Tokens"),h("dd",{},a.prompt_tokens+" in, "+a.completion_tokens+" out"),h("dt",{},"Provider-reported cost"),h("dd",{},"USD "+a.provider_cost_usd_reported),h("dt",{},"Finish reasons"),h("dd",{},Object.entries(a.finish_reasons).map(([k,v])=>k+" "+v).join(", ")),h("dt",{},"Stopped by"),h("dd",{},a.budget_exhausted||"nothing (ran to the end)")))})));
+  root.append(h("h3",{},"Retrieval speed"),h("p",{},"Hybrid BGE: mean "+E.systems.find(s=>s.id==="B2").timings.query_ms_mean+" ms per query after a one-off index build of "+Math.round(E.systems.find(s=>s.id==="B2").timings.index_build_s["Palm Beach"])+" s. Hybrid LSA: "+E.systems.find(s=>s.id==="B1").timings.query_ms_mean+" ms per query. Per-question AI latency was not stored for the earlier AI runs."));
+  const rp=E.reproducibility;root.append(h("h3",{},"Reproducibility"),h("p",{},rp.b2_rerun?`Hybrid BGE rerun twice: ${rp.b2_rerun.identical_repro1}/${rp.b2_rerun.questions} and ${rp.b2_rerun.identical_repro2}/${rp.b2_rerun.questions} questions returned the identical ordered top-5 pages.`:"No rerun files found."),h("p",{class:"small mute"},rp.note));
+  const e=E.e2_stage1;root.append(h("h3",{},"Execution layer E-v2, Stage 1"),e?h("div",{class:"banner info"},"Stage 1 run status: "+e.run_status):h("div",{class:"banner warn"},"Not run yet. Stage 1 (one previously truncated question, PBC-03) is prepared and needs your approval and a spend-limited key. See docs/RUNBOOK_C2_E2.md."));
+  root.append(h("h3",{},"Limitations"),h("ul",{},E.limitations.map(l=>h("li",{},l))),disclaimer());return root}
+
+function draw(){nav();modes();const app=document.getElementById("app");app.replaceChildren(({workspace,kb:knowledge,review,lab})[S.view]())}
+(async()=>{try{D=await (await fetch("/api/bundle")).json();try{S.live.status=await (await fetch("/api/live")).json()}catch(e){S.live.status={enabled:false,reason:"Live status could not be read."}}const v=(location.hash.match(/#\/(\w+)/)||[])[1];if(["workspace","kb","review","lab"].includes(v))S.view=v;draw()}catch(e){document.getElementById("app").replaceChildren(h("div",{class:"banner bad",role:"alert"},"Could not load the saved data bundle. Start the app with: python3 aerocivic/server.py"))}})();
+</script>
+</body>
+</html>

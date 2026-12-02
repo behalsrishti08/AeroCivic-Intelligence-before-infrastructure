@@ -1,0 +1,63 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "AeroCivic judge-demo mission",
+ "type": "object",
+ "required": [
+  "id",
+  "title",
+  "question",
+  "category",
+  "synthetic_data",
+  "inputs",
+  "parameter_units",
+  "assumptions",
+  "supported_tools",
+  "expected_output_structure",
+  "expected_outcome_refs",
+  "evidence_references",
+  "known_limitations",
+  "implementation_status",
+  "verification_status",
+  "reset_configuration",
+  "runner",
+  "execution_mode"
+ ],
+ "properties": {
+  "id": {
+   "pattern": "^(ST|FP)[0-9]{2}$"
+  },
+  "synthetic_data": {
+   "const": true
+  },
+  "implementation_status": {
+   "enum": [
+    "executable",
+    "proposed"
+   ]
+  },
+  "verification_status": {
+   "enum": [
+    "verified_by_acceptance_test",
+    "not_applicable_proposed"
+   ]
+  },
+  "execution_mode": {
+   "enum": [
+    "offline_deterministic",
+    "none"
+   ]
+  },
+  "inputs": {
+   "type": "array",
+   "items": {
+    "required": [
+     "key",
+     "label",
+     "unit",
+     "default",
+     "provenance"
+    ]
+   }
+  }
+ }
+}

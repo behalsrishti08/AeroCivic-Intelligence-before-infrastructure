@@ -1,0 +1,21 @@
+AeroCivic
+Copyright 2026 Srishti Behal and Sami El Yaagoubi
+
+This product was built for the Florida Polytechnic "Cleared for Takeoff: AI for Florida's Skies" AI Hackathon.
+
+Third-party material (not covered by the license of this repository):
+- Source documents (for example Palm Beach County Unified Land Development Code, Article 4) belong to their publishers and are NOT redistributed in this
+  repository: the full-text corpus is excluded from the public release. See docs/DOCUMENT_RIGHTS_MATRIX.md for per-document terms and
+  aam_baseline/SOURCES.json and docs/MANUAL_CAPTURE.md for source URLs. Without the corpus the app reports an evidence gap instead of guessing.
+- FAA/BTS NTAD Aviation Facilities points (experimental/data/geo): CC0 as stated in the data.gov catalog metadata; not independently confirmed on the BTS page.
+- SunTrax facility statements are paraphrased from SunTrax's public pages (suntraxfl.com, captured 2026-12-02) and linked; SunTrax is not affiliated with this project.
+- CesiumJS (Apache-2.0) is vendored at build time and not included here. See experimental/THIRD_PARTY_NOTICES.md.
+- NOVA (Ask panel companion) is adapted from the "Open Doodles" illustration "reading" by Pablo Stanley.
+  Source: https://www.opendoodles.com/ ; released under CC0 1.0 Public Domain Dedication
+  (http://creativecommons.org/publicdomain/zero/1.0/); the site states it is free for commercial and personal use with no
+  credit required. Credit is given voluntarily. The original file is kept unmodified at
+  experimental/web/assets/reading.svg; experimental/web/assets/nova.svg is the modified version (recoloured to the AeroCivic
+  palette, with original goggles and a small paper plane added). No external requests are made at runtime.
+- PIP (the yellow paper airplane) and the NOVA goggles/plane accessories are original SVG artwork made for this project.
+- Development assistance: Anthropic Claude (code, tests, documentation). Runtime model: Google Gemini via Vertex AI (gemini-3.5-flash-lite for the guarded live analysis).
+- Research tooling uses third-party open-source packages listed in requirements-local.txt under their own licenses.

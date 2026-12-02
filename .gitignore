@@ -1,0 +1,45 @@
+.venv/
+__pycache__/
+.env
+*.key
+results/trace_*.jsonl
+smoke_fastembed.json
+.DS_Store
+.cache/
+results/app_sessions.jsonl
+.aerocivic_state/
+_incoming/
+_to_delete/
+*.zip
+*.mp4
+*.mov
+.env.*
+*.pem
+service-account*.json
+
+# lab: installed by vendor_cesium.sh (Apache-2.0, large)
+experimental/web/vendor/
+experimental/cache/
+experimental/investigations/
+experimental/corpus/
+experimental/data/geo/boundaries/*.geojson
+experimental/inbox/
+_incoming/
+experimental/data/kb/nasa_considerations.json
+
+# release safety (added at first checkpoint)
+APPROVAL.json
+**/APPROVAL.json
+*.tgz
+*.tar
+*.tar.gz
+*.p12
+*.pfx
+id_rsa*
+.env.local
+VERTEX_ACCESS_TOKEN*
+application_default_credentials.json
+# third-party documents pending rights review stay out of version control
+captured/**/*.pdf
+*.log.gz
+node_modules/

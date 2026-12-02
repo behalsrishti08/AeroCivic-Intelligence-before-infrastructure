@@ -1,0 +1,131 @@
+{
+ "version": "rights-2026-11-29",
+ "reviewed_on": "2026-11-29",
+ "reviewer_note": "Compiled by Claude from the publishers' own pages and the document texts. This is a source-governance record, NOT legal advice. Every 'unverified' item needs the project owner's decision. Public accessibility is not treated as permission to redistribute.",
+ "policy": {
+  "default_public_excerpt_chars": 400,
+  "rule": "Until a document's redistribution rights are confirmed in writing or by an explicit license/public-domain statement, the public app and lab expose at most a short excerpt (400 characters, centred on the cited passage) with the official source link. Full page text is used only for private processing (search, validation, prompts to the project's own model).",
+  "model_processing": "Page text is sent to Google Vertex AI (Gemini) as part of synthesis prompts; this is private processing, not public redistribution, but check the publisher terms before relying on it for any document marked restricted."
+ },
+ "documents": {
+  "pbc_article4": {
+   "title": "Palm Beach County Unified Land Development Code, Article 4 (Use Regulations), Supplement No. 32 (printed 10/25)",
+   "publisher": "Palm Beach County Planning, Zoning and Building Division",
+   "source_url": "https://pbc.gov/uldc/pdf/Article4.pdf",
+   "disclaimer_url": "https://pbc.gov/uldc/disclaimer.htm",
+   "version": "Supplement No. 32, printed 10/25 (PDF creation 2025-10-03)",
+   "pages": 207,
+   "sha256_raw": "3fc0558093bac76116300bdb84c07757b0404c5d77a118f5dc360b72feb2b951",
+   "scope": "local",
+   "license": "No license or reuse statement found. ULDC pages carry '\u00a9 Copyright Palm Beach County, FL' and a disclaimer: information is provided for informational purposes only and nothing should be acted on without checking the official records.",
+   "ingestion_rights": "private processing: yes (public record, used for the frozen baseline)",
+   "public_redistribution": "unconfirmed; the adopted ordinance text is public law but the published compilation carries a county copyright notice",
+   "permitted_public_excerpt_chars": 400,
+   "attribution": "Cite 'Palm Beach County ULDC Art. 4, Supp. 32, page N' and link the official PDF; state that the county's official records govern.",
+   "status": "unverified: excerpts only",
+   "evidence": [
+    "https://pbc.gov/uldc/disclaimer.htm (checked 2026-11-29: informational-purposes disclaimer; no reuse license)",
+    "https://pbc.gov/uldc/ (footer: Copyright Palm Beach County, FL)"
+   ]
+  },
+  "faa_eb105a": {
+   "title": "FAA Engineering Brief 105A, Vertiport Design (Supplemental Guidance to AC 150/5390-2D)",
+   "publisher": "Federal Aviation Administration, Airport Engineering Division (AAS-100)",
+   "source_url": "https://www.faa.gov/airports/engineering/engineering_briefs/eb_105a_vertiports",
+   "disclaimer_url": "https://www.faa.gov/web_policies",
+   "version": "EB 105A, Dec 27, 2024",
+   "pages": 67,
+   "sha256_raw": "4eaa3696d9e527bc58cc391e78f45eb3c668e609344e7c520761960688208aee",
+   "scope": "federal",
+   "license": "No document-specific license. Works of US Government employees are generally not subject to US copyright (17 U.S.C. 105); FAA states it does not generally use copyrighted text on its website. Embedded figures or third-party material have not been checked.",
+   "ingestion_rights": "private processing: yes",
+   "public_redistribution": "likely permitted for the text (US Government work) but figures/third-party content unchecked and the owner has not confirmed",
+   "permitted_public_excerpt_chars": 400,
+   "attribution": "Cite 'FAA EB 105A (2024-12-27), page N' and link the FAA page; note that guidance lacks the force of law unless a statute or regulation says so (FAA guidance page).",
+   "status": "likely public-domain text; unconfirmed: excerpts only until confirmed",
+   "evidence": [
+    "https://employees.faa.gov/tools_resources/web/developers/standards/copyright (search snippet 2026-11-29: FAA does not generally use copyrighted text on its website)",
+    "https://www.faa.gov/guidance/ (search snippet: guidance documents lack the force and effect of law unless authorised)"
+   ]
+  },
+  "fdot_business_plan": {
+   "title": "Advanced Air Mobility Business Plan: Florida's Aerial Highway Network",
+   "publisher": "Florida Department of Transportation",
+   "source_url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/aviation/aam/fdot-aam-business-plan-_nov_2025_final.pdf",
+   "disclaimer_url": "https://www.fdot.gov/agencyresources/webpoliciesandnotices.shtm",
+   "version": "November 2025 (final)",
+   "pages": 25,
+   "sha256_raw": "93194a50ef6e342782900f26922b214b786b5e648c885f36c8a44527f982281a",
+   "scope": "state",
+   "license": "No reuse or license statement found on FDOT's web policies page; its footer reads 'Copyright Florida Department of Transportation'; the disclaimer says content is for informational purposes. Charts cite third-party sources (Brightline, Florida Turnpike model, Solanki 2023).",
+   "ingestion_rights": "private processing: yes",
+   "public_redistribution": "unconfirmed",
+   "permitted_public_excerpt_chars": 400,
+   "attribution": "Cite 'FDOT AAM Business Plan (Nov 2025), page N' and link the FDOT PDF.",
+   "status": "unverified: excerpts only",
+   "evidence": [
+    "https://www.fdot.gov/agencyresources/webpoliciesandnotices.shtm (fetched 2026-11-29: no reuse or licensing statement; footer copyright notice)"
+   ]
+  },
+  "fdot_landuse_guidebook": {
+   "title": "Advanced Air Mobility Land Use Compatibility and Site Approval Guidebook",
+   "publisher": "Florida Department of Transportation, Aviation",
+   "source_url": "https://fdot.gov/aviation/advanced-air-mobility",
+   "disclaimer_url": "https://www.fdot.gov/agencyresources/webpoliciesandnotices.shtm",
+   "version": "September 2024 (PDF modified 2026-03-27)",
+   "pages": 39,
+   "sha256_raw": "4269c2d61a68add6804a0ca38ad058f83df5747b4729414522c48112e4ea2c28",
+   "scope": "state",
+   "license": "No reuse statement found. Pages carry third-party photo credits (Archer, Joby, Lilium, Wisk, BETA); only text is stored. Direct PDF URL is not recorded in the manifest.",
+   "ingestion_rights": "private processing: yes",
+   "public_redistribution": "unconfirmed",
+   "permitted_public_excerpt_chars": 400,
+   "attribution": "Cite 'FDOT AAM Land Use Compatibility and Site Approval Guidebook (Sept 2024), page N' and link the FDOT AAM page.",
+   "status": "unverified: excerpts only",
+   "evidence": [
+    "https://www.fdot.gov/agencyresources/webpoliciesandnotices.shtm (2026-11-29: no reuse statement)"
+   ]
+  },
+  "lakeland_ch14_aviation": {
+   "title": "City of Lakeland Code of Ordinances, Chapter 14 Aviation (as supplied, edition not printed)",
+   "publisher": "City of Lakeland, Florida (online code hosted by Municode / Municipal Code Corporation)",
+   "source_url": "https://library.municode.com/fl/lakeland/codes/code_of_ordinances",
+   "disclaimer_url": "https://library.municode.com/termsofuse.htm",
+   "version": "as supplied; edition not printed in the extract",
+   "pages": 209,
+   "sha256_raw": "68496c2ea34d8b9716725a9060ac37a75915d6fd8dc6e452d1599f955c57a74a",
+   "scope": "local",
+   "license": "Municode's terms grant a limited, revocable license to access and use the content and confer no other rights; a Lakeland code front-matter notice (seen via a third-party mirror, not used as a source) says editorial enhancements are copyrighted by Municode and the City and may not be reproduced for commercial purposes without written consent. The ordinance text itself is public law, but the published compilation and enhancements are not cleared.",
+   "ingestion_rights": "private processing: yes (supplied by the project owner)",
+   "public_redistribution": "not permitted without confirmation (Municode terms)",
+   "permitted_public_excerpt_chars": 400,
+   "attribution": "Cite 'City of Lakeland Code of Ordinances ch. 14 (edition unknown), page N' and link the Municode library; the supplied file's origin should be confirmed.",
+   "status": "restricted: short excerpts only; confirm file origin",
+   "evidence": [
+    "https://library.municode.com/termsofuse.htm (search snippet 2026-11-29: limited, revocable license; no other rights conferred)"
+   ]
+  },
+  "nasa_vertiport_considerations": {
+   "title": "Vertiport Considerations: A Primer for Planners (AIAA conference paper, NASA with non-NASA co-authors)",
+   "publisher": "NASA with Five-Alpha LLC, LA City Planning, Urban Movement Labs; AIAA",
+   "source_url": "",
+   "disclaimer_url": "",
+   "version": "August 2022 (PDF dated 2022-08-19)",
+   "pages": 26,
+   "sha256_raw": "9f454768997f8ee26ed85cd44bef81c17d5160e661402d127c03b07597fa71c0",
+   "scope": "federal",
+   "license": "Not established. Mixed authorship and an AIAA conference-paper form mean the US Government work assumption does not cleanly apply; the paper may carry a publisher copyright. Source URL is not recorded in the manifest.",
+   "ingestion_rights": "private processing: yes",
+   "public_redistribution": "not permitted without confirmation",
+   "permitted_public_excerpt_chars": 250,
+   "attribution": "Cite title, authors, AIAA and 'page N'; supply the official NTRS/AIAA link once the owner records it.",
+   "status": "restricted: short excerpts only; owner must supply the source URL",
+   "evidence": [
+    "experimental/docs/REUSE_REVIEW_TABLE.md (owner-facing review, 2026-11-28)"
+   ]
+  }
+ },
+ "not_in_corpus": {
+  "faa-7460": "FAA-7460 related ingestion stays SKIPPED until experimental/data/official/REUSE_REVIEWED.json lists it (unchanged)."
+ }
+}

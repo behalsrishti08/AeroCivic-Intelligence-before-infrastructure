@@ -1,0 +1,4 @@
+# C-v0.2 execution layer E-v2 (Sprint D8E). Verified by every live run in addition to FROZEN_C2_PREREG.txt. Created after the offline tests passed.
+b8536e9eb10845c88ded9f8547aa19931e5200111472caa8c8a7b14a1fc055ec  aam_baseline/c2_exec_v2.py
+ce0e026c2b7023e6def07c43a3d146785d33d59030c393832826b92a2970c8f4  aam_baseline/compare_exec_v2.py
+9fb30647fb615bd7edbbf3e9dd42670d40f8a5d15b6c4191f731a8066fbfe44b  aam_baseline/archive/c2_exec_v1_D8C/MANIFEST.sha256

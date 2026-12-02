@@ -1,0 +1,701 @@
+{
+ "system": "C",
+ "synthetic": false,
+ "synthetic_notice": null,
+ "exec_version": "E-v2",
+ "run_status": "incomplete",
+ "exit_code": 2,
+ "spec_version": "C-v0.2",
+ "spec_hash": "88607d9a79a4",
+ "quote_matcher": "Q-v1",
+ "checks_version": "K-v2",
+ "xref_version": "X-v1",
+ "k": 5,
+ "llm_model": "vertex_ai/gemini-2.5-flash",
+ "mock": false,
+ "exec": {
+  "version": "E-v2",
+  "run_status": "incomplete",
+  "exit_code": 2,
+  "denominator": 1,
+  "denominator_definition": "selected questions with a captured corpus",
+  "status_counts": {
+   "answered": 0,
+   "abstained": 0,
+   "truncated": 0,
+   "invalid_output": 0,
+   "http_failed": 1,
+   "unsent": 0,
+   "not_selected": 29,
+   "no_corpus": 0
+  },
+  "unsent": [],
+  "halt": null,
+  "retry_policy": {
+   "on_truncation": "none",
+   "escalate_to": null,
+   "invalid_json_retries": 1,
+   "max_logical_calls_per_question": 2,
+   "transient_retries_per_call": 1,
+   "truncation_detected_when": "finish_reason == 'length', or finish_reason absent and completion_tokens >= 95% of the cap",
+   "identical_retry_of_truncation": "never"
+  },
+  "only": [
+   "PBC-03"
+  ],
+  "planned_worst_case_usd": 0.03428,
+  "planned_worst_case_by_question": [
+   {
+    "id": "PBC-03",
+    "est_prompt_tokens": 9814,
+    "planned_worst_case_usd": 0.03428
+   }
+  ],
+  "attempts": [
+   {
+    "n": 1,
+    "question": "PBC-03",
+    "max_tokens": 4096,
+    "http_status": 404,
+    "finish_reason": null,
+    "error_detail": "[{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"Publisher model `projects/497660125021/locations/us-central1/publishers/google/models/gemini-2.5-flash` was not found or your project does not have acc",
+    "prompt_tokens": null,
+    "completion_tokens": null,
+    "reasoning_tokens": null,
+    "cached_tokens": null,
+    "cost_usd": null
+   }
+  ],
+  "note": "complete = every selected question answered or abstained; abstained is a valid model outcome, not a failure"
+ },
+ "retrieval": {
+  "spec": "B-v0.1/7ad50ad507d1",
+  "embedder": "fastembed:BAAI/bge-small-en-v1.5 (ONNX)",
+  "rrf_k": 60,
+  "source": "replayed ordered pages from run_C.json (sha256 cc784f80ace00d63)",
+  "cache": {
+   "key": "b66f152f3d50",
+   "model_id_sha256": "b66f152f3d50509b",
+   "hits": 815,
+   "misses": 0,
+   "embed_s": 0.0
+  }
+ },
+ "generated": "2026-11-27T23:45:05+00:00",
+ "accounting": {
+  "logical_calls": 1,
+  "http_requests": 1,
+  "http_ok": 0,
+  "http_failed": 1,
+  "retries": 0,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "total_tokens": 0,
+  "requests_without_usage": 0,
+  "provider_cost_usd_reported": null,
+  "cost_reports": 0,
+  "finish_reasons": {},
+  "caps": {
+   "max_requests": 3,
+   "max_total_tokens": 60000,
+   "max_output_tokens": 4096
+  },
+  "note": "counts come from the provider's usage field; failed requests have no usage and may still be billed",
+  "cost_control": {
+   "kind": "client-side conservative upper bound; NOT a provider-side hard cap",
+   "max_cost_usd": 0.04,
+   "upper_bound_spent_usd": 0.017139,
+   "price_in_per_m": 0.3,
+   "price_out_per_m": 2.5,
+   "price_margin": 1.3,
+   "attempts_charged_worst_case": 1,
+   "token_estimate_exceeded": 0,
+   "est_scale": 1.0
+  },
+  "response_format_dropped": false,
+  "halted": null,
+  "attempts_logged": 1,
+  "budget_exhausted": null
+ },
+ "timing": {
+  "per_question_latency_s": [
+   0.524
+  ],
+  "total_s": 0.526
+ },
+ "inputs": {
+  "passages_sha256": "a13a147fed40ab6356337c92391c0179312e66d0aeb1cf5d6fbfa3c6c14b5414",
+  "juris_sha256": "b37314ca6020ff067484ae5a2d6ac9c231fd20837de6c787a1a48fe5422965ea",
+  "annotations_sha256_at_run": "99ab92b4df3bb523d2c45b635cb25d1279440a3b8e483e9387e7b1b887e4ff6a",
+  "question_set_hash": "aa8a512bb79f",
+  "coverage": {
+   "Palm Beach": {
+    "documents": [
+     "pbc_article4"
+    ],
+    "required": [
+     "Article 4 Use Regulations"
+    ],
+    "coverage_verified": false,
+    "covered": false
+   }
+  },
+  "document_meta": {
+   "pbc_article4": {
+    "stated_version": "Supplement No. 32, printed 10/25 (per document)",
+    "retrieved": "file received 2026-11-23; original download date not recorded",
+    "source_url": "https://pbc.gov/uldc/pdf/Article4.pdf"
+   }
+  }
+ },
+ "cross_reference_index": {
+  "version": "X-v1",
+  "completeness": "not claimed",
+  "summary": {
+   "total": 821,
+   "by_availability": {
+    "captured_document": 424,
+    "not_captured": 223,
+    "captured_heading_found": 95,
+    "external_not_captured": 79
+   },
+   "by_kind": {
+    "article": 608,
+    "table": 117,
+    "statute": 77,
+    "chapter": 16,
+    "section": 1,
+    "cfr": 2
+   }
+  },
+  "limitations": [
+   "regex extraction; may miss or mis-parse references, especially in tables and across line breaks",
+   "a reference counted as captured_document only means a document for that article exists; the cited subsection was not checked",
+   "completeness is not claimed"
+  ]
+ },
+ "results": [
+  {
+   "id": "LAK-01",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Explicit definition of vertiport",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "LAK-02",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Definition of heliport or helipad",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "LAK-03",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Zoning districts mentioning aviation landing facilities",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "LAK-04",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Permitted versus conditional use classification",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "LAK-05",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Special approval or hearing procedure",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "LAK-06",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Airport overlay or airport compatibility provisions",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "LAK-07",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Noise provisions explicitly relevant to aviation facilities",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "LAK-08",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "References to state or federal aviation approvals",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "LAK-09",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Dimensional, setback, or location requirements",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "LAK-10",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Cross-references requiring another code section",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "ORL-01",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Explicit definition of vertiport",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "ORL-02",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Definition of heliport or helipad",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "ORL-03",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Zoning districts mentioning aviation landing facilities",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "ORL-04",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Permitted versus conditional use classification",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "ORL-05",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Special approval or hearing procedure",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "ORL-06",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Airport overlay or airport compatibility provisions",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "ORL-07",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Noise provisions explicitly relevant to aviation facilities",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "ORL-08",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "References to state or federal aviation approvals",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "ORL-09",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Dimensional, setback, or location requirements",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "ORL-10",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Cross-references requiring another code section",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "PBC-01",
+   "jurisdiction": "Palm Beach",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Explicit definition of vertiport",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "PBC-02",
+   "jurisdiction": "Palm Beach",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Definition of heliport or helipad",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "PBC-03",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall",
+     "text_sha256": "2a62628ab1ec94582ce144393ca7cf13f290b7e01241e3d17f96d75f65dbbb64"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.032,
+     "bm25_rank": 3,
+     "dense_rank": 2,
+     "cited": false,
+     "evidence_type": "related-term",
+     "needs_original_pdf_check": false,
+     "snippet": "3. Landing Strip a. Definition A ground facility designed to accommodate landing and take-off operations of aircraft, including facilities or structures, needed for landing strip functions. b. Access",
+     "text_sha256": "d4a7389d1c3346dd21c3c6857e7e6a5a04445a01b06e5999cdc8a833ecaf0fee"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03033,
+     "bm25_rank": 4,
+     "dense_rank": 8,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": true,
+     "snippet": "Section 8 Transportation Uses A. Transportation Use Matrix Table 4.B.8.A \u2013 Transportation Use Matrix Standard Zoning Districts Planned Development Districts (PDDs) Traditional Development Districts (T",
+     "text_sha256": "7ea0f26c9be3f7b86bc7c0ad74ee3e9e53b13f7c4ec3ebcec5dba301ea6838a1"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 63,
+     "score": 0.02927,
+     "bm25_rank": 12,
+     "dense_rank": 5,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "b) In-Line Includes Unmanned Retail Structures that are adjacent to, attached to, or located within 15 feet of a principal structure, and not separated by vehicular access drives. 2) Accessory Use \u2013",
+     "text_sha256": "04f9df6702d959aaf635d6a45bad6278484884ae8df8f2ead333b632aa20dd17"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 88,
+     "score": 0.02775,
+     "bm25_rank": 7,
+     "dense_rank": 18,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "e. Public Schools 1) Applicability Public Schools are subject to site requirements contained in Florida Building Code, Building Section 423 per F.S. \u00a7 1013.37. Public Schools are not subject to the a",
+     "text_sha256": "3b63ff0e1eb7c6f74bdc5d383b633d8854168c65f072fe9e57b3263d5e919bee"
+    }
+   ],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Zoning districts mentioning aviation landing facilities",
+   "claims": [],
+   "citations": [],
+   "primary_claim_ids": [],
+   "audit_claim_ids": [],
+   "cross_references": {
+    "on_cited_pages": [],
+    "on_retrieved_pages_not_cited": [],
+    "unresolved_on_cited_pages": []
+   },
+   "semantic_entailment": "not_checked",
+   "checks_version": "K-v2",
+   "quote_matcher": "Q-v1",
+   "model_label": null,
+   "model_abstained": false,
+   "notes": [
+    "LLM call failed (HTTP 404)"
+   ],
+   "review_status": {
+    "status": "Needs review",
+    "reasons": [
+     {
+      "code": "no_usable_model_output",
+      "detail": "output missing, unparseable or not in the C-v0.2 structure"
+     },
+     {
+      "code": "coverage_not_human_verified",
+      "detail": ""
+     }
+    ],
+    "counts": {
+     "claims": 0,
+     "primary": 0,
+     "structurally_validated": 0,
+     "unsupported": 0,
+     "partial": 0,
+     "dependent_flagged": 0,
+     "citations": 0,
+     "citations_valid": 0,
+     "citations_rejected": 0,
+     "flags_high": 0,
+     "flags_review": 0,
+     "flags_note": 0
+    },
+    "semantic_entailment": "not_checked",
+    "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+   },
+   "llm_error": "LLM call failed (HTTP 404)",
+   "latency_s": 0.524,
+   "exec": {
+    "status": "http_failed",
+    "reason": "LLM call failed (HTTP 404)",
+    "logical_calls": 1,
+    "http_attempts": 1,
+    "max_tokens_used": [
+     4096
+    ],
+    "finish_reasons": [
+     null
+    ],
+    "http_status": 404,
+    "escalated": false,
+    "notes": []
+   },
+   "synthetic": false
+  },
+  {
+   "id": "PBC-04",
+   "jurisdiction": "Palm Beach",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Permitted versus conditional use classification",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "PBC-05",
+   "jurisdiction": "Palm Beach",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Special approval or hearing procedure",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "PBC-06",
+   "jurisdiction": "Palm Beach",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Airport overlay or airport compatibility provisions",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "PBC-07",
+   "jurisdiction": "Palm Beach",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Noise provisions explicitly relevant to aviation facilities",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "PBC-08",
+   "jurisdiction": "Palm Beach",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "References to state or federal aviation approvals",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "PBC-09",
+   "jurisdiction": "Palm Beach",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Dimensional, setback, or location requirements",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  },
+  {
+   "id": "PBC-10",
+   "jurisdiction": "Palm Beach",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Cross-references requiring another code section",
+   "note": "not selected for this run (--only)",
+   "exec": {
+    "status": "not_selected",
+    "reason": "not selected with --only"
+   }
+  }
+ ],
+ "evaluation_class": "new_vertex_gemini_evaluation",
+ "provider": {
+  "name": "vertex_ai",
+  "api": "OpenAI-compatible chat completions",
+  "model": "gemini-2.5-flash",
+  "location": "us-central1",
+  "reasoning_effort": "provider default",
+  "project_sha256_16": "ebc7b7d89bc18e08",
+  "wrapper": "aam_baseline/c2_run_vertex.py",
+  "live_version": "L-v1"
+ },
+ "historical_comparison_note": "Historical development runs (2026-11-24: C-v0.1 and the incomplete C-v0.2 Dev-10 run) used google/gemini-2.5-flash through OpenRouter with the E-v1/D8C execution layer. This run used Vertex AI with E-v2. Provider route, default reasoning behaviour and structured-output handling may differ, so numbers are not directly comparable with the historical runs unless the same questions are rerun under the same settings."
+}

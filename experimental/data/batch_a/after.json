@@ -1,0 +1,1474 @@
+{
+ "p100": {
+  "baseline": {
+   "conservation_max_err_kwh": 2.864908310584724e-12,
+   "deadline_misses_mean": 14.5556,
+   "interrupted_runs": 32,
+   "max_interrupted_aircraft": 1,
+   "max_unmet_kwh": 0.0,
+   "pass_rate": 0.277778,
+   "pass_rate_initial_wait_only": 0.277778,
+   "passed": 25,
+   "power_violations": 0,
+   "runs": 90,
+   "soc_violations": 0,
+   "worst_completion_delay_min": 214.107,
+   "worst_finish_min": 490.0,
+   "worst_initial_wait_min": 211.25
+  },
+  "by_condition": {
+   "i11.25|r0.25|d120|l0": {
+    "conservation_max_err_kwh": 2.864908310584724e-12,
+    "deadline_misses_mean": 22.8,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 214.107,
+    "worst_finish_min": 490.0,
+    "worst_initial_wait_min": 211.25
+   },
+   "i11.25|r0.25|d120|l1": {
+    "conservation_max_err_kwh": 2.864908310584724e-12,
+    "deadline_misses_mean": 22.8,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 214.107,
+    "worst_finish_min": 490.0,
+    "worst_initial_wait_min": 211.25
+   },
+   "i11.25|r0.25|d60|l0": {
+    "conservation_max_err_kwh": 2.864908310584724e-12,
+    "deadline_misses_mean": 22.8,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 154.107,
+    "worst_finish_min": 430.0,
+    "worst_initial_wait_min": 151.25
+   },
+   "i11.25|r0.25|d60|l1": {
+    "conservation_max_err_kwh": 2.864908310584724e-12,
+    "deadline_misses_mean": 22.8,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 154.107,
+    "worst_finish_min": 430.0,
+    "worst_initial_wait_min": 151.25
+   },
+   "i11.25|r0.5|d120|l0": {
+    "conservation_max_err_kwh": 6.366462912410497e-13,
+    "deadline_misses_mean": 18.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 124.107,
+    "worst_finish_min": 400.0,
+    "worst_initial_wait_min": 121.25
+   },
+   "i11.25|r0.5|d120|l1": {
+    "conservation_max_err_kwh": 6.366462912410497e-13,
+    "deadline_misses_mean": 18.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 124.107,
+    "worst_finish_min": 400.0,
+    "worst_initial_wait_min": 121.25
+   },
+   "i11.25|r0.5|d60|l0": {
+    "conservation_max_err_kwh": 6.366462912410497e-13,
+    "deadline_misses_mean": 16.6,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 110.357,
+    "worst_finish_min": 380.0,
+    "worst_initial_wait_min": 107.5
+   },
+   "i11.25|r0.5|d60|l1": {
+    "conservation_max_err_kwh": 6.366462912410497e-13,
+    "deadline_misses_mean": 16.6,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 110.357,
+    "worst_finish_min": 380.0,
+    "worst_initial_wait_min": 107.5
+   },
+   "i11.25|r1|d60|l0": {
+    "conservation_max_err_kwh": 6.366462912410497e-13,
+    "deadline_misses_mean": 12.8,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 94.107,
+    "worst_finish_min": 370.0,
+    "worst_initial_wait_min": 91.25
+   },
+   "i15|r0.25|d120|l0": {
+    "conservation_max_err_kwh": 2.864908310584724e-12,
+    "deadline_misses_mean": 22.8,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 132.857,
+    "worst_finish_min": 490.0,
+    "worst_initial_wait_min": 130.0
+   },
+   "i15|r0.25|d120|l1": {
+    "conservation_max_err_kwh": 2.864908310584724e-12,
+    "deadline_misses_mean": 22.8,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 132.857,
+    "worst_finish_min": 490.0,
+    "worst_initial_wait_min": 130.0
+   },
+   "i15|r0.25|d60|l0": {
+    "conservation_max_err_kwh": 2.864908310584724e-12,
+    "deadline_misses_mean": 21.6,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 72.857,
+    "worst_finish_min": 430.0,
+    "worst_initial_wait_min": 70.0
+   },
+   "i15|r0.25|d60|l1": {
+    "conservation_max_err_kwh": 2.864908310584724e-12,
+    "deadline_misses_mean": 21.6,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 72.857,
+    "worst_finish_min": 430.0,
+    "worst_initial_wait_min": 70.0
+   },
+   "i15|r0.5|d120|l0": {
+    "conservation_max_err_kwh": 6.366462912410497e-13,
+    "deadline_misses_mean": 0.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 1.0,
+    "pass_rate_initial_wait_only": 1.0,
+    "passed": 5,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 42.857,
+    "worst_finish_min": 400.0,
+    "worst_initial_wait_min": 40.0
+   },
+   "i15|r0.5|d120|l1": {
+    "conservation_max_err_kwh": 6.366462912410497e-13,
+    "deadline_misses_mean": 0.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 1.0,
+    "pass_rate_initial_wait_only": 1.0,
+    "passed": 5,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 42.857,
+    "worst_finish_min": 400.0,
+    "worst_initial_wait_min": 40.0
+   },
+   "i15|r0.5|d60|l0": {
+    "conservation_max_err_kwh": 6.366462912410497e-13,
+    "deadline_misses_mean": 0.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 1.0,
+    "pass_rate_initial_wait_only": 1.0,
+    "passed": 5,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 27.857,
+    "worst_finish_min": 380.0,
+    "worst_initial_wait_min": 25.0
+   },
+   "i15|r0.5|d60|l1": {
+    "conservation_max_err_kwh": 6.366462912410497e-13,
+    "deadline_misses_mean": 0.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 1.0,
+    "pass_rate_initial_wait_only": 1.0,
+    "passed": 5,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 27.857,
+    "worst_finish_min": 380.0,
+    "worst_initial_wait_min": 25.0
+   },
+   "i15|r1|d60|l0": {
+    "conservation_max_err_kwh": 9.549694368615747e-13,
+    "deadline_misses_mean": 0.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 1.0,
+    "pass_rate_initial_wait_only": 1.0,
+    "passed": 5,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 12.857,
+    "worst_finish_min": 370.0,
+    "worst_initial_wait_min": 10.0
+   }
+  },
+  "diagnoses": [
+   [
+    "i11.25|r0.25|d120|l0",
+    "resource_limited"
+   ],
+   [
+    "i11.25|r0.25|d120|l1",
+    "resource_limited"
+   ],
+   [
+    "i11.25|r0.25|d60|l0",
+    "resource_limited"
+   ],
+   [
+    "i11.25|r0.25|d60|l1",
+    "resource_limited"
+   ],
+   [
+    "i11.25|r0.5|d120|l0",
+    "resource_limited"
+   ],
+   [
+    "i11.25|r0.5|d120|l1",
+    "resource_limited"
+   ],
+   [
+    "i11.25|r0.5|d60|l0",
+    "pad_bound"
+   ],
+   [
+    "i11.25|r0.5|d60|l1",
+    "pad_bound"
+   ],
+   [
+    "i11.25|r1|d60|l0",
+    "pad_bound"
+   ],
+   [
+    "i15|r0.25|d120|l0",
+    "resource_limited"
+   ],
+   [
+    "i15|r0.25|d120|l1",
+    "resource_limited"
+   ],
+   [
+    "i15|r0.25|d60|l0",
+    "policy_limited"
+   ],
+   [
+    "i15|r0.25|d60|l1",
+    "policy_limited"
+   ],
+   [
+    "i15|r0.5|d120|l0",
+    "passes"
+   ],
+   [
+    "i15|r0.5|d120|l1",
+    "passes"
+   ],
+   [
+    "i15|r0.5|d60|l0",
+    "passes"
+   ],
+   [
+    "i15|r0.5|d60|l1",
+    "passes"
+   ],
+   [
+    "i15|r1|d60|l0",
+    "passes"
+   ]
+  ],
+  "retest": {
+   "C01": [
+    "policy",
+    {
+     "policy": "adaptive_share"
+    },
+    35
+   ],
+   "C02": [
+    "policy",
+    {
+     "policy": "edf_fractional"
+    },
+    35
+   ],
+   "C03": [
+    "policy",
+    {
+     "policy": "just_in_time"
+    },
+    35
+   ],
+   "C04": [
+    "resource",
+    {
+     "pads": 3
+    },
+    40
+   ],
+   "C05": [
+    "resource",
+    {
+     "pads": 4
+    },
+    40
+   ],
+   "C06": [
+    "resource",
+    {
+     "chargers": 3
+    },
+    25
+   ],
+   "C07": [
+    "resource",
+    {
+     "chargers": 4
+    },
+    25
+   ],
+   "C08": [
+    "resource",
+    {
+     "grid_mw": 1.25
+    },
+    25
+   ],
+   "C09": [
+    "resource",
+    {
+     "battery_mwh": 0.25
+    },
+    25
+   ],
+   "C10": [
+    "resource",
+    {
+     "battery_mwh": 0.25,
+     "discharge_mw": 0.25
+    },
+    45
+   ],
+   "C11": [
+    "resource",
+    {
+     "battery_mwh": 0.25,
+     "grid_mw": 1.25
+    },
+    25
+   ],
+   "C12": [
+    "joint",
+    {
+     "pads": 3,
+     "policy": "adaptive_share"
+    },
+    64
+   ],
+   "C13": [
+    "joint",
+    {
+     "pads": 4,
+     "policy": "adaptive_share"
+    },
+    64
+   ],
+   "C14": [
+    "joint",
+    {
+     "chargers": 3,
+     "policy": "adaptive_share"
+    },
+    35
+   ]
+  },
+  "runs": 2575,
+  "seconds": 1.65,
+  "spec_digest": "5ed1cc29c37702112744e9a028b994cb6c882f9a101fafa7de786ae8941a4ee6",
+  "validation": {
+   "C01": [
+    5,
+    20
+   ],
+   "C02": [
+    5,
+    20
+   ],
+   "C12": [
+    5,
+    20
+   ],
+   "baseline": [
+    5,
+    20
+   ]
+  }
+ },
+ "p200": {
+  "baseline": {
+   "conservation_max_err_kwh": 1.8189894035458565e-12,
+   "deadline_misses_mean": 16.3,
+   "interrupted_runs": 32,
+   "max_interrupted_aircraft": 1,
+   "max_unmet_kwh": 0.0,
+   "pass_rate": 0.0,
+   "pass_rate_initial_wait_only": 0.0,
+   "passed": 0,
+   "power_violations": 0,
+   "runs": 90,
+   "soc_violations": 0,
+   "worst_completion_delay_min": 194.0,
+   "worst_finish_min": 350.0,
+   "worst_initial_wait_min": 193.0
+  },
+  "by_condition": {
+   "i6|r0.25|d120|l0": {
+    "conservation_max_err_kwh": 9.094947017729282e-13,
+    "deadline_misses_mean": 19.4,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 194.0,
+    "worst_finish_min": 350.0,
+    "worst_initial_wait_min": 193.0
+   },
+   "i6|r0.25|d120|l1": {
+    "conservation_max_err_kwh": 9.094947017729282e-13,
+    "deadline_misses_mean": 19.4,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 194.0,
+    "worst_finish_min": 350.0,
+    "worst_initial_wait_min": 193.0
+   },
+   "i6|r0.25|d60|l0": {
+    "conservation_max_err_kwh": 1.8189894035458565e-12,
+    "deadline_misses_mean": 19.4,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 168.0,
+    "worst_finish_min": 325.0,
+    "worst_initial_wait_min": 167.0
+   },
+   "i6|r0.25|d60|l1": {
+    "conservation_max_err_kwh": 1.8189894035458565e-12,
+    "deadline_misses_mean": 19.4,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 168.0,
+    "worst_finish_min": 325.0,
+    "worst_initial_wait_min": 167.0
+   },
+   "i6|r0.5|d120|l0": {
+    "conservation_max_err_kwh": 1.8189894035458565e-12,
+    "deadline_misses_mean": 16.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 143.0,
+    "worst_finish_min": 305.0,
+    "worst_initial_wait_min": 142.0
+   },
+   "i6|r0.5|d120|l1": {
+    "conservation_max_err_kwh": 1.8189894035458565e-12,
+    "deadline_misses_mean": 16.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 143.0,
+    "worst_finish_min": 305.0,
+    "worst_initial_wait_min": 142.0
+   },
+   "i6|r0.5|d60|l0": {
+    "conservation_max_err_kwh": 9.094947017729282e-13,
+    "deadline_misses_mean": 16.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 138.0,
+    "worst_finish_min": 300.0,
+    "worst_initial_wait_min": 137.0
+   },
+   "i6|r0.5|d60|l1": {
+    "conservation_max_err_kwh": 9.094947017729282e-13,
+    "deadline_misses_mean": 16.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 138.0,
+    "worst_finish_min": 300.0,
+    "worst_initial_wait_min": 137.0
+   },
+   "i6|r1|d60|l0": {
+    "conservation_max_err_kwh": 9.094947017729282e-13,
+    "deadline_misses_mean": 14.8,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 129.0,
+    "worst_finish_min": 285.0,
+    "worst_initial_wait_min": 128.0
+   },
+   "i8|r0.25|d120|l0": {
+    "conservation_max_err_kwh": 9.094947017729282e-13,
+    "deadline_misses_mean": 19.4,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 153.0,
+    "worst_finish_min": 350.0,
+    "worst_initial_wait_min": 152.0
+   },
+   "i8|r0.25|d120|l1": {
+    "conservation_max_err_kwh": 9.094947017729282e-13,
+    "deadline_misses_mean": 19.4,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 153.0,
+    "worst_finish_min": 350.0,
+    "worst_initial_wait_min": 152.0
+   },
+   "i8|r0.25|d60|l0": {
+    "conservation_max_err_kwh": 1.8189894035458565e-12,
+    "deadline_misses_mean": 18.4,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 122.0,
+    "worst_finish_min": 325.0,
+    "worst_initial_wait_min": 121.0
+   },
+   "i8|r0.25|d60|l1": {
+    "conservation_max_err_kwh": 1.8189894035458565e-12,
+    "deadline_misses_mean": 18.4,
+    "interrupted_runs": 4,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 122.0,
+    "worst_finish_min": 325.0,
+    "worst_initial_wait_min": 121.0
+   },
+   "i8|r0.5|d120|l0": {
+    "conservation_max_err_kwh": 9.094947017729282e-13,
+    "deadline_misses_mean": 13.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 97.0,
+    "worst_finish_min": 305.0,
+    "worst_initial_wait_min": 96.0
+   },
+   "i8|r0.5|d120|l1": {
+    "conservation_max_err_kwh": 9.094947017729282e-13,
+    "deadline_misses_mean": 13.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 97.0,
+    "worst_finish_min": 305.0,
+    "worst_initial_wait_min": 96.0
+   },
+   "i8|r0.5|d60|l0": {
+    "conservation_max_err_kwh": 9.094947017729282e-13,
+    "deadline_misses_mean": 12.4,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 93.0,
+    "worst_finish_min": 300.0,
+    "worst_initial_wait_min": 92.0
+   },
+   "i8|r0.5|d60|l1": {
+    "conservation_max_err_kwh": 9.094947017729282e-13,
+    "deadline_misses_mean": 12.4,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 93.0,
+    "worst_finish_min": 300.0,
+    "worst_initial_wait_min": 92.0
+   },
+   "i8|r1|d60|l0": {
+    "conservation_max_err_kwh": 9.094947017729282e-13,
+    "deadline_misses_mean": 10.6,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 88.0,
+    "worst_finish_min": 290.0,
+    "worst_initial_wait_min": 87.0
+   }
+  },
+  "diagnoses": [
+   [
+    "i6|r0.25|d120|l0",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i6|r0.25|d120|l1",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i6|r0.25|d60|l0",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i6|r0.25|d60|l1",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i6|r0.5|d120|l0",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i6|r0.5|d120|l1",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i6|r0.5|d60|l0",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i6|r0.5|d60|l1",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i6|r1|d60|l0",
+    "resource_limited"
+   ],
+   [
+    "i8|r0.25|d120|l0",
+    "resource_limited"
+   ],
+   [
+    "i8|r0.25|d120|l1",
+    "resource_limited"
+   ],
+   [
+    "i8|r0.25|d60|l0",
+    "resource_limited"
+   ],
+   [
+    "i8|r0.25|d60|l1",
+    "resource_limited"
+   ],
+   [
+    "i8|r0.5|d120|l0",
+    "resource_limited"
+   ],
+   [
+    "i8|r0.5|d120|l1",
+    "resource_limited"
+   ],
+   [
+    "i8|r0.5|d60|l0",
+    "pad_bound"
+   ],
+   [
+    "i8|r0.5|d60|l1",
+    "pad_bound"
+   ],
+   [
+    "i8|r1|d60|l0",
+    "pad_bound"
+   ]
+  ],
+  "retest": {
+   "C01": [
+    "resource",
+    {
+     "pads": 4
+    },
+    13
+   ],
+   "C02": [
+    "resource",
+    {
+     "grid_mw": 2.75
+    },
+    0
+   ],
+   "C03": [
+    "resource",
+    {
+     "chargers": 4
+    },
+    0
+   ],
+   "C04": [
+    "resource",
+    {
+     "chargers": 5
+    },
+    0
+   ],
+   "C05": [
+    "resource",
+    {
+     "grid_mw": 1.88
+    },
+    0
+   ],
+   "C06": [
+    "resource",
+    {
+     "battery_mwh": 1.5
+    },
+    0
+   ],
+   "C07": [
+    "resource",
+    {
+     "grid_mw": 2.75,
+     "pads": 4
+    },
+    27
+   ],
+   "C08": [
+    "resource",
+    {
+     "battery_mwh": 1.5,
+     "discharge_mw": 0.75
+    },
+    0
+   ],
+   "C09": [
+    "resource",
+    {
+     "battery_mwh": 1.5,
+     "grid_mw": 1.88
+    },
+    0
+   ],
+   "C10": [
+    "joint",
+    {
+     "pads": 4,
+     "policy": "edf_fractional"
+    },
+    22
+   ],
+   "C11": [
+    "joint",
+    {
+     "grid_mw": 2.75,
+     "policy": "edf_fractional"
+    },
+    0
+   ],
+   "C12": [
+    "joint",
+    {
+     "chargers": 4,
+     "policy": "edf_fractional"
+    },
+    0
+   ]
+  },
+  "runs": 2900,
+  "seconds": 1.85,
+  "spec_digest": "6745be60c9a9b57b1c9be50d656b5862081417bf27b0f15aad4172b777ce6d9d",
+  "validation": {
+   "C07": [
+    0,
+    20
+   ],
+   "C10": [
+    4,
+    20
+   ],
+   "baseline": [
+    0,
+    20
+   ]
+  }
+ },
+ "p250": {
+  "baseline": {
+   "conservation_max_err_kwh": 6.366462912410498e-12,
+   "deadline_misses_mean": 20.9444,
+   "interrupted_runs": 40,
+   "max_interrupted_aircraft": 1,
+   "max_unmet_kwh": 0.0,
+   "pass_rate": 0.0,
+   "pass_rate_initial_wait_only": 0.0,
+   "passed": 0,
+   "power_violations": 0,
+   "runs": 90,
+   "soc_violations": 0,
+   "worst_completion_delay_min": 463.643,
+   "worst_finish_min": 615.0,
+   "worst_initial_wait_min": 461.5
+  },
+  "by_condition": {
+   "i4.5|r0.25|d120|l0": {
+    "conservation_max_err_kwh": 5.093170329928398e-12,
+    "deadline_misses_mean": 20.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 403.643,
+    "worst_finish_min": 550.0,
+    "worst_initial_wait_min": 401.5
+   },
+   "i4.5|r0.25|d120|l1": {
+    "conservation_max_err_kwh": 5.093170329928398e-12,
+    "deadline_misses_mean": 22.0,
+    "interrupted_runs": 5,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 463.643,
+    "worst_finish_min": 610.0,
+    "worst_initial_wait_min": 461.5
+   },
+   "i4.5|r0.25|d60|l0": {
+    "conservation_max_err_kwh": 5.093170329928398e-12,
+    "deadline_misses_mean": 20.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 403.643,
+    "worst_finish_min": 550.0,
+    "worst_initial_wait_min": 401.5
+   },
+   "i4.5|r0.25|d60|l1": {
+    "conservation_max_err_kwh": 6.366462912410498e-12,
+    "deadline_misses_mean": 22.0,
+    "interrupted_runs": 5,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 443.643,
+    "worst_finish_min": 585.0,
+    "worst_initial_wait_min": 441.5
+   },
+   "i4.5|r0.5|d120|l0": {
+    "conservation_max_err_kwh": 5.093170329928398e-12,
+    "deadline_misses_mean": 20.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 403.643,
+    "worst_finish_min": 550.0,
+    "worst_initial_wait_min": 401.5
+   },
+   "i4.5|r0.5|d120|l1": {
+    "conservation_max_err_kwh": 5.093170329928398e-12,
+    "deadline_misses_mean": 22.0,
+    "interrupted_runs": 5,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 463.643,
+    "worst_finish_min": 610.0,
+    "worst_initial_wait_min": 461.5
+   },
+   "i4.5|r0.5|d60|l0": {
+    "conservation_max_err_kwh": 5.093170329928398e-12,
+    "deadline_misses_mean": 20.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 403.643,
+    "worst_finish_min": 550.0,
+    "worst_initial_wait_min": 401.5
+   },
+   "i4.5|r0.5|d60|l1": {
+    "conservation_max_err_kwh": 6.366462912410498e-12,
+    "deadline_misses_mean": 22.0,
+    "interrupted_runs": 5,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 443.643,
+    "worst_finish_min": 585.0,
+    "worst_initial_wait_min": 441.5
+   },
+   "i4.5|r1|d60|l0": {
+    "conservation_max_err_kwh": 5.093170329928398e-12,
+    "deadline_misses_mean": 20.0,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 403.643,
+    "worst_finish_min": 550.0,
+    "worst_initial_wait_min": 401.5
+   },
+   "i6|r0.25|d120|l0": {
+    "conservation_max_err_kwh": 3.819877747446299e-12,
+    "deadline_misses_mean": 20.2,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 374.143,
+    "worst_finish_min": 555.0,
+    "worst_initial_wait_min": 372.0
+   },
+   "i6|r0.25|d120|l1": {
+    "conservation_max_err_kwh": 3.819877747446299e-12,
+    "deadline_misses_mean": 22.0,
+    "interrupted_runs": 5,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 434.143,
+    "worst_finish_min": 615.0,
+    "worst_initial_wait_min": 432.0
+   },
+   "i6|r0.25|d60|l0": {
+    "conservation_max_err_kwh": 3.819877747446299e-12,
+    "deadline_misses_mean": 20.2,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 374.143,
+    "worst_finish_min": 555.0,
+    "worst_initial_wait_min": 372.0
+   },
+   "i6|r0.25|d60|l1": {
+    "conservation_max_err_kwh": 5.093170329928398e-12,
+    "deadline_misses_mean": 22.0,
+    "interrupted_runs": 5,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 409.143,
+    "worst_finish_min": 585.0,
+    "worst_initial_wait_min": 407.0
+   },
+   "i6|r0.5|d120|l0": {
+    "conservation_max_err_kwh": 3.819877747446299e-12,
+    "deadline_misses_mean": 20.2,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 374.143,
+    "worst_finish_min": 555.0,
+    "worst_initial_wait_min": 372.0
+   },
+   "i6|r0.5|d120|l1": {
+    "conservation_max_err_kwh": 3.819877747446299e-12,
+    "deadline_misses_mean": 22.0,
+    "interrupted_runs": 5,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 434.143,
+    "worst_finish_min": 615.0,
+    "worst_initial_wait_min": 432.0
+   },
+   "i6|r0.5|d60|l0": {
+    "conservation_max_err_kwh": 3.819877747446299e-12,
+    "deadline_misses_mean": 20.2,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 374.143,
+    "worst_finish_min": 555.0,
+    "worst_initial_wait_min": 372.0
+   },
+   "i6|r0.5|d60|l1": {
+    "conservation_max_err_kwh": 5.093170329928398e-12,
+    "deadline_misses_mean": 22.0,
+    "interrupted_runs": 5,
+    "max_interrupted_aircraft": 1,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 409.143,
+    "worst_finish_min": 585.0,
+    "worst_initial_wait_min": 407.0
+   },
+   "i6|r1|d60|l0": {
+    "conservation_max_err_kwh": 3.819877747446299e-12,
+    "deadline_misses_mean": 20.2,
+    "interrupted_runs": 0,
+    "max_interrupted_aircraft": 0,
+    "max_unmet_kwh": 0.0,
+    "pass_rate": 0.0,
+    "pass_rate_initial_wait_only": 0.0,
+    "passed": 0,
+    "power_violations": 0,
+    "runs": 5,
+    "soc_violations": 0,
+    "worst_completion_delay_min": 374.143,
+    "worst_finish_min": 555.0,
+    "worst_initial_wait_min": 372.0
+   }
+  },
+  "diagnoses": [
+   [
+    "i4.5|r0.25|d120|l0",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i4.5|r0.25|d120|l1",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i4.5|r0.25|d60|l0",
+    "resource_limited"
+   ],
+   [
+    "i4.5|r0.25|d60|l1",
+    "resource_limited"
+   ],
+   [
+    "i4.5|r0.5|d120|l0",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i4.5|r0.5|d120|l1",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i4.5|r0.5|d60|l0",
+    "resource_limited"
+   ],
+   [
+    "i4.5|r0.5|d60|l1",
+    "resource_limited"
+   ],
+   [
+    "i4.5|r1|d60|l0",
+    "resource_limited"
+   ],
+   [
+    "i6|r0.25|d120|l0",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i6|r0.25|d120|l1",
+    "energy_infeasible_in_window"
+   ],
+   [
+    "i6|r0.25|d60|l0",
+    "resource_limited"
+   ],
+   [
+    "i6|r0.25|d60|l1",
+    "resource_limited"
+   ],
+   [
+    "i6|r0.5|d120|l0",
+    "resource_limited"
+   ],
+   [
+    "i6|r0.5|d120|l1",
+    "resource_limited"
+   ],
+   [
+    "i6|r0.5|d60|l0",
+    "resource_limited"
+   ],
+   [
+    "i6|r0.5|d60|l1",
+    "resource_limited"
+   ],
+   [
+    "i6|r1|d60|l0",
+    "resource_limited"
+   ]
+  ],
+  "retest": {
+   "C01": [
+    "resource",
+    {
+     "chargers": 3
+    },
+    0
+   ],
+   "C02": [
+    "resource",
+    {
+     "chargers": 4
+    },
+    0
+   ],
+   "C03": [
+    "resource",
+    {
+     "grid_mw": 3.12
+    },
+    0
+   ],
+   "C04": [
+    "resource",
+    {
+     "battery_mwh": 2.25
+    },
+    0
+   ],
+   "C05": [
+    "resource",
+    {
+     "battery_mwh": 2.25,
+     "discharge_mw": 1.25
+    },
+    0
+   ],
+   "C06": [
+    "resource",
+    {
+     "battery_mwh": 2.25,
+     "grid_mw": 3.12
+    },
+    0
+   ],
+   "C07": [
+    "joint",
+    {
+     "chargers": 4,
+     "policy": "adaptive_share"
+    },
+    0
+   ],
+   "C08": [
+    "joint",
+    {
+     "chargers": 3,
+     "policy": "adaptive_share"
+    },
+    0
+   ],
+   "C09": [
+    "joint",
+    {
+     "battery_mwh": 2.25,
+     "policy": "adaptive_share"
+    },
+    0
+   ]
+  },
+  "runs": 2660,
+  "seconds": 2.62,
+  "spec_digest": "4873267a51da194d76c2c307568da6f2361c1b548c61de8d04840404da748fb8",
+  "validation": {
+   "C01": [
+    0,
+    20
+   ],
+   "C02": [
+    0,
+    20
+   ],
+   "C08": [
+    0,
+    20
+   ],
+   "baseline": [
+    0,
+    20
+   ]
+  }
+ }
+}

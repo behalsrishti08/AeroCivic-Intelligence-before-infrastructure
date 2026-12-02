@@ -1,0 +1,263 @@
+{
+ "desktop": {
+  "errors": [
+   "console: Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "console: Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+   "console: Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+  ],
+  "map": {
+   "canvases": 1,
+   "cesium": true,
+   "foot": "Inventory: built_from_ntad · 940 features. City labels are derived from the dataset, not a gazetteer. Reconciled: 67FA marker from airnav-67FA was 886 m from th",
+   "overflowX": false,
+   "title": "AeroCivic Lab: Spatial Planning Evidence Workbench (experimental)"
+  },
+  "fabVisible": true,
+  "fabBox": {
+   "x": 1294.671875,
+   "y": 847,
+   "width": 131.328125,
+   "height": 39
+  },
+  "panelBox": {
+   "x": 956,
+   "y": 64,
+   "width": 470,
+   "height": 776
+  },
+  "panelInViewport": true,
+  "scenarioLine": "Current scenario: 4 pad(s), 8 charging unit(s), Palm Beach · baseline: 2 pad(s), 4 unit(s)",
+  "answerText": "RESULT: REGULATORY EVIDENCE FOUND\nPages below were retrieved from captured documents. Nothing here says a project is allowed, suitable, safe or approved.\nWHAT ACTUALLY RAN\nEngine: local-shim · planner: HeuristicPlanner · steps used: 4 · model calls in the investigation: 0 · stop reason: planner_finished · run run-4d92\nTools: energy_estimate, development_findings\nJurisdiction used: Palm Beach (chosen by the user).\nENGINEERING AND DECISION FINDINGS\nCALCULATED2800 kW estimated peak charging demand (8 chargers × 350 kW, all at once). Illustrative maximum, not site capacity.\nCALCULATEDFDOT planning figure: at least 1000 kW per vertiport; this scenario is above it. A planning statement, not a requirement.\nCALCULATEDVertiport design criteria versus the assumed aircraft and pads: pads 2 → 4. More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 3 stakeholder perspective(s) and feeds 1 downstream step(s). Stakeholders: faa, suntrax, local\nCALCULATEDAirspace notice for the structures and aircraft operations: pads 2 → 4. More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 2 stakeholder perspective(s). Stakeholders: faa, local\nCALCULATEDGround access, parking and connection to the road network: pads 2 → 4. More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 2 stakeholder perspective(s) and feeds 1 downstream step(s). Stakeholders: fdot, local\nCALCULATEDNoise and environmental considerations: pads 2 → 4. More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 3 stakeholder perspective(s). Stakeholders: local, faa, suntrax\nCALCULATEDElectrical service and charging: charging_units 4 → 8. Charging load and battery fire/electrical approvals scale with the number of units. It touches 2 stakeholder perspective(s) and feeds 1 downstream step(s). Stakeholders: local, suntrax\nCALCULATEDTool result: energy_estimate (deterministic tool, no model)\nCALCULATEDTool result: development_findings (deterministic tool, no model)\nREGULATORY EVIDENCE (CLICK TO OPEN THE SOURCE PAGE)\nRETRIEVEDpbc_article4 p.135\nB. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and S",
+  "chips": [
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "MISSING",
+   "MISSING",
+   "MISSING",
+   "MISSING",
+   "MISSING",
+   "VERIFY EXTERNALLY",
+   "VERIFY EXTERNALLY",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED"
+  ],
+  "hasP135": 1,
+  "pageView": "pbc_article4, page 135\nExcerpt of at most 400 characters. Rights status: unverified: excerpts only. Official source: Palm Beach County Planning, Zoning and Building Division\nB. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall comply with the following standards: 1. Setbacks a. No structure or navigation aid shall be located within 50 feet of any property line. b. There shall be a 100-foot setback between the edge of the la …",
+  "staleBanner": "Out of date. This answer was for: 4 pad(s), 8 charging unit(s), Palm Beach. The scenario is now: 4 pad(s), 2 charging unit(s), Palm Beach. The figures below do not describe the current scenario.\nRe-ask with the current scenario",
+  "passportDisabled": [
+   true,
+   true
+  ],
+  "freshText": "RESULT: REGULATORY EVIDENCE FOUND\nPages below were retrieved from captured documents. Nothing here says a project is allowed, suitable, safe or approved.\nWHAT ACTUALLY RAN\nEngine: local-shim · planner: HeuristicPlanner · steps used: 4 · model calls in the investigation: 0 · stop reason: planner_finished · run run-a772\nTools: energy_estimate, development_findings\nJurisdiction used: Palm Beach (chosen by the user).\nENGINEERING AND DECISION FINDINGS\nCALCULATED700 kW estimated peak charging demand (2 chargers × 350 kW, all at once). Illustrative maximum, not site capacity.\nCALCULATEDFDOT planning figure: at least 1000 kW per vertiport; this scenario is below it. A planning statement, not a requirement.\nCALCULATEDVertiport design criteria versus the assumed aircraft and pads: pads 2 → 4. More p",
+  "freshNoStale": true,
+  "passport": {
+   "filename": "aerocivic_evidence_readiness_passport.md",
+   "bytes": 8537,
+   "head": "# Evidence Readiness Passport\n\n_Evidence Readiness Passport: a worksheet for a planning meeting. It is not a site assessment, regulatory approval, engineering certification or safety finding. A human decides._\n\n**Question:** What setback and FAA or FDOT requirements apply to a heliport, and who should we consult about going from 2 pads and 4 chargers to 4 pads and 8 chargers?\n\n## Scenario and assu"
+  },
+  "sunGap": "RESULT: EVIDENCE GAP (ABSTAINING)\nNo local code text was captured for this place, so no local requirement is reported. Federal or state guidance listed below is guidance, not the local requirement. The calculations and tool results still apply to your scenario.\nWHAT ACTUALLY RAN\nEngine: local-shim · planner: heuristic · steps used: 6 · model calls in the investigation: 0 · stop reason: no_corpus_for_jurisdiction · run run-d3ec\nTools: nearest_facilities, planning_considerations\nJurisdiction used: Polk County (stated by the user).\nENGINEERING AND DECISION FINDINGS\nCALCULATED700 kW estimated peak",
+  "unsupported": "Evidence gap. No captured regulatory documents for 'Atlantis'. Give a location (the lab can still run site and facility tools) or choose one of: Lakeland, Orlando, Palm Beach.\nCovered jurisdictions: Lakeland, Orlando, Palm Beach",
+  "state_429": "Rate limited. Too many requests right now. Wait a moment and try again.",
+  "state_500": "Error. internal error",
+  "state_quota": "Per-visitor hourly limit reached. The deterministic results above are unaffected. (visitor_hourly_limit) This is a usage or availability limit, not an error in your question.",
+  "state_offline": "Offline. Cannot reach the AeroCivic server. Check the connection; nothing was sent to a model.",
+  "finalOverflowX": false,
+  "panelClosed": true
+ },
+ "tablet": {
+  "errors": [
+   "console: Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "console: Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+   "console: Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+  ],
+  "map": {
+   "canvases": 1,
+   "cesium": true,
+   "foot": "Inventory: built_from_ntad · 940 features. City labels are derived from the dataset, not a gazetteer. Reconciled: 67FA marker from airnav-67FA was 886 m from th",
+   "overflowX": false,
+   "title": "AeroCivic Lab: Spatial Planning Evidence Workbench (experimental)"
+  },
+  "fabVisible": true,
+  "fabBox": {
+   "x": 674.671875,
+   "y": 1127,
+   "width": 131.328125,
+   "height": 39
+  },
+  "panelBox": {
+   "x": 336,
+   "y": 64,
+   "width": 470,
+   "height": 1056
+  },
+  "panelInViewport": true,
+  "scenarioLine": "Current scenario: 4 pad(s), 8 charging unit(s), Palm Beach · baseline: 2 pad(s), 4 unit(s)",
+  "answerText": "RESULT: REGULATORY EVIDENCE FOUND\nPages below were retrieved from captured documents. Nothing here says a project is allowed, suitable, safe or approved.\nWHAT ACTUALLY RAN\nEngine: local-shim · planner: HeuristicPlanner · steps used: 4 · model calls in the investigation: 0 · stop reason: planner_finished · run run-5b4b\nTools: energy_estimate, development_findings\nJurisdiction used: Palm Beach (chosen by the user).\nENGINEERING AND DECISION FINDINGS\nCALCULATED2800 kW estimated peak charging demand (8 chargers × 350 kW, all at once). Illustrative maximum, not site capacity.\nCALCULATEDFDOT planning figure: at least 1000 kW per vertiport; this scenario is above it. A planning statement, not a requirement.\nCALCULATEDVertiport design criteria versus the assumed aircraft and pads: pads 2 → 4. More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 3 stakeholder perspective(s) and feeds 1 downstream step(s). Stakeholders: faa, suntrax, local\nCALCULATEDAirspace notice for the structures and aircraft operations: pads 2 → 4. More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 2 stakeholder perspective(s). Stakeholders: faa, local\nCALCULATEDGround access, parking and connection to the road network: pads 2 → 4. More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 2 stakeholder perspective(s) and feeds 1 downstream step(s). Stakeholders: fdot, local\nCALCULATEDNoise and environmental considerations: pads 2 → 4. More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 3 stakeholder perspective(s). Stakeholders: local, faa, suntrax\nCALCULATEDElectrical service and charging: charging_units 4 → 8. Charging load and battery fire/electrical approvals scale with the number of units. It touches 2 stakeholder perspective(s) and feeds 1 downstream step(s). Stakeholders: local, suntrax\nCALCULATEDTool result: energy_estimate (deterministic tool, no model)\nCALCULATEDTool result: development_findings (deterministic tool, no model)\nREGULATORY EVIDENCE (CLICK TO OPEN THE SOURCE PAGE)\nRETRIEVEDpbc_article4 p.135\nB. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and S",
+  "chips": [
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "MISSING",
+   "MISSING",
+   "MISSING",
+   "MISSING",
+   "MISSING",
+   "VERIFY EXTERNALLY",
+   "VERIFY EXTERNALLY",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED"
+  ],
+  "hasP135": 1,
+  "pageView": "pbc_article4, page 135\nExcerpt of at most 400 characters. Rights status: unverified: excerpts only. Official source: Palm Beach County Planning, Zoning and Building Division\nB. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall comply with the following standards: 1. Setbacks a. No structure or navigation aid shall be located within 50 feet of any property line. b. There shall be a 100-foot setback between the edge of the la …",
+  "staleBanner": "Out of date. This answer was for: 4 pad(s), 8 charging unit(s), Palm Beach. The scenario is now: 4 pad(s), 2 charging unit(s), Palm Beach. The figures below do not describe the current scenario.\nRe-ask with the current scenario",
+  "passportDisabled": [
+   true,
+   true
+  ],
+  "freshText": "RESULT: REGULATORY EVIDENCE FOUND\nPages below were retrieved from captured documents. Nothing here says a project is allowed, suitable, safe or approved.\nWHAT ACTUALLY RAN\nEngine: local-shim · planner: HeuristicPlanner · steps used: 4 · model calls in the investigation: 0 · stop reason: planner_finished · run run-28dc\nTools: energy_estimate, development_findings\nJurisdiction used: Palm Beach (chosen by the user).\nENGINEERING AND DECISION FINDINGS\nCALCULATED700 kW estimated peak charging demand (2 chargers × 350 kW, all at once). Illustrative maximum, not site capacity.\nCALCULATEDFDOT planning figure: at least 1000 kW per vertiport; this scenario is below it. A planning statement, not a requirement.\nCALCULATEDVertiport design criteria versus the assumed aircraft and pads: pads 2 → 4. More p",
+  "freshNoStale": true,
+  "passport": {
+   "filename": "aerocivic_evidence_readiness_passport.md",
+   "bytes": 8537,
+   "head": "# Evidence Readiness Passport\n\n_Evidence Readiness Passport: a worksheet for a planning meeting. It is not a site assessment, regulatory approval, engineering certification or safety finding. A human decides._\n\n**Question:** What setback and FAA or FDOT requirements apply to a heliport, and who should we consult about going from 2 pads and 4 chargers to 4 pads and 8 chargers?\n\n## Scenario and assu"
+  },
+  "sunGap": "RESULT: EVIDENCE GAP (ABSTAINING)\nNo local code text was captured for this place, so no local requirement is reported. Federal or state guidance listed below is guidance, not the local requirement. The calculations and tool results still apply to your scenario.\nWHAT ACTUALLY RAN\nEngine: local-shim · planner: heuristic · steps used: 6 · model calls in the investigation: 0 · stop reason: no_corpus_for_jurisdiction · run run-cd45\nTools: nearest_facilities, planning_considerations\nJurisdiction used: Polk County (stated by the user).\nENGINEERING AND DECISION FINDINGS\nCALCULATED700 kW estimated peak",
+  "unsupported": "Evidence gap. No captured regulatory documents for 'Atlantis'. Give a location (the lab can still run site and facility tools) or choose one of: Lakeland, Orlando, Palm Beach.\nCovered jurisdictions: Lakeland, Orlando, Palm Beach",
+  "state_429": "Rate limited. Too many requests right now. Wait a moment and try again.",
+  "state_500": "Error. internal error",
+  "state_quota": "Per-visitor hourly limit reached. The deterministic results above are unaffected. (visitor_hourly_limit) This is a usage or availability limit, not an error in your question.",
+  "state_offline": "Offline. Cannot reach the AeroCivic server. Check the connection; nothing was sent to a model.",
+  "finalOverflowX": false,
+  "panelClosed": true
+ },
+ "mobile": {
+  "errors": [
+   "console: Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "console: Failed to load resource: the server responded with a status of 500 (Internal Server Error)",
+   "console: Failed to load resource: net::ERR_INTERNET_DISCONNECTED"
+  ],
+  "map": {
+   "canvases": 1,
+   "cesium": true,
+   "foot": "Inventory: built_from_ntad · 940 features. City labels are derived from the dataset, not a gazetteer. Reconciled: 67FA marker from airnav-67FA was 886 m from th",
+   "overflowX": false,
+   "title": "AeroCivic Lab: Spatial Planning Evidence Workbench (experimental)"
+  },
+  "fabVisible": true,
+  "fabBox": {
+   "x": 229.671875,
+   "y": 759,
+   "width": 131.328125,
+   "height": 39
+  },
+  "panelBox": {
+   "x": 14,
+   "y": 64,
+   "width": 347,
+   "height": 688
+  },
+  "panelInViewport": true,
+  "scenarioLine": "Current scenario: 4 pad(s), 8 charging unit(s), Palm Beach · baseline: 2 pad(s), 4 unit(s)",
+  "answerText": "RESULT: REGULATORY EVIDENCE FOUND\nPages below were retrieved from captured documents. Nothing here says a project is allowed, suitable, safe or approved.\nWHAT ACTUALLY RAN\nEngine: local-shim · planner: HeuristicPlanner · steps used: 4 · model calls in the investigation: 0 · stop reason: planner_finished · run run-d87d\nTools: energy_estimate, development_findings\nJurisdiction used: Palm Beach (chosen by the user).\nENGINEERING AND DECISION FINDINGS\nCALCULATED2800 kW estimated peak charging demand (8 chargers × 350 kW, all at once). Illustrative maximum, not site capacity.\nCALCULATEDFDOT planning figure: at least 1000 kW per vertiport; this scenario is above it. A planning statement, not a requirement.\nCALCULATEDVertiport design criteria versus the assumed aircraft and pads: pads 2 → 4. More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 3 stakeholder perspective(s) and feeds 1 downstream step(s). Stakeholders: faa, suntrax, local\nCALCULATEDAirspace notice for the structures and aircraft operations: pads 2 → 4. More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 2 stakeholder perspective(s). Stakeholders: faa, local\nCALCULATEDGround access, parking and connection to the road network: pads 2 → 4. More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 2 stakeholder perspective(s) and feeds 1 downstream step(s). Stakeholders: fdot, local\nCALCULATEDNoise and environmental considerations: pads 2 → 4. More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 3 stakeholder perspective(s). Stakeholders: local, faa, suntrax\nCALCULATEDElectrical service and charging: charging_units 4 → 8. Charging load and battery fire/electrical approvals scale with the number of units. It touches 2 stakeholder perspective(s) and feeds 1 downstream step(s). Stakeholders: local, suntrax\nCALCULATEDTool result: energy_estimate (deterministic tool, no model)\nCALCULATEDTool result: development_findings (deterministic tool, no model)\nREGULATORY EVIDENCE (CLICK TO OPEN THE SOURCE PAGE)\nRETRIEVEDpbc_article4 p.135\nB. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and S",
+  "chips": [
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "CALCULATED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "RETRIEVED",
+   "MISSING",
+   "MISSING",
+   "MISSING",
+   "MISSING",
+   "MISSING",
+   "VERIFY EXTERNALLY",
+   "VERIFY EXTERNALLY",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED",
+   "SUGGESTED"
+  ],
+  "hasP135": 1,
+  "pageView": "pbc_article4, page 135\nExcerpt of at most 400 characters. Rights status: unverified: excerpts only. Official source: Palm Beach County Planning, Zoning and Building Division\nB. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall comply with the following standards: 1. Setbacks a. No structure or navigation aid shall be located within 50 feet of any property line. b. There shall be a 100-foot setback between the edge of the la …",
+  "staleBanner": "Out of date. This answer was for: 4 pad(s), 8 charging unit(s), Palm Beach. The scenario is now: 4 pad(s), 2 charging unit(s), Palm Beach. The figures below do not describe the current scenario.\nRe-ask with the current scenario",
+  "passportDisabled": [
+   true,
+   true
+  ],
+  "freshText": "RESULT: REGULATORY EVIDENCE FOUND\nPages below were retrieved from captured documents. Nothing here says a project is allowed, suitable, safe or approved.\nWHAT ACTUALLY RAN\nEngine: local-shim · planner: HeuristicPlanner · steps used: 4 · model calls in the investigation: 0 · stop reason: planner_finished · run run-b201\nTools: energy_estimate, development_findings\nJurisdiction used: Palm Beach (chosen by the user).\nENGINEERING AND DECISION FINDINGS\nCALCULATED700 kW estimated peak charging demand (2 chargers × 350 kW, all at once). Illustrative maximum, not site capacity.\nCALCULATEDFDOT planning figure: at least 1000 kW per vertiport; this scenario is below it. A planning statement, not a requirement.\nCALCULATEDVertiport design criteria versus the assumed aircraft and pads: pads 2 → 4. More p",
+  "freshNoStale": true,
+  "passport": {
+   "filename": "aerocivic_evidence_readiness_passport.md",
+   "bytes": 8537,
+   "head": "# Evidence Readiness Passport\n\n_Evidence Readiness Passport: a worksheet for a planning meeting. It is not a site assessment, regulatory approval, engineering certification or safety finding. A human decides._\n\n**Question:** What setback and FAA or FDOT requirements apply to a heliport, and who should we consult about going from 2 pads and 4 chargers to 4 pads and 8 chargers?\n\n## Scenario and assu"
+  },
+  "sunGap": "RESULT: EVIDENCE GAP (ABSTAINING)\nNo local code text was captured for this place, so no local requirement is reported. Federal or state guidance listed below is guidance, not the local requirement. The calculations and tool results still apply to your scenario.\nWHAT ACTUALLY RAN\nEngine: local-shim · planner: heuristic · steps used: 6 · model calls in the investigation: 0 · stop reason: no_corpus_for_jurisdiction · run run-f3bb\nTools: nearest_facilities, planning_considerations\nJurisdiction used: Polk County (stated by the user).\nENGINEERING AND DECISION FINDINGS\nCALCULATED700 kW estimated peak",
+  "unsupported": "Evidence gap. No captured regulatory documents for 'Atlantis'. Give a location (the lab can still run site and facility tools) or choose one of: Lakeland, Orlando, Palm Beach.\nCovered jurisdictions: Lakeland, Orlando, Palm Beach",
+  "state_429": "Rate limited. Too many requests right now. Wait a moment and try again.",
+  "state_500": "Error. internal error",
+  "state_quota": "Per-visitor hourly limit reached. The deterministic results above are unaffected. (visitor_hourly_limit) This is a usage or availability limit, not an error in your question.",
+  "state_offline": "Offline. Cannot reach the AeroCivic server. Check the connection; nothing was sent to a model.",
+  "finalOverflowX": false,
+  "panelClosed": true
+ }
+}

@@ -1,0 +1,464 @@
+{
+ "summary": {
+  "spec": {
+   "A": "A-v0.2/bacf6bb739a3",
+   "B": "B-v0.1/7ad50ad507d1",
+   "embedder": "lsa-tfidf-svd128 (scikit-learn; not a neural encoder)"
+  },
+  "scope": "PBC* questions only; identical passages, questions, k=5",
+  "latency": {
+   "A_end_to_end_s_median_of_3": 1.184,
+   "B_end_to_end_s_median_of_3": 0.655,
+   "B_index_build_s": {
+    "Palm Beach": 0.534
+   },
+   "B_query_ms_mean": 3.23,
+   "note": "end-to-end includes workbook read and all 30 rows; A has no index build; laptop-class sandbox CPU"
+  },
+  "totals": {
+   "questions": 10,
+   "A_hits": 39,
+   "B_hits": 50,
+   "B_hits_without_spec_term": 22
+  },
+  "labels_agree": 10,
+  "B_stable_labels_under_paraphrase": 8,
+  "p135_in_top5": {
+   "A": 9,
+   "B": 10,
+   "B_paraphrase": 8
+  },
+  "mean_jaccard_A_vs_B": 0.439,
+  "mean_jaccard_B_orig_vs_paraphrase": 0.317,
+  "traceability": {
+   "A": {
+    "hits": 39,
+    "fully_traceable": 39
+   },
+   "B": {
+    "hits": 50,
+    "fully_traceable": 50
+   }
+  },
+  "table_like_pages_in_corpus": 17,
+  "corpus_pages": 207,
+  "caveats": [
+   "No gold labels: nothing here measures correctness.",
+   "Embedder is LSA (no network/weights in the build sandbox), not a neural model.",
+   "Palm Beach contains the exact term; it is the easy positive control."
+  ]
+ },
+ "per_question": [
+  {
+   "id": "PBC-01",
+   "A_pages": [
+    135,
+    5,
+    136,
+    130,
+    133
+   ],
+   "B_pages": [
+    135,
+    136,
+    5,
+    133,
+    175
+   ],
+   "B_paraphrase_pages": [
+    136,
+    135,
+    123,
+    121,
+    5
+   ],
+   "A_label": "Found",
+   "B_label": "Found",
+   "B_paraphrase_label": "Found",
+   "overlap_A_B_jaccard": 0.6666666666666666,
+   "only_in_B": [
+    175
+   ],
+   "only_in_A": [
+    130
+   ],
+   "B_hits_without_spec_term": 1,
+   "B_hits_table_like": 1,
+   "B_orig_vs_paraphrase_jaccard": 0.42857142857142855,
+   "B_paraphrase_hits_without_spec_term": 2,
+   "p135_in_A": true,
+   "p135_in_B": true,
+   "p135_in_B_paraphrase": true
+  },
+  {
+   "id": "PBC-02",
+   "A_pages": [
+    135,
+    5,
+    133
+   ],
+   "B_pages": [
+    135,
+    136,
+    133,
+    5,
+    123
+   ],
+   "B_paraphrase_pages": [
+    86,
+    82,
+    43,
+    3,
+    40
+   ],
+   "A_label": "Found",
+   "B_label": "Found",
+   "B_paraphrase_label": "Needs review",
+   "overlap_A_B_jaccard": 0.6,
+   "only_in_B": [
+    136,
+    123
+   ],
+   "only_in_A": [],
+   "B_hits_without_spec_term": 2,
+   "B_hits_table_like": 1,
+   "B_orig_vs_paraphrase_jaccard": 0.0,
+   "B_paraphrase_hits_without_spec_term": 5,
+   "p135_in_A": true,
+   "p135_in_B": true,
+   "p135_in_B_paraphrase": false
+  },
+  {
+   "id": "PBC-03",
+   "A_pages": [
+    135,
+    5,
+    136,
+    133,
+    130
+   ],
+   "B_pages": [
+    135,
+    136,
+    5,
+    133,
+    55
+   ],
+   "B_paraphrase_pages": [
+    157,
+    73,
+    82,
+    9,
+    110
+   ],
+   "A_label": "Found",
+   "B_label": "Found",
+   "B_paraphrase_label": "Needs review",
+   "overlap_A_B_jaccard": 0.6666666666666666,
+   "only_in_B": [
+    55
+   ],
+   "only_in_A": [
+    130
+   ],
+   "B_hits_without_spec_term": 1,
+   "B_hits_table_like": 1,
+   "B_orig_vs_paraphrase_jaccard": 0.0,
+   "B_paraphrase_hits_without_spec_term": 5,
+   "p135_in_A": true,
+   "p135_in_B": true,
+   "p135_in_B_paraphrase": false
+  },
+  {
+   "id": "PBC-04",
+   "A_pages": [
+    135,
+    136,
+    133,
+    130
+   ],
+   "B_pages": [
+    135,
+    75,
+    5,
+    133,
+    105
+   ],
+   "B_paraphrase_pages": [
+    135,
+    136,
+    73,
+    133,
+    5
+   ],
+   "A_label": "Found",
+   "B_label": "Found",
+   "B_paraphrase_label": "Found",
+   "overlap_A_B_jaccard": 0.2857142857142857,
+   "only_in_B": [
+    75,
+    5,
+    105
+   ],
+   "only_in_A": [
+    136,
+    130
+   ],
+   "B_hits_without_spec_term": 3,
+   "B_hits_table_like": 1,
+   "B_orig_vs_paraphrase_jaccard": 0.42857142857142855,
+   "B_paraphrase_hits_without_spec_term": 2,
+   "p135_in_A": true,
+   "p135_in_B": true,
+   "p135_in_B_paraphrase": true
+  },
+  {
+   "id": "PBC-05",
+   "A_pages": [
+    135,
+    136,
+    133
+   ],
+   "B_pages": [
+    75,
+    135,
+    172,
+    190,
+    5
+   ],
+   "B_paraphrase_pages": [
+    136,
+    135,
+    122,
+    133,
+    88
+   ],
+   "A_label": "Found",
+   "B_label": "Found",
+   "B_paraphrase_label": "Found",
+   "overlap_A_B_jaccard": 0.14285714285714285,
+   "only_in_B": [
+    75,
+    172,
+    190,
+    5
+   ],
+   "only_in_A": [
+    136,
+    133
+   ],
+   "B_hits_without_spec_term": 4,
+   "B_hits_table_like": 0,
+   "B_orig_vs_paraphrase_jaccard": 0.1111111111111111,
+   "B_paraphrase_hits_without_spec_term": 2,
+   "p135_in_A": true,
+   "p135_in_B": true,
+   "p135_in_B_paraphrase": true
+  },
+  {
+   "id": "PBC-06",
+   "A_pages": [
+    122,
+    88,
+    135,
+    5,
+    9
+   ],
+   "B_pages": [
+    122,
+    9,
+    88,
+    149,
+    135
+   ],
+   "B_paraphrase_pages": [
+    88,
+    9,
+    135,
+    204,
+    115
+   ],
+   "A_label": "Found",
+   "B_label": "Found",
+   "B_paraphrase_label": "Found",
+   "overlap_A_B_jaccard": 0.6666666666666666,
+   "only_in_B": [
+    149
+   ],
+   "only_in_A": [
+    5
+   ],
+   "B_hits_without_spec_term": 0,
+   "B_hits_table_like": 0,
+   "B_orig_vs_paraphrase_jaccard": 0.42857142857142855,
+   "B_paraphrase_hits_without_spec_term": 2,
+   "p135_in_A": true,
+   "p135_in_B": true,
+   "p135_in_B_paraphrase": true
+  },
+  {
+   "id": "PBC-07",
+   "A_pages": [],
+   "B_pages": [
+    195,
+    193,
+    136,
+    135,
+    122
+   ],
+   "B_paraphrase_pages": [
+    136,
+    193,
+    135,
+    133,
+    122
+   ],
+   "A_label": "Needs review",
+   "B_label": "Needs review",
+   "B_paraphrase_label": "Needs review",
+   "overlap_A_B_jaccard": 0.0,
+   "only_in_B": [
+    195,
+    193,
+    136,
+    135,
+    122
+   ],
+   "only_in_A": [],
+   "B_hits_without_spec_term": 5,
+   "B_hits_table_like": 0,
+   "B_orig_vs_paraphrase_jaccard": 0.6666666666666666,
+   "B_paraphrase_hits_without_spec_term": 5,
+   "p135_in_A": false,
+   "p135_in_B": true,
+   "p135_in_B_paraphrase": true
+  },
+  {
+   "id": "PBC-08",
+   "A_pages": [
+    135,
+    5,
+    128,
+    88,
+    149
+   ],
+   "B_pages": [
+    135,
+    133,
+    5,
+    136,
+    128
+   ],
+   "B_paraphrase_pages": [
+    135,
+    136,
+    125,
+    174,
+    149
+   ],
+   "A_label": "Found",
+   "B_label": "Found",
+   "B_paraphrase_label": "Found",
+   "overlap_A_B_jaccard": 0.42857142857142855,
+   "only_in_B": [
+    133,
+    136
+   ],
+   "only_in_A": [
+    88,
+    149
+   ],
+   "B_hits_without_spec_term": 2,
+   "B_hits_table_like": 1,
+   "B_orig_vs_paraphrase_jaccard": 0.25,
+   "B_paraphrase_hits_without_spec_term": 3,
+   "p135_in_A": true,
+   "p135_in_B": true,
+   "p135_in_B_paraphrase": true
+  },
+  {
+   "id": "PBC-09",
+   "A_pages": [
+    135,
+    5,
+    136,
+    130
+   ],
+   "B_pages": [
+    135,
+    133,
+    136,
+    5,
+    161
+   ],
+   "B_paraphrase_pages": [
+    136,
+    135,
+    122,
+    133,
+    73
+   ],
+   "A_label": "Found",
+   "B_label": "Found",
+   "B_paraphrase_label": "Found",
+   "overlap_A_B_jaccard": 0.5,
+   "only_in_B": [
+    133,
+    161
+   ],
+   "only_in_A": [
+    130
+   ],
+   "B_hits_without_spec_term": 2,
+   "B_hits_table_like": 1,
+   "B_orig_vs_paraphrase_jaccard": 0.42857142857142855,
+   "B_paraphrase_hits_without_spec_term": 3,
+   "p135_in_A": true,
+   "p135_in_B": true,
+   "p135_in_B_paraphrase": true
+  },
+  {
+   "id": "PBC-10",
+   "A_pages": [
+    135,
+    5,
+    136,
+    133,
+    130
+   ],
+   "B_pages": [
+    135,
+    133,
+    5,
+    10,
+    1
+   ],
+   "B_paraphrase_pages": [
+    136,
+    135,
+    133,
+    5,
+    73
+   ],
+   "A_label": "Found",
+   "B_label": "Found",
+   "B_paraphrase_label": "Found",
+   "overlap_A_B_jaccard": 0.42857142857142855,
+   "only_in_B": [
+    10,
+    1
+   ],
+   "only_in_A": [
+    136,
+    130
+   ],
+   "B_hits_without_spec_term": 2,
+   "B_hits_table_like": 1,
+   "B_orig_vs_paraphrase_jaccard": 0.42857142857142855,
+   "B_paraphrase_hits_without_spec_term": 1,
+   "p135_in_A": true,
+   "p135_in_B": true,
+   "p135_in_B_paraphrase": true
+  }
+ ]
+}

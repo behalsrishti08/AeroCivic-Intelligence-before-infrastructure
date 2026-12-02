@@ -1,0 +1,202 @@
+{
+ "id": "fdot-local-government-checklist",
+ "source": {
+  "doc_id": "fdot_landuse_guidebook",
+  "pdf_page": 34,
+  "printed_page": "31",
+  "title": "Appendix B: Checklist for Local Government (FDOT AAM Guidebook, Sept 2024)"
+ },
+ "status": "complete: the checklist is one page and all 20 questions were read from the extracted text (PDF p34). Items are PARAPHRASED here; the exact wording stays in the private corpus. The guidebook says the checklist is for discussion at the local government's discretion and is not a site application.",
+ "verification": "each item has an anchor term that was machine-checked to appear on the page",
+ "items": [
+  {
+   "n": 1,
+   "paraphrase": "public vs private use",
+   "anchor_term": "public use|private use",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "land-use",
+    "state-site-approval"
+   ]
+  },
+  {
+   "n": 2,
+   "paraphrase": "operations frequency over 1-5, 6-10 and 11-20 years",
+   "anchor_term": "1-5 years",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "noise-environment",
+    "ground-access"
+   ]
+  },
+  {
+   "n": 3,
+   "paraphrase": "commercial (flight-for-hire) operations",
+   "anchor_term": "flight for hire",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "land-use"
+   ]
+  },
+  {
+   "n": 4,
+   "paraphrase": "proposed support facilities",
+   "anchor_term": "support facilities",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "design-criteria",
+    "power-charging"
+   ]
+  },
+  {
+   "n": 5,
+   "paraphrase": "timeline for FAA Form 7480-1 or 7460-1",
+   "anchor_term": "7480-1 or 7460-1",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "landing-area-notice",
+    "airspace-notice"
+   ]
+  },
+  {
+   "n": 6,
+   "paraphrase": "evidence of consistency with the local comprehensive plan",
+   "anchor_term": "comprehensive plan",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "land-use"
+   ]
+  },
+  {
+   "n": 7,
+   "paraphrase": "change of use for zoning standards",
+   "anchor_term": "change in the use",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "land-use"
+   ]
+  },
+  {
+   "n": 8,
+   "paraphrase": "noise exposure analysis and compatibility",
+   "anchor_term": "noise exposure",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "noise-environment"
+   ]
+  },
+  {
+   "n": 9,
+   "paraphrase": "intergovernmental coordination (special district, adjacent city or county, TPO, coastal commission)",
+   "anchor_term": "intergovernmental",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "state-site-approval",
+    "accessibility-community"
+   ]
+  },
+  {
+   "n": 10,
+   "paraphrase": "community impacts and meetings held",
+   "anchor_term": "community meetings",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "accessibility-community"
+   ]
+  },
+  {
+   "n": 11,
+   "paraphrase": "environmental impacts (traffic, noise, air quality) and mitigation",
+   "anchor_term": "air quality",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "noise-environment"
+   ]
+  },
+  {
+   "n": 12,
+   "paraphrase": "nearby airports, heliports, vertiports, military installations and airspace impacts",
+   "anchor_term": "military installations",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "airspace-notice",
+    "hazard-zones"
+   ]
+  },
+  {
+   "n": 13,
+   "paraphrase": "approach and departure surface versus prevailing winds",
+   "anchor_term": "prevailing winds",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "design-criteria"
+   ]
+  },
+  {
+   "n": 14,
+   "paraphrase": "vehicle traffic impacts",
+   "anchor_term": "vehicle traffic",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "ground-access"
+   ]
+  },
+  {
+   "n": 15,
+   "paraphrase": "other transport modes and intermodal connections",
+   "anchor_term": "intermodal",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "ground-access"
+   ]
+  },
+  {
+   "n": 16,
+   "paraphrase": "distance to nearest fire station; emergency response and site safety plan, with emphasis on battery incidents",
+   "anchor_term": "fire station",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "design-criteria",
+    "hazard-zones"
+   ]
+  },
+  {
+   "n": 17,
+   "paraphrase": "alternative approach/departure procedure for emergency or missed approach",
+   "anchor_term": "missed approach",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "airspace-notice",
+    "design-criteria"
+   ]
+  },
+  {
+   "n": 18,
+   "paraphrase": "discussions with adjacent owners about height limits on approach/departure paths",
+   "anchor_term": "height restrictions",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "airspace-notice",
+    "land-use"
+   ]
+  },
+  {
+   "n": 19,
+   "paraphrase": "independent or dependent special district and added coordination",
+   "anchor_term": "special district",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "state-site-approval"
+   ]
+  },
+  {
+   "n": 20,
+   "paraphrase": "power upgrades and coordination with the local utility",
+   "anchor_term": "local utility",
+   "anchor_found_on_page": true,
+   "issue_ids": [
+    "power-charging"
+   ]
+  }
+ ]
+}

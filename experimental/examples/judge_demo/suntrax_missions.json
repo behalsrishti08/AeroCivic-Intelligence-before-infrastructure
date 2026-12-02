@@ -1,0 +1,979 @@
+{
+ "dataset": "aerocivic-judge-demo",
+ "version": "1.0.0",
+ "synthetic": true,
+ "contains_personal_data": false,
+ "name": "suntrax",
+ "missions": [
+  {
+   "id": "ST01",
+   "title": "Baseline infrastructure feasibility",
+   "question": "Can the proposed SunTrax research configuration accommodate its expected aircraft demand?",
+   "category": "SUNTRAX \u2014 Research and Infrastructure Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical research configuration",
+   "purpose": "Show whether the hypothetical configuration keeps up with arrivals and which resource limits it first.",
+   "duration_seconds": 30,
+   "capabilities": [
+    "closed-form capacity",
+    "simulation"
+   ],
+   "inputs": [
+    {
+     "key": "pads",
+     "label": "Landing pads",
+     "unit": "count",
+     "default": 1,
+     "min": 1,
+     "max": 24,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "charging_units",
+     "label": "Chargers",
+     "unit": "count",
+     "default": 2,
+     "min": 1,
+     "max": 24,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository; chargers not reported, 2 is the adapter default"
+    },
+    {
+     "key": "charger_kw",
+     "label": "Charger rating",
+     "unit": "kW",
+     "default": 350,
+     "min": 50,
+     "max": 1500,
+     "step": 10,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "kwh_per_charge",
+     "label": "Energy per aircraft charge",
+     "unit": "kWh",
+     "default": 250,
+     "min": 10,
+     "max": 2000,
+     "step": 10,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "turnaround_min",
+     "label": "Turnaround",
+     "unit": "min",
+     "default": 10,
+     "min": 0,
+     "max": 60,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository (also the engine default)"
+    },
+    {
+     "key": "grid_mw",
+     "label": "Available grid capacity",
+     "unit": "MW",
+     "default": 0.9,
+     "min": 0.1,
+     "max": 50,
+     "step": 0.1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "arrival_interval_min",
+     "label": "Arrival interval",
+     "unit": "min",
+     "default": 4.5,
+     "min": 2,
+     "max": 20,
+     "step": 0.1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    }
+   ],
+   "parameter_units": {
+    "pads": "count",
+    "charging_units": "count",
+    "charger_kw": "kW",
+    "kwh_per_charge": "kWh",
+    "turnaround_min": "min",
+    "grid_mw": "MW",
+    "arrival_interval_min": "min"
+   },
+   "assumptions": [
+    "Aircraft occupy a landing pad for charge time plus turnaround (the model charges on the pad).",
+    "Hypothetical values; not SunTrax facility data."
+   ],
+   "runner": "sx",
+   "supported_tools": [
+    "lab_server.stress",
+    "counterfactual.throughput_bounds"
+   ],
+   "expected_output_structure": [
+    "demand_per_hour",
+    "capacity_per_hour",
+    "binding",
+    "needed_for_demand",
+    "simulated_runs"
+   ],
+   "expected_outcome_refs": [
+    "ST01"
+   ],
+   "evidence_references": [
+    "https://suntraxfl.com/suntrax-air/next-generation-infrastructure/"
+   ],
+   "known_limitations": [
+    "Hypothetical research configuration, not SunTrax's real equipment or capacity.",
+    "Closed-form capacity is a necessary condition; it ignores randomness, outages and storage.",
+    "Separate charging stands are a proposed research extension, not existing infrastructure and not modelled."
+   ],
+   "implementation_status": "executable",
+   "verification_status": "verified_by_acceptance_test",
+   "execution_mode": "offline_deterministic",
+   "reset_configuration": {
+    "pads": 1,
+    "charging_units": 2,
+    "charger_kw": 350,
+    "kwh_per_charge": 250,
+    "turnaround_min": 10,
+    "grid_mw": 0.9,
+    "arrival_interval_min": 4.5
+   }
+  },
+  {
+   "id": "ST02",
+   "title": "Electrical capacity disruption",
+   "question": "What happens when available electrical capacity decreases from 900 kW to 600 kW?",
+   "category": "SUNTRAX \u2014 Research and Infrastructure Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical research configuration",
+   "purpose": "Reduce available electrical capacity and see whether the binding resource changes.",
+   "duration_seconds": 30,
+   "capabilities": [
+    "what-if",
+    "closed-form capacity"
+   ],
+   "inputs": [
+    {
+     "key": "pads",
+     "label": "Landing pads",
+     "unit": "count",
+     "default": 1,
+     "min": 1,
+     "max": 24,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "charging_units",
+     "label": "Chargers",
+     "unit": "count",
+     "default": 2,
+     "min": 1,
+     "max": 24,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository; chargers not reported, 2 is the adapter default"
+    },
+    {
+     "key": "charger_kw",
+     "label": "Charger rating",
+     "unit": "kW",
+     "default": 350,
+     "min": 50,
+     "max": 1500,
+     "step": 10,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "kwh_per_charge",
+     "label": "Energy per aircraft charge",
+     "unit": "kWh",
+     "default": 250,
+     "min": 10,
+     "max": 2000,
+     "step": 10,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "turnaround_min",
+     "label": "Turnaround",
+     "unit": "min",
+     "default": 10,
+     "min": 0,
+     "max": 60,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository (also the engine default)"
+    },
+    {
+     "key": "grid_mw",
+     "label": "Available grid capacity",
+     "unit": "MW",
+     "default": 0.6,
+     "min": 0.1,
+     "max": 50,
+     "step": 0.1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "arrival_interval_min",
+     "label": "Arrival interval",
+     "unit": "min",
+     "default": 4.5,
+     "min": 2,
+     "max": 20,
+     "step": 0.1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "baseline_grid_mw",
+     "label": "Baseline grid capacity (comparison)",
+     "unit": "MW",
+     "default": 0.9,
+     "min": 0.1,
+     "max": 50,
+     "step": 0.1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    }
+   ],
+   "parameter_units": {
+    "pads": "count",
+    "charging_units": "count",
+    "charger_kw": "kW",
+    "kwh_per_charge": "kWh",
+    "turnaround_min": "min",
+    "grid_mw": "MW",
+    "arrival_interval_min": "min",
+    "baseline_grid_mw": "MW"
+   },
+   "assumptions": [
+    "Aircraft occupy a landing pad for charge time plus turnaround (the model charges on the pad).",
+    "Hypothetical values; not SunTrax facility data."
+   ],
+   "runner": "sx_disrupt",
+   "supported_tools": [
+    "lab_server.stress"
+   ],
+   "expected_output_structure": [
+    "baseline",
+    "disruption",
+    "binding"
+   ],
+   "expected_outcome_refs": [
+    "ST02"
+   ],
+   "evidence_references": [
+    "https://suntraxfl.com/suntrax-air/next-generation-infrastructure/"
+   ],
+   "known_limitations": [
+    "Hypothetical research configuration, not SunTrax's real equipment or capacity.",
+    "Closed-form capacity is a necessary condition; it ignores randomness, outages and storage.",
+    "Separate charging stands are a proposed research extension, not existing infrastructure and not modelled."
+   ],
+   "implementation_status": "executable",
+   "verification_status": "verified_by_acceptance_test",
+   "execution_mode": "offline_deterministic",
+   "reset_configuration": {
+    "pads": 1,
+    "charging_units": 2,
+    "charger_kw": 350,
+    "kwh_per_charge": 250,
+    "turnaround_min": 10,
+    "grid_mw": 0.6,
+    "arrival_interval_min": 4.5,
+    "baseline_grid_mw": 0.9
+   }
+  },
+  {
+   "id": "ST03",
+   "title": "Infrastructure investment prioritization",
+   "question": "Should we invest in more landing pads or additional charging capacity first?",
+   "category": "SUNTRAX \u2014 Research and Infrastructure Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical research configuration",
+   "purpose": "Compare adding one landing pad against adding one charger or more grid power.",
+   "duration_seconds": 45,
+   "capabilities": [
+    "decision comparison",
+    "closed-form capacity"
+   ],
+   "inputs": [
+    {
+     "key": "pads",
+     "label": "Landing pads",
+     "unit": "count",
+     "default": 1,
+     "min": 1,
+     "max": 24,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "charging_units",
+     "label": "Chargers",
+     "unit": "count",
+     "default": 2,
+     "min": 1,
+     "max": 24,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository; chargers not reported, 2 is the adapter default"
+    },
+    {
+     "key": "charger_kw",
+     "label": "Charger rating",
+     "unit": "kW",
+     "default": 350,
+     "min": 50,
+     "max": 1500,
+     "step": 10,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "kwh_per_charge",
+     "label": "Energy per aircraft charge",
+     "unit": "kWh",
+     "default": 250,
+     "min": 10,
+     "max": 2000,
+     "step": 10,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "turnaround_min",
+     "label": "Turnaround",
+     "unit": "min",
+     "default": 10,
+     "min": 0,
+     "max": 60,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository (also the engine default)"
+    },
+    {
+     "key": "grid_mw",
+     "label": "Available grid capacity",
+     "unit": "MW",
+     "default": 0.9,
+     "min": 0.1,
+     "max": 50,
+     "step": 0.1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "arrival_interval_min",
+     "label": "Arrival interval",
+     "unit": "min",
+     "default": 4.5,
+     "min": 2,
+     "max": 20,
+     "step": 0.1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "extra_pads",
+     "label": "Pads to add",
+     "unit": "count",
+     "default": 1,
+     "min": 0,
+     "max": 12,
+     "step": 1,
+     "provenance": "user what-if"
+    },
+    {
+     "key": "extra_chargers",
+     "label": "Chargers to add",
+     "unit": "count",
+     "default": 1,
+     "min": 0,
+     "max": 12,
+     "step": 1,
+     "provenance": "user what-if"
+    },
+    {
+     "key": "extra_grid_mw",
+     "label": "Grid power to add",
+     "unit": "MW",
+     "default": 0.3,
+     "min": 0,
+     "max": 5,
+     "step": 0.1,
+     "provenance": "user what-if"
+    }
+   ],
+   "parameter_units": {
+    "pads": "count",
+    "charging_units": "count",
+    "charger_kw": "kW",
+    "kwh_per_charge": "kWh",
+    "turnaround_min": "min",
+    "grid_mw": "MW",
+    "arrival_interval_min": "min",
+    "extra_pads": "count",
+    "extra_chargers": "count",
+    "extra_grid_mw": "MW"
+   },
+   "assumptions": [
+    "Aircraft occupy a landing pad for charge time plus turnaround (the model charges on the pad).",
+    "Hypothetical values; not SunTrax facility data."
+   ],
+   "runner": "sx_invest",
+   "supported_tools": [
+    "lab_server.stress"
+   ],
+   "expected_output_structure": [
+    "options",
+    "limiting_capacity_per_option"
+   ],
+   "expected_outcome_refs": [
+    "ST03"
+   ],
+   "evidence_references": [
+    "https://suntraxfl.com/suntrax-air/next-generation-infrastructure/"
+   ],
+   "known_limitations": [
+    "Hypothetical research configuration, not SunTrax's real equipment or capacity.",
+    "Closed-form capacity is a necessary condition; it ignores randomness, outages and storage.",
+    "Separate charging stands are a proposed research extension, not existing infrastructure and not modelled.",
+    "Does not include cost or budget; ST12 (budget) is a proposed question."
+   ],
+   "implementation_status": "executable",
+   "verification_status": "verified_by_acceptance_test",
+   "execution_mode": "offline_deterministic",
+   "reset_configuration": {
+    "pads": 1,
+    "charging_units": 2,
+    "charger_kw": 350,
+    "kwh_per_charge": 250,
+    "turnaround_min": 10,
+    "grid_mw": 0.9,
+    "arrival_interval_min": 4.5,
+    "extra_pads": 1,
+    "extra_chargers": 1,
+    "extra_grid_mw": 0.3
+   }
+  },
+  {
+   "id": "ST04",
+   "title": "Minimum viable infrastructure",
+   "question": "What configuration would satisfy the modeled operational demand?",
+   "category": "SUNTRAX \u2014 Research and Infrastructure Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical research configuration",
+   "purpose": "Find the smallest configuration that meets modeled demand.",
+   "duration_seconds": 0,
+   "capabilities": [
+    "closed-form capacity"
+   ],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Aircraft occupy a landing pad for charge time plus turnaround (the model charges on the pad).",
+    "Hypothetical values; not SunTrax facility data."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "ST04"
+   ],
+   "evidence_references": [
+    "https://suntraxfl.com/suntrax-air/next-generation-infrastructure/"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "ST05",
+   "title": "Feasibility failure investigation",
+   "question": "Why did none of the 90 tested configurations pass?",
+   "category": "SUNTRAX \u2014 Research and Infrastructure Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical research configuration",
+   "purpose": "Explain why the configuration fails: how many simulated runs pass and whether the search range could even reach a passing design.",
+   "duration_seconds": 40,
+   "capabilities": [
+    "simulation",
+    "search-range check"
+   ],
+   "inputs": [
+    {
+     "key": "pads",
+     "label": "Landing pads",
+     "unit": "count",
+     "default": 1,
+     "min": 1,
+     "max": 24,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "charging_units",
+     "label": "Chargers",
+     "unit": "count",
+     "default": 2,
+     "min": 1,
+     "max": 24,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository; chargers not reported, 2 is the adapter default"
+    },
+    {
+     "key": "charger_kw",
+     "label": "Charger rating",
+     "unit": "kW",
+     "default": 350,
+     "min": 50,
+     "max": 1500,
+     "step": 10,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "kwh_per_charge",
+     "label": "Energy per aircraft charge",
+     "unit": "kWh",
+     "default": 250,
+     "min": 10,
+     "max": 2000,
+     "step": 10,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "turnaround_min",
+     "label": "Turnaround",
+     "unit": "min",
+     "default": 10,
+     "min": 0,
+     "max": 60,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository (also the engine default)"
+    },
+    {
+     "key": "grid_mw",
+     "label": "Available grid capacity",
+     "unit": "MW",
+     "default": 0.9,
+     "min": 0.1,
+     "max": 50,
+     "step": 0.1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "arrival_interval_min",
+     "label": "Arrival interval",
+     "unit": "min",
+     "default": 4.5,
+     "min": 2,
+     "max": 20,
+     "step": 0.1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    }
+   ],
+   "parameter_units": {
+    "pads": "count",
+    "charging_units": "count",
+    "charger_kw": "kW",
+    "kwh_per_charge": "kWh",
+    "turnaround_min": "min",
+    "grid_mw": "MW",
+    "arrival_interval_min": "min"
+   },
+   "assumptions": [
+    "Aircraft occupy a landing pad for charge time plus turnaround (the model charges on the pad).",
+    "Hypothetical values; not SunTrax facility data."
+   ],
+   "runner": "sx",
+   "supported_tools": [
+    "lab_server.stress"
+   ],
+   "expected_output_structure": [
+    "simulated_runs",
+    "search_limits",
+    "needed_for_demand",
+    "beyond_search"
+   ],
+   "expected_outcome_refs": [
+    "ST05"
+   ],
+   "evidence_references": [
+    "https://suntraxfl.com/suntrax-air/next-generation-infrastructure/"
+   ],
+   "known_limitations": [
+    "Hypothetical research configuration, not SunTrax's real equipment or capacity.",
+    "Closed-form capacity is a necessary condition; it ignores randomness, outages and storage.",
+    "Separate charging stands are a proposed research extension, not existing infrastructure and not modelled.",
+    "The reported '90' is 90 simulated runs of ONE configuration (18 conditions x 5 seeds), not 90 different configurations."
+   ],
+   "implementation_status": "executable",
+   "verification_status": "verified_by_acceptance_test",
+   "execution_mode": "offline_deterministic",
+   "reset_configuration": {
+    "pads": 1,
+    "charging_units": 2,
+    "charger_kw": 350,
+    "kwh_per_charge": 250,
+    "turnaround_min": 10,
+    "grid_mw": 0.9,
+    "arrival_interval_min": 4.5
+   }
+  },
+  {
+   "id": "ST06",
+   "title": "Decision sensitivity",
+   "question": "Which assumptions could reverse our infrastructure decision?",
+   "category": "SUNTRAX \u2014 Research and Infrastructure Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical research configuration",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Aircraft occupy a landing pad for charge time plus turnaround (the model charges on the pad).",
+    "Hypothetical values; not SunTrax facility data."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "ST06"
+   ],
+   "evidence_references": [
+    "https://suntraxfl.com/suntrax-air/next-generation-infrastructure/"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "ST07",
+   "title": "Separate charging stands",
+   "question": "How might separating charging stands from landing pads improve operational throughput?",
+   "category": "SUNTRAX \u2014 Research and Infrastructure Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical research configuration",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Aircraft occupy a landing pad for charge time plus turnaround (the model charges on the pad).",
+    "Hypothetical values; not SunTrax facility data."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "ST07"
+   ],
+   "evidence_references": [
+    "https://suntraxfl.com/suntrax-air/next-generation-infrastructure/"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "ST08",
+   "title": "Experimental validation",
+   "question": "What experiment should researchers conduct to validate aircraft turnaround and charging assumptions?",
+   "category": "SUNTRAX \u2014 Research and Infrastructure Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical research configuration",
+   "purpose": "Show proposed experiments that would test the turnaround and charging assumptions, derived from the numbers the simulation produced.",
+   "duration_seconds": 40,
+   "capabilities": [
+    "research planner",
+    "simulation"
+   ],
+   "inputs": [
+    {
+     "key": "pads",
+     "label": "Landing pads",
+     "unit": "count",
+     "default": 1,
+     "min": 1,
+     "max": 24,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "charging_units",
+     "label": "Chargers",
+     "unit": "count",
+     "default": 2,
+     "min": 1,
+     "max": 24,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository; chargers not reported, 2 is the adapter default"
+    },
+    {
+     "key": "charger_kw",
+     "label": "Charger rating",
+     "unit": "kW",
+     "default": 350,
+     "min": 50,
+     "max": 1500,
+     "step": 10,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "kwh_per_charge",
+     "label": "Energy per aircraft charge",
+     "unit": "kWh",
+     "default": 250,
+     "min": 10,
+     "max": 2000,
+     "step": 10,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "turnaround_min",
+     "label": "Turnaround",
+     "unit": "min",
+     "default": 10,
+     "min": 0,
+     "max": 60,
+     "step": 1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository (also the engine default)"
+    },
+    {
+     "key": "grid_mw",
+     "label": "Available grid capacity",
+     "unit": "MW",
+     "default": 0.9,
+     "min": 0.1,
+     "max": 50,
+     "step": 0.1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    },
+    {
+     "key": "arrival_interval_min",
+     "label": "Arrival interval",
+     "unit": "min",
+     "default": 4.5,
+     "min": 2,
+     "max": 20,
+     "step": 0.1,
+     "provenance": "synthetic: declared candidate fixture; reproduces the previously reported outputs (13.33/h, 3.6/h, 1.14/h, 0 of 90 runs) but the original run's inputs were not found in the repository"
+    }
+   ],
+   "parameter_units": {
+    "pads": "count",
+    "charging_units": "count",
+    "charger_kw": "kW",
+    "kwh_per_charge": "kWh",
+    "turnaround_min": "min",
+    "grid_mw": "MW",
+    "arrival_interval_min": "min"
+   },
+   "assumptions": [
+    "Aircraft occupy a landing pad for charge time plus turnaround (the model charges on the pad).",
+    "Hypothetical values; not SunTrax facility data."
+   ],
+   "runner": "sx_experiment",
+   "supported_tools": [
+    "lab_server.stress",
+    "experiment.build"
+   ],
+   "expected_output_structure": [
+    "experiments[].observed",
+    "hypothesis",
+    "measurements"
+   ],
+   "expected_outcome_refs": [
+    "ST08"
+   ],
+   "evidence_references": [
+    "https://suntraxfl.com/suntrax-air/next-generation-infrastructure/"
+   ],
+   "known_limitations": [
+    "Hypothetical research configuration, not SunTrax's real equipment or capacity.",
+    "Closed-form capacity is a necessary condition; it ignores randomness, outages and storage.",
+    "Separate charging stands are a proposed research extension, not existing infrastructure and not modelled.",
+    "Experiments are proposals, not completed or approved SunTrax experiments."
+   ],
+   "implementation_status": "executable",
+   "verification_status": "verified_by_acceptance_test",
+   "execution_mode": "offline_deterministic",
+   "reset_configuration": {
+    "pads": 1,
+    "charging_units": 2,
+    "charger_kw": 350,
+    "kwh_per_charge": 250,
+    "turnaround_min": 10,
+    "grid_mw": 0.9,
+    "arrival_interval_min": 4.5
+   }
+  },
+  {
+   "id": "ST09",
+   "title": "Regulatory evidence gaps",
+   "question": "What evidence is missing before we can support this infrastructure recommendation?",
+   "category": "SUNTRAX \u2014 Research and Infrastructure Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical research configuration",
+   "purpose": "Show what public SunTrax facts are verified and which needed facts are not stated anywhere captured.",
+   "duration_seconds": 30,
+   "capabilities": [
+    "evidence registry",
+    "Ask workflow"
+   ],
+   "inputs": [
+    {
+     "key": "question",
+     "label": "Question",
+     "unit": "text",
+     "default": "Which regulatory and infrastructure evidence is missing for SunTrax before we can support this infrastructure recommendation?",
+     "min": 0,
+     "max": 0,
+     "step": 0,
+     "provenance": "user text"
+    }
+   ],
+   "parameter_units": {
+    "question": "text"
+   },
+   "assumptions": [
+    "Aircraft occupy a landing pad for charge time plus turnaround (the model charges on the pad).",
+    "Hypothetical values; not SunTrax facility data."
+   ],
+   "runner": "ask",
+   "supported_tools": [
+    "lab_server.answer"
+   ],
+   "expected_output_structure": [
+    "verified",
+    "not_stated",
+    "not_modelled"
+   ],
+   "expected_outcome_refs": [
+    "ST09"
+   ],
+   "evidence_references": [
+    "https://suntraxfl.com/suntrax-air/next-generation-infrastructure/"
+   ],
+   "known_limitations": [
+    "Hypothetical research configuration, not SunTrax's real equipment or capacity.",
+    "Closed-form capacity is a necessary condition; it ignores randomness, outages and storage.",
+    "Separate charging stands are a proposed research extension, not existing infrastructure and not modelled.",
+    "Verified facts are limited to SunTrax public pages captured 2026-12-02."
+   ],
+   "implementation_status": "executable",
+   "verification_status": "verified_by_acceptance_test",
+   "execution_mode": "offline_deterministic",
+   "reset_configuration": {
+    "question": "Which regulatory and infrastructure evidence is missing for SunTrax before we can support this infrastructure recommendation?"
+   }
+  },
+  {
+   "id": "ST10",
+   "title": "Operational resilience",
+   "question": "How could an electrical capacity disruption affect the proposed facility?",
+   "category": "SUNTRAX \u2014 Research and Infrastructure Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical research configuration",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Aircraft occupy a landing pad for charge time plus turnaround (the model charges on the pad).",
+    "Hypothetical values; not SunTrax facility data."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "ST10"
+   ],
+   "evidence_references": [
+    "https://suntraxfl.com/suntrax-air/next-generation-infrastructure/"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "ST11",
+   "title": "Integrated air-ground operations",
+   "question": "How could autonomous ground transportation coordinate with aircraft arrivals?",
+   "category": "SUNTRAX \u2014 Research and Infrastructure Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical research configuration",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Aircraft occupy a landing pad for charge time plus turnaround (the model charges on the pad).",
+    "Hypothetical values; not SunTrax facility data."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "ST11"
+   ],
+   "evidence_references": [
+    "https://suntraxfl.com/suntrax-air/next-generation-infrastructure/"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "ST12",
+   "title": "Budget-constrained infrastructure investment",
+   "question": "Which infrastructure investment should be prioritized under a limited budget?",
+   "category": "SUNTRAX \u2014 Research and Infrastructure Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical research configuration",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Aircraft occupy a landing pad for charge time plus turnaround (the model charges on the pad).",
+    "Hypothetical values; not SunTrax facility data."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "ST12"
+   ],
+   "evidence_references": [
+    "https://suntraxfl.com/suntrax-air/next-generation-infrastructure/"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  }
+ ]
+}

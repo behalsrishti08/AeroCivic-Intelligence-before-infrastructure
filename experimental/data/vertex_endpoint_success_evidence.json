@@ -1,0 +1,11 @@
+{
+ "kind": "vertex_endpoint_success_evidence",
+ "recorded": "2026-11-29",
+ "provenance": "Transcribed from the project owner's own terminal output pasted into the chat. Claude did not make these calls and no raw response bodies or tokens are stored here. Times are approximate (about 16:27 and 16:28 US Eastern, 21:27Z).",
+ "project": "aerocivic",
+ "billing_account_at_time": "0195FB-5BB3C2-11B7EF (education account, $50 coupon)",
+ "model": "gemini-3.5-flash-lite",
+ "native_generateContent": {"http_status": 200, "text": "OK", "usage": {"prompt_tokens": 5, "output_tokens": 1}, "endpoint_form": "https://aiplatform.googleapis.com/v1/projects/aerocivic/locations/global/publishers/google/models/gemini-3.5-flash-lite:generateContent"},
+ "openai_compatible_chat_completions": {"http_status": 200, "text": "OK.", "usage": {"prompt_tokens": 5, "completion_tokens": 2}, "endpoint": "https://aiplatform.googleapis.com/v1/projects/aerocivic/locations/global/endpoints/openapi/chat/completions", "model_string": "google/gemini-3.5-flash-lite"},
+ "not_established": ["why the earlier HTTP 403 occurred (billing propagation is a plausible hypothesis, not proven)", "whether the education credit was debited (not checked)", "that Stage S completes end to end (not yet run after these successes)"]
+}

@@ -1,0 +1,349 @@
+{
+ "id": "planning-evidence-registry",
+ "retrieved_on": "2026-11-28",
+ "tiers": {
+  "corpus_primary": "page-cited text in our local corpus",
+  "gov_primary_summary_read": "official source read through a summarizing tool; not ingested; not verbatim",
+  "gov_primary_snippet": "official source seen only as a search snippet",
+  "research_peer_reviewed": "peer-reviewed research (abstract level)",
+  "research_indirect": "research on a neighbouring topic",
+  "industry_commentary": "professional commentary, not a primary source",
+  "legal_commentary": "lawyer's analysis of a court decision",
+  "news": "news report, not a primary source"
+ },
+ "evidence": {
+  "GB": {
+   "title": "FDOT AAM Land Use Compatibility and Site Approval Guidebook (Sept 2024)",
+   "publisher": "FDOT Aviation",
+   "tier": "corpus_primary",
+   "doc_id": "fdot_landuse_guidebook",
+   "read": "ingested; page-cited (PDF page index)",
+   "kind": "state agency guidance, not a rule"
+  },
+  "BP": {
+   "title": "FDOT AAM Business Plan: Florida's Aerial Highway Network (Nov 2025)",
+   "publisher": "FDOT Aviation",
+   "tier": "corpus_primary",
+   "doc_id": "fdot_business_plan",
+   "read": "ingested; page-cited (PDF page index, two-page spreads)",
+   "kind": "state agency plan; assumptions are illustrative"
+  },
+  "EB": {
+   "title": "FAA Engineering Brief 105A, Vertiport Design (Dec 27, 2024)",
+   "publisher": "FAA",
+   "tier": "corpus_primary",
+   "doc_id": "faa_eb105a",
+   "read": "ingested; page-cited",
+   "kind": "federal guidance, voluntary"
+  },
+  "NASA": {
+   "title": "NASA, Advanced Air Mobility Vertiport Considerations: A List and Overview (2022)",
+   "publisher": "NASA",
+   "tier": "corpus_primary",
+   "doc_id": "nasa_vertiport_considerations",
+   "read": "ingested; category names verified, items OCR-approximate",
+   "kind": "research considerations, not regulation"
+  },
+  "FAAINF": {
+   "title": "FAA, Advanced Air Mobility Infrastructure page (last updated 2026-10-23)",
+   "publisher": "FAA Office of Airports",
+   "tier": "gov_primary_summary_read",
+   "url": "https://www.faa.gov/airports/new_entrants/aam_infrastructure",
+   "read": "fetched through a summarizing tool on 2026-11-28; not verbatim; not ingested",
+   "kind": "official FAA summary page"
+  },
+  "DOTCP": {
+   "title": "USDOT AAM Comprehensive Plan: LIFTing AAM to Maturity (Dec 17, 2025)",
+   "publisher": "USDOT AAM IWG",
+   "tier": "gov_primary_summary_read",
+   "url": "https://www.transportation.gov/sites/dot.gov/files/2025-12/AAM%20Comprehensive%20Plan%202025.pdf",
+   "read": "fetched through a summarizing tool on 2026-11-28; not ingested",
+   "kind": "federal plan; binding status not stated"
+  },
+  "HB1093": {
+   "title": "Florida Senate summary of CS/CS/CS/HB 1093 (2026) + team verification note",
+   "publisher": "Florida Senate",
+   "tier": "gov_primary_summary_read",
+   "url": "https://flsenate.gov/Committees/BillSummaries/2026/html/1093",
+   "read": "summary page read 2026-11-28; draft c2 text read; enrolled text still needs human reading (docs/hb1093_verification.md)",
+   "kind": "session law"
+  },
+  "NREL1": {
+   "title": "NREL, FAA Vertiport Electrical Infrastructure Study (NREL/TP-5R00-86245) and NREL news page",
+   "publisher": "NREL for FAA",
+   "tier": "gov_primary_summary_read",
+   "url": "https://www.nrel.gov/news/program/2024/electric-aircrafts-will-need-powerful-ports",
+   "read": "news page read via summarizing tool; report not read",
+   "kind": "federal-lab research"
+  },
+  "NREL2": {
+   "title": "NREL, Overview of Potential Hazards in Electric Aircraft Charging Infrastructure (NREL/TP-5R00-83429)",
+   "publisher": "NREL for FAA",
+   "tier": "gov_primary_summary_read",
+   "url": "https://www.nrel.gov/docs/fy24osti/83429.pdf",
+   "read": "abstract/listing only",
+   "kind": "federal-lab research"
+  },
+  "AAMWG": {
+   "title": "FDOT AAM Working Group Report and Recommendations (Aug 2023)",
+   "publisher": "FDOT",
+   "tier": "gov_primary_snippet",
+   "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/aviation/pdfs/fdot-aamwg-final-report---august-10-2023.pdf",
+   "read": "search snippet only; not ingested",
+   "kind": "state agency report"
+  },
+  "FDOTSTEPS": {
+   "title": "FDOT, Establishing a New Airport, Heliport, or Seaplane Base",
+   "publisher": "FDOT Aviation Office",
+   "tier": "gov_primary_summary_read",
+   "url": "https://www.fdot.gov/aviation/establishinganewairportheliportorseaplanebase",
+   "read": "read 2026-11-27 (existing stakeholder source fdot-site-approval)",
+   "kind": "state agency page; covers airports, vertiport applicability to confirm"
+  },
+  "ERP": {
+   "title": "Florida ERP program pages (FDEP, SFWMD, SWFWMD, NWFWMD)",
+   "publisher": "FDEP and water management districts",
+   "tier": "gov_primary_snippet",
+   "url": "https://floridadep.gov/water/submerged-lands-environmental-resources-coordination/content/environmental-resource-permitting",
+   "read": "search snippets only",
+   "kind": "state permitting program"
+  },
+  "ZHAO": {
+   "title": "Zhao et al. 2022, Environmental impact analysis of on-demand UAM: Tampa Bay (TR-D 103438)",
+   "publisher": "Elsevier",
+   "tier": "research_peer_reviewed",
+   "url": "https://doi.org/10.1016/j.trd.2022.103438",
+   "read": "abstract only",
+   "kind": "research, not regulation"
+  },
+  "JAAM": {
+   "title": "Noise contours for heliports and vertiports (Journal of Airline and Airport Management, Dec 2023)",
+   "publisher": "J. Airline & Airport Mgmt",
+   "tier": "research_peer_reviewed",
+   "url": "https://doaj.org/article/772cdad49b394b40bbdeebbb471c9b7f",
+   "read": "abstract only",
+   "kind": "research"
+  },
+  "UDOT": {
+   "title": "Utah DOT AAM Toolkit: Environmental and Noise Mitigation Strategies",
+   "publisher": "UDOT",
+   "tier": "gov_primary_snippet",
+   "url": "https://airmobility.udot.utah.gov/wp-content/uploads/Edited-Environmental-and-Noise-Mitigation-Strategies.docx",
+   "read": "search snippet only; Utah, comparative",
+   "kind": "state toolkit (non-Florida)"
+  },
+  "WTW": {
+   "title": "WTW, How insurance can help shape eVTOLs and future flight (Dec 16, 2025)",
+   "publisher": "Willis Towers Watson",
+   "tier": "industry_commentary",
+   "url": "https://www.wtwco.com/en-us/insights/2025/12/how-insurance-can-help-shape-evtols-and-future-flight",
+   "read": "search snippets only",
+   "kind": "broker commentary"
+  },
+  "ML": {
+   "title": "Morgan Lewis, The e in eVTOL (June 9, 2026)",
+   "publisher": "Morgan Lewis",
+   "tier": "industry_commentary",
+   "url": "https://www.morganlewis.com/pubs/2026/06/the-e-in-evtol-what-it-will-take-to-build-the-next-generation-of-transportation",
+   "read": "search snippets only",
+   "kind": "law-firm commentary"
+  },
+  "HK": {
+   "title": "Holland & Knight, New Legislation Clears the Runway for Vertiport Development in Florida (Apr 23, 2026)",
+   "publisher": "Holland & Knight",
+   "tier": "industry_commentary",
+   "url": "https://www.hklaw.com/en/insights/publications/2026/04/new-legislation-clears-the-runway-for-vertiport-development-in-florida",
+   "read": "search snippets only",
+   "kind": "law-firm alert"
+  },
+  "AIAA": {
+   "title": "Aerospace America, Standard-setting underway for vertiports",
+   "publisher": "AIAA",
+   "tier": "industry_commentary",
+   "url": "https://aerospaceamerica.aiaa.org/standard-setting-underway-for-vertiports/",
+   "read": "search snippet only",
+   "kind": "trade press"
+  },
+  "UFEV": {
+   "title": "UF FIBER, EV charging resilience in hurricane-prone Florida",
+   "publisher": "University of Florida",
+   "tier": "research_indirect",
+   "url": "https://dcp.ufl.edu/fiber/?p=8583",
+   "read": "search snippet only; EV chargers, not vertiports",
+   "kind": "research, indirect"
+  },
+  "BISNOW": {
+   "title": "Bisnow, West Palm Beach Commissioners OK Related Ross' Plans For Air Taxi Stop",
+   "publisher": "Bisnow",
+   "tier": "news",
+   "url": "https://www.bisnow.com/news/south-florida/commercial-real-estate/west-palm-beach-commissioners-backs-related-ross-plans-for-air-taxi-stop",
+   "read": "search snippet only; article date not seen (a Nov 9, 2026 date comes from an aggregator)",
+   "kind": "trade news"
+  },
+  "INSJ": {
+   "title": "Insurance Journal, Griffin heliport opposition, Miami Beach (Sept 25, 2026)",
+   "publisher": "Insurance Journal (wire)",
+   "tier": "news",
+   "url": "https://www.insurancejournal.com/news/southeast/2026/09/25/886896.htm",
+   "read": "search snippet only; a heliport, not a vertiport",
+   "kind": "news"
+  },
+  "GOAA": {
+   "title": "GOAA ITN 25-141, eVTOL Vertiport Infrastructure (released Mar 9, 2025)",
+   "publisher": "Greater Orlando Aviation Authority",
+   "tier": "gov_primary_snippet",
+   "url": "https://procurement.opengov.com/portal/goaa/projects/139438/document?section=all",
+   "read": "search snippet only",
+   "kind": "public procurement"
+  },
+  "FDOTPR": {
+   "title": "FDOT news release, Nov 4, 2026 (second test flight at MCO with Joby)",
+   "publisher": "FDOT",
+   "tier": "gov_primary_snippet",
+   "url": "https://www.fdot.gov/info/co/news/2026/11042026/",
+   "read": "search snippet only",
+   "kind": "agency press release"
+  },
+  "DRONEXL": {
+   "title": "DroneXL, Florida signs vertiport funding law (Apr 30, 2026)",
+   "publisher": "DroneXL",
+   "tier": "news",
+   "url": "https://dronexl.co/2026/04/30/florida-hb-1093-vertiport-law-air-taxi-2026/",
+   "read": "search snippet only; cites FDOT Oct 16 announcement for SunTrax milestones",
+   "kind": "news"
+  },
+  "PARIS": {
+   "title": "Landot Avocats analysis of Conseil d'Etat decision no. 495960 (18 Dec 2024), plus decision listing",
+   "publisher": "Landot Avocats (law blog); Conseil d'Etat",
+   "tier": "legal_commentary",
+   "url": "https://blog.landot-avocats.net/2024/12/27/taxis-electriques-volants-evtol-canardage-tardif-mais-revelateur-au-conseil-detat/",
+   "read": "analysis read via summarizing tool; decision text itself not readable here",
+   "kind": "legal commentary (non-Florida)"
+  },
+  "HAINES": {
+   "title": "Chilkat Valley News / KHNS reports on Haines Borough heliport permit denials",
+   "publisher": "local news",
+   "tier": "news",
+   "url": "https://www.chilkatvalleynews.com/?p=28522",
+   "read": "search snippets only; heliports, Alaska",
+   "kind": "local news (non-Florida)"
+  },
+  "OSAKA": {
+   "title": "Osaka Metro press release, OSAKAKO Vertiport completed (Mar 2025)",
+   "publisher": "Business Wire",
+   "tier": "news",
+   "url": "https://www.businesswire.com/news/home/20250331277592/en/Osaka-Metro-Unveils-OSAKAKO-Vertiport-a-New-Takeoff-and-Landing-Facility-for-eVTOL-at-Expo-2025",
+   "read": "search snippet only; non-Florida",
+   "kind": "company press release"
+  },
+  "DUBAI": {
+   "title": "Future Transport News, Dubai completes vertiport ahead of planned air taxi launch",
+   "publisher": "Future Transport News",
+   "tier": "news",
+   "url": "https://futuretransport-news.com/dubai-completes-vertiport-ahead-of-planned-air-taxi-launch/",
+   "read": "search snippet only; non-Florida",
+   "kind": "trade news"
+  },
+  "FAAEIPP": {
+   "title": "FAA newsroom, eVTOL Integration Pilot Program milestone (2026)",
+   "publisher": "FAA",
+   "tier": "gov_primary_snippet",
+   "url": "https://www.faa.gov/newsroom/trumps-transportation-secretary-sean-p-duffy-marks-major-milestone-administrations",
+   "read": "search snippet only",
+   "kind": "agency press release"
+  }
+ },
+ "organizations": {
+  "faa_adoro": {
+   "name": "FAA Airports District Office / Regional Office (regional AAM contact)",
+   "role": "Federal airspace and airport-sponsor coordination",
+   "contact": "FAA page names regional Airport AAM contacts and ADO/RO offices (faa.gov/airports/new_entrants/aam_infrastructure); general vertiport questions: vertiports@faa.gov (address as printed on that page)",
+   "src": "FAAINF"
+  },
+  "fdot_aviation": {
+   "name": "FDOT Aviation Office (airport site approval; AAM subject-matter expert)",
+   "role": "State site approval, license/registration, AAM guidance and funding",
+   "contact": "FDOT Aviation Office, fdot.gov/aviation/advanced-air-mobility; private-use applications go through floridaprivateairport.com per the Guidebook (PDF p27)",
+   "src": "GB"
+  },
+  "local_planning": {
+   "name": "Local planning / zoning department (county or city)",
+   "role": "Zoning, comprehensive plan, public hearings",
+   "contact": "Department that issues the zoning determination for the parcel; identify through the jurisdiction the point resolves to (AeroCivic does this)",
+   "src": "GB"
+  },
+  "local_building_fire": {
+   "name": "Local building department and fire marshal",
+   "role": "Building and electrical permits; fire and life-safety review",
+   "contact": "Building official and fire marshal for the jurisdiction",
+   "src": "GB"
+  },
+  "local_public_works": {
+   "name": "Local transportation / public works and transit agency",
+   "role": "Traffic, access, parking, intermodal links",
+   "contact": "Transportation or public-works department; local MPO for regional links",
+   "src": "GB"
+  },
+  "utility": {
+   "name": "Serving electric utility",
+   "role": "Capacity, interconnection, upgrade scope, cost and schedule",
+   "contact": "Which utility serves the parcel is not known until the parcel is located; the Guidebook (PDF p18) points to the Florida Department of Agriculture and Consumer Services list of electric providers",
+   "src": "GB"
+  },
+  "wmd_dep": {
+   "name": "Florida DEP and the water management district for the parcel",
+   "role": "Environmental Resource Permit: stormwater, wetlands, surface-water flows",
+   "contact": "Water management district covering the site (five districts); DEP/district Water Permitting Portal",
+   "src": "ERP"
+  },
+  "airport_sponsor": {
+   "name": "Airport sponsor (if on or near an airport)",
+   "role": "Airport layout plan, hazard zoning, tenant and operator selection",
+   "contact": "Airport authority or sponsor of the nearest airport (e.g. GOAA solicited developers under ITN 25-141)",
+   "src": "GOAA"
+  },
+  "site_owner": {
+   "name": "Property owner / landlord (and any garage or rooftop owner)",
+   "role": "Site control, lease terms, structural and access rights",
+   "contact": "Parcel owner of record",
+   "src": "GB"
+  },
+  "oem_operator": {
+   "name": "Aircraft manufacturer and operator",
+   "role": "Aircraft dimensions, charging specs, schedule, whether the site gets traffic",
+   "contact": "Candidate OEM or operator partners; no named partner is implied by AeroCivic",
+   "src": "NASA"
+  },
+  "insurer_broker": {
+   "name": "Aviation insurance broker / insurer",
+   "role": "Liability, property, cyber cover; underwriting requirements",
+   "contact": "Aviation-specialist broker",
+   "src": "WTW"
+  },
+  "lender_investor": {
+   "name": "Lender, investor or public funding agency",
+   "role": "Financing conditions and what evidence they need",
+   "contact": "Prospective financier; for public funding, FDOT per HB 1093 summary",
+   "src": "HB1093"
+  },
+  "emergency_services": {
+   "name": "Fire rescue / EMS provider",
+   "role": "Response plan for battery incidents; site access",
+   "contact": "Fire department with jurisdiction; Guidebook recommends early involvement (PDF p18)",
+   "src": "GB"
+  },
+  "community": {
+   "name": "Neighbours, business and residents' associations",
+   "role": "Public hearing participants; noise and safety concerns",
+   "contact": "Parties within notice radius defined by the local hearing process",
+   "src": "GB"
+  },
+  "federal_security": {
+   "name": "TSA / FAA / CISA (security and cyber working groups)",
+   "role": "Security and cyber policy for AAM and charging infrastructure",
+   "contact": "Policy bodies named in the USDOT Comprehensive Plan; not a permitting counter",
+   "src": "DOTCP"
+  }
+ },
+ "note": "Registry of every source the planning map cites, with how it was read. 'tier' says how much weight it can carry. Nothing here is a legal conclusion."
+}

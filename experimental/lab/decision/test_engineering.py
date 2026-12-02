@@ -1,0 +1,20 @@
+import unittest
+from engineering import *
+class Tests(unittest.TestCase):
+    def test_fit(self): self.assertEqual(compatibility(12,24,24,2,'synthetic').status,'meets_screen')
+    def test_short(self): self.assertEqual(compatibility(12,24,23,2,'synthetic').status,'gap')
+    def test_missing_rule(self): self.assertEqual(compatibility(12,24,24).status,'unknown')
+    def test_nan(self): self.assertEqual(compatibility(float('nan'),24,24,2,'synthetic').status,'unknown')
+    def test_zero(self): self.assertEqual(compatibility(0,24,24,2,'synthetic').status,'unknown')
+    def test_bool(self): self.assertEqual(compatibility(True,24,24,2,'synthetic').status,'unknown')
+    def test_reuse(self): self.assertEqual([f.status for f in reuse('heliport',False,None,True)],['gap','unknown','meets_screen'])
+    def test_unknown_facility(self): self.assertEqual(reuse('other')[0].status,'unknown')
+    def test_autonomous(self): self.assertEqual(applicability(False,'airport').status,'outside_scope')
+    def test_piloted(self): self.assertEqual(applicability(True,'airport').status,'applicable_guidance')
+    def test_unknown(self): self.assertEqual(applicability(None,'airport').status,'unknown')
+    def test_evidence(self): self.assertEqual(len(evidence_gaps({})),9)
+    def test_reference(self): self.assertEqual(evidence_gaps({'footprint':'survey p1'})[0].status,'reference_present')
+    def test_empty(self): self.assertEqual(readiness([]),'insufficient_evidence')
+    def test_gap(self): self.assertEqual(readiness(reuse('heliport',False,None,True)),'identified_gaps')
+    def test_no_approval(self): self.assertEqual(readiness(reuse('airport',True,True,True)),'preliminary_review_only')
+if __name__=='__main__': unittest.main()

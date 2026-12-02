@@ -1,0 +1,310 @@
+{
+ "dataset": "aerocivic-judge-demo",
+ "version": "1.0.0",
+ "note": "Expected outcomes are formulas evaluated by the test over the mission inputs; they are NOT copied from engine output. 'reviewed_fixture' items are reviewed constants/rules, not independent derivations. Only closed-form quantities are independently derived; simulation pass counts rest on the necessary-condition argument noted in the test.",
+ "expected": {
+  "ST01": [
+   {
+    "name": "demand_per_hour",
+    "kind": "numeric",
+    "formula": "(60/p['arrival_interval_min'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "cap_pads",
+    "kind": "numeric",
+    "formula": "p['pads']*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "cap_chargers",
+    "kind": "numeric",
+    "formula": "p['charging_units']*60/(p['kwh_per_charge']/p['charger_kw']*60)",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "cap_grid",
+    "kind": "numeric",
+    "formula": "p['grid_mw']*1000/p['kwh_per_charge']",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "binding",
+    "kind": "equals",
+    "formula": "'pads' if (p['pads']*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min']))<=min(p['charging_units']*60/(p['kwh_per_charge']/p['charger_kw']*60),p['grid_mw']*1000/p['kwh_per_charge']) else 'chargers' if (p['charging_units']*60/(p['kwh_per_charge']/p['charger_kw']*60))<=p['grid_mw']*1000/p['kwh_per_charge'] else 'grid'",
+    "independence": "independent_formula"
+   },
+   {
+    "name": "keeps_up",
+    "kind": "equals",
+    "formula": "min(p['pads']*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min']),p['charging_units']*60/(p['kwh_per_charge']/p['charger_kw']*60),p['grid_mw']*1000/p['kwh_per_charge'])>=(60/p['arrival_interval_min'])",
+    "independence": "independent_formula"
+   },
+   {
+    "name": "need_pads",
+    "kind": "numeric",
+    "formula": "__import__('math').ceil((60/p['arrival_interval_min'])*(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min'])/60-1e-9)",
+    "tolerance": 0,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "need_chargers",
+    "kind": "numeric",
+    "formula": "__import__('math').ceil((60/p['arrival_interval_min'])*(p['kwh_per_charge']/p['charger_kw']*60)/60-1e-9)",
+    "tolerance": 0,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "need_grid_mw",
+    "kind": "numeric",
+    "formula": "(60/p['arrival_interval_min'])*p['kwh_per_charge']/1000",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   }
+  ],
+  "ST02": [
+   {
+    "name": "cap_grid_disrupted",
+    "kind": "numeric",
+    "formula": "p['grid_mw']*1000/p['kwh_per_charge']",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "cap_grid_baseline",
+    "kind": "numeric",
+    "formula": "p['baseline_grid_mw']*1000/p['kwh_per_charge']",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "cap_pads_disrupted",
+    "kind": "numeric",
+    "formula": "p['pads']*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "binding_disrupted",
+    "kind": "equals",
+    "formula": "'pads' if (p['pads']*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min']))<=min(p['charging_units']*60/(p['kwh_per_charge']/p['charger_kw']*60),p['grid_mw']*1000/p['kwh_per_charge']) else 'other'",
+    "independence": "independent_formula"
+   },
+   {
+    "name": "limiting_unchanged_by_power",
+    "kind": "numeric",
+    "formula": "min(p['pads']*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min']),p['charging_units']*60/(p['kwh_per_charge']/p['charger_kw']*60),p['grid_mw']*1000/p['kwh_per_charge'])-min(p['pads']*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min']),p['charging_units']*60/(p['kwh_per_charge']/p['charger_kw']*60),p['baseline_grid_mw']*1000/p['kwh_per_charge'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   }
+  ],
+  "ST03": [
+   {
+    "name": "limit_baseline",
+    "kind": "numeric",
+    "formula": "min(p['pads']*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min']),p['charging_units']*60/(p['kwh_per_charge']/p['charger_kw']*60),p['grid_mw']*1000/p['kwh_per_charge'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "limit_add_pads",
+    "kind": "numeric",
+    "formula": "min((p['pads']+p['extra_pads'])*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min']),p['charging_units']*60/(p['kwh_per_charge']/p['charger_kw']*60),p['grid_mw']*1000/p['kwh_per_charge'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "limit_add_chargers",
+    "kind": "numeric",
+    "formula": "min(p['pads']*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min']),(p['charging_units']+p['extra_chargers'])*60/(p['kwh_per_charge']/p['charger_kw']*60),p['grid_mw']*1000/p['kwh_per_charge'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "limit_add_grid",
+    "kind": "numeric",
+    "formula": "min(p['pads']*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min']),p['charging_units']*60/(p['kwh_per_charge']/p['charger_kw']*60),(p['grid_mw']+p['extra_grid_mw'])*1000/p['kwh_per_charge'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "best_first",
+    "kind": "equals",
+    "formula": "'pads' if (min((p['pads']+p['extra_pads'])*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min']),p['charging_units']*60/(p['kwh_per_charge']/p['charger_kw']*60),p['grid_mw']*1000/p['kwh_per_charge']))>max(min(p['pads']*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min']),(p['charging_units']+p['extra_chargers'])*60/(p['kwh_per_charge']/p['charger_kw']*60),p['grid_mw']*1000/p['kwh_per_charge']),min(p['pads']*60/(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min']),p['charging_units']*60/(p['kwh_per_charge']/p['charger_kw']*60),(p['grid_mw']+p['extra_grid_mw'])*1000/p['kwh_per_charge'])) else 'none_improves_limit'",
+    "independence": "independent_formula"
+   }
+  ],
+  "ST05": [
+   {
+    "name": "runs_total",
+    "kind": "numeric",
+    "formula": "18*5",
+    "tolerance": 0,
+    "independence": "reviewed_fixture"
+   },
+   {
+    "name": "runs_passed",
+    "kind": "numeric",
+    "formula": "0",
+    "tolerance": 0,
+    "independence": "independent_argument"
+   },
+   {
+    "name": "search_insufficient",
+    "kind": "equals",
+    "formula": "(__import__('math').ceil((60/p['arrival_interval_min'])*(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min'])/60-1e-9))>max(p['pads'],min(4,60,max(p['pads']*2,p['pads']+4)))",
+    "independence": "independent_formula"
+   },
+   {
+    "name": "need_pads",
+    "kind": "numeric",
+    "formula": "__import__('math').ceil((60/p['arrival_interval_min'])*(p['kwh_per_charge']/p['charger_kw']*60+p['turnaround_min'])/60-1e-9)",
+    "tolerance": 0,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "search_limit_pads",
+    "kind": "numeric",
+    "formula": "max(p['pads'],min(4,60,max(p['pads']*2,p['pads']+4)))",
+    "tolerance": 0,
+    "independence": "reviewed_fixture"
+   }
+  ],
+  "ST08": [
+   {
+    "name": "has_experiments",
+    "kind": "equals",
+    "formula": "True",
+    "independence": "reviewed_fixture"
+   },
+   {
+    "name": "pad_occupancy_hypothesis_is_labelled_untested",
+    "kind": "equals",
+    "formula": "True",
+    "independence": "reviewed_fixture"
+   }
+  ],
+  "ST09": [
+   {
+    "name": "verified_public_facts",
+    "kind": "equals",
+    "formula": "3",
+    "independence": "reviewed_fixture"
+   },
+   {
+    "name": "not_stated_includes_grid_power",
+    "kind": "equals",
+    "formula": "True",
+    "independence": "reviewed_fixture"
+   }
+  ],
+  "FP01": [
+   {
+    "name": "shuttle_out_of_pocket",
+    "kind": "numeric",
+    "formula": "p['shuttle_fare']",
+    "tolerance": 0.001,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "shuttle_generalized",
+    "kind": "numeric",
+    "formula": "(p['shuttle_fare']+p['shuttle_minutes']/60*p['value_of_time'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "air_generalized",
+    "kind": "numeric",
+    "formula": "(p['air_fare']+50/60*p['value_of_time'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "cab_generalized",
+    "kind": "numeric",
+    "formula": "(p['cab_fare']+48/60*p['value_of_time'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "shuttle_eligible",
+    "kind": "equals",
+    "formula": "p['shuttle_fare']<=p['budget_usd']",
+    "independence": "independent_formula"
+   },
+   {
+    "name": "air_eligible",
+    "kind": "equals",
+    "formula": "p['air_fare']<=p['budget_usd']+1e-9",
+    "independence": "independent_formula"
+   },
+   {
+    "name": "cab_eligible",
+    "kind": "equals",
+    "formula": "p['cab_fare']<=p['budget_usd']+1e-9",
+    "independence": "independent_formula"
+   },
+   {
+    "name": "best_eligible",
+    "kind": "equals",
+    "formula": "min([(n,g) for n,g,f in (('Shuttle',(p['shuttle_fare']+p['shuttle_minutes']/60*p['value_of_time']),p['shuttle_fare']),('Air taxi',(p['air_fare']+50/60*p['value_of_time']),p['air_fare']),('Cab',(p['cab_fare']+48/60*p['value_of_time']),p['cab_fare'])) if f<=p['budget_usd']+1e-9],key=lambda x:(x[1],x[0]))[0] if any(f<=p['budget_usd']+1e-9 for f in (p['shuttle_fare'],p['air_fare'],p['cab_fare'])) else None",
+    "independence": "independent_formula"
+   }
+  ],
+  "FP02": [
+   {
+    "name": "shuttle_generalized",
+    "kind": "numeric",
+    "formula": "(p['shuttle_fare']+p['shuttle_minutes']/60*p['value_of_time'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "air_generalized",
+    "kind": "numeric",
+    "formula": "(p['air_fare']+50/60*p['value_of_time'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "generalized_difference_air_minus_shuttle",
+    "kind": "numeric",
+    "formula": "(p['air_fare']+50/60*p['value_of_time'])-(p['shuttle_fare']+p['shuttle_minutes']/60*p['value_of_time'])",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "shuttle_better",
+    "kind": "equals",
+    "formula": "(p['shuttle_fare']+p['shuttle_minutes']/60*p['value_of_time'])<(p['air_fare']+50/60*p['value_of_time'])",
+    "independence": "independent_formula"
+   }
+  ],
+  "FP06": [
+   {
+    "name": "equal_cost_air_fare",
+    "kind": "numeric",
+    "formula": "(p['shuttle_fare']+p['shuttle_minutes']/60*p['value_of_time'])-50/60*p['value_of_time']",
+    "tolerance": 0.01,
+    "independence": "independent_formula"
+   },
+   {
+    "name": "preference",
+    "kind": "equals",
+    "formula": "'ground' if (p['shuttle_fare']+p['shuttle_minutes']/60*p['value_of_time'])<(p['air_fare']+50/60*p['value_of_time']) else 'air'",
+    "independence": "independent_formula"
+   },
+   {
+    "name": "equal_cost_air_feasible",
+    "kind": "equals",
+    "formula": "(p['shuttle_fare']+p['shuttle_minutes']/60*p['value_of_time'])-50/60*p['value_of_time']>=0",
+    "independence": "independent_formula"
+   }
+  ]
+ }
+}

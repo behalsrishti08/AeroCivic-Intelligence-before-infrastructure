@@ -1,0 +1,4121 @@
+{
+ "train": {
+  "seconds": 79.1,
+  "runs_per_design_policy": 360,
+  "total_runs": 194400,
+  "conditions": [
+   {
+    "interval": 4,
+    "remaining": 0.5,
+    "duration": 60,
+    "start": 60,
+    "turnaround": 10,
+    "eff": 1.0,
+    "soc0": 1.0,
+    "lost": 2
+   },
+   {
+    "interval": 4,
+    "remaining": 0.75,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 10,
+    "eff": 1.0,
+    "soc0": 1.0,
+    "lost": 1
+   },
+   {
+    "interval": 4,
+    "remaining": 0.25,
+    "duration": 120,
+    "start": 30,
+    "turnaround": 5,
+    "eff": 0.9,
+    "soc0": 0.8,
+    "lost": 0
+   },
+   {
+    "interval": 6,
+    "remaining": 0.75,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 5,
+    "eff": 0.9,
+    "soc0": 1.0,
+    "lost": 1
+   },
+   {
+    "interval": 4,
+    "remaining": 0.5,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 15,
+    "eff": 1.0,
+    "soc0": 1.0,
+    "lost": 2
+   },
+   {
+    "interval": 6,
+    "remaining": 0.25,
+    "duration": 60,
+    "start": 60,
+    "turnaround": 10,
+    "eff": 1.0,
+    "soc0": 1.0,
+    "lost": 0
+   },
+   {
+    "interval": 6,
+    "remaining": 0.5,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 15,
+    "eff": 1.0,
+    "soc0": 1.0,
+    "lost": 1
+   },
+   {
+    "interval": 4,
+    "remaining": 0.75,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 15,
+    "eff": 1.0,
+    "soc0": 0.8,
+    "lost": 1
+   },
+   {
+    "interval": 6,
+    "remaining": 0.25,
+    "duration": 60,
+    "start": 60,
+    "turnaround": 10,
+    "eff": 0.9,
+    "soc0": 1.0,
+    "lost": 0
+   },
+   {
+    "interval": 6,
+    "remaining": 0.75,
+    "duration": 60,
+    "start": 30,
+    "turnaround": 15,
+    "eff": 1.0,
+    "soc0": 0.8,
+    "lost": 2
+   },
+   {
+    "interval": 4,
+    "remaining": 0.75,
+    "duration": 60,
+    "start": 30,
+    "turnaround": 10,
+    "eff": 0.9,
+    "soc0": 1.0,
+    "lost": 2
+   },
+   {
+    "interval": 6,
+    "remaining": 0.5,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 15,
+    "eff": 1.0,
+    "soc0": 0.8,
+    "lost": 1
+   },
+   {
+    "interval": 4,
+    "remaining": 0.75,
+    "duration": 60,
+    "start": 60,
+    "turnaround": 10,
+    "eff": 0.9,
+    "soc0": 0.8,
+    "lost": 2
+   },
+   {
+    "interval": 4,
+    "remaining": 0.5,
+    "duration": 120,
+    "start": 30,
+    "turnaround": 5,
+    "eff": 0.9,
+    "soc0": 1.0,
+    "lost": 0
+   },
+   {
+    "interval": 6,
+    "remaining": 0.25,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 10,
+    "eff": 1.0,
+    "soc0": 0.8,
+    "lost": 0
+   },
+   {
+    "interval": 6,
+    "remaining": 0.5,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 15,
+    "eff": 1.0,
+    "soc0": 1.0,
+    "lost": 2
+   },
+   {
+    "interval": 6,
+    "remaining": 0.5,
+    "duration": 60,
+    "start": 60,
+    "turnaround": 15,
+    "eff": 0.9,
+    "soc0": 1.0,
+    "lost": 1
+   },
+   {
+    "interval": 4,
+    "remaining": 0.5,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 5,
+    "eff": 1.0,
+    "soc0": 1.0,
+    "lost": 0
+   },
+   {
+    "interval": 4,
+    "remaining": 0.25,
+    "duration": 120,
+    "start": 30,
+    "turnaround": 10,
+    "eff": 1.0,
+    "soc0": 0.8,
+    "lost": 2
+   },
+   {
+    "interval": 6,
+    "remaining": 0.5,
+    "duration": 60,
+    "start": 30,
+    "turnaround": 10,
+    "eff": 1.0,
+    "soc0": 0.8,
+    "lost": 1
+   },
+   {
+    "interval": 6,
+    "remaining": 0.25,
+    "duration": 60,
+    "start": 30,
+    "turnaround": 5,
+    "eff": 0.9,
+    "soc0": 0.8,
+    "lost": 1
+   },
+   {
+    "interval": 6,
+    "remaining": 0.25,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 10,
+    "eff": 0.9,
+    "soc0": 0.8,
+    "lost": 0
+   },
+   {
+    "interval": 4,
+    "remaining": 0.5,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 10,
+    "eff": 0.9,
+    "soc0": 1.0,
+    "lost": 0
+   },
+   {
+    "interval": 4,
+    "remaining": 0.25,
+    "duration": 60,
+    "start": 30,
+    "turnaround": 15,
+    "eff": 1.0,
+    "soc0": 1.0,
+    "lost": 0
+   },
+   {
+    "interval": 4,
+    "remaining": 0.25,
+    "duration": 120,
+    "start": 30,
+    "turnaround": 10,
+    "eff": 1.0,
+    "soc0": 1.0,
+    "lost": 1
+   },
+   {
+    "interval": 6,
+    "remaining": 0.5,
+    "duration": 60,
+    "start": 30,
+    "turnaround": 15,
+    "eff": 1.0,
+    "soc0": 1.0,
+    "lost": 1
+   },
+   {
+    "interval": 6,
+    "remaining": 0.5,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 10,
+    "eff": 0.9,
+    "soc0": 0.8,
+    "lost": 0
+   },
+   {
+    "interval": 6,
+    "remaining": 0.5,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 5,
+    "eff": 1.0,
+    "soc0": 0.8,
+    "lost": 0
+   },
+   {
+    "interval": 6,
+    "remaining": 0.75,
+    "duration": 120,
+    "start": 30,
+    "turnaround": 10,
+    "eff": 1.0,
+    "soc0": 0.8,
+    "lost": 0
+   },
+   {
+    "interval": 6,
+    "remaining": 0.5,
+    "duration": 120,
+    "start": 30,
+    "turnaround": 15,
+    "eff": 1.0,
+    "soc0": 1.0,
+    "lost": 0
+   },
+   {
+    "interval": 4,
+    "remaining": 0.25,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 15,
+    "eff": 0.9,
+    "soc0": 0.8,
+    "lost": 2
+   },
+   {
+    "interval": 6,
+    "remaining": 0.5,
+    "duration": 120,
+    "start": 60,
+    "turnaround": 5,
+    "eff": 1.0,
+    "soc0": 1.0,
+    "lost": 1
+   },
+   {
+    "interval": 6,
+    "remaining": 0.75,
+    "duration": 60,
+    "start": 60,
+    "turnaround": 15,
+    "eff": 0.9,
+    "soc0": 0.8,
+    "lost": 1
+   },
+   {
+    "interval": 6,
+    "remaining": 0.25,
+    "duration": 60,
+    "start": 30,
+    "turnaround": 5,
+    "eff": 1.0,
+    "soc0": 0.8,
+    "lost": 1
+   },
+   {
+    "interval": 4,
+    "remaining": 0.25,
+    "duration": 60,
+    "start": 30,
+    "turnaround": 15,
+    "eff": 0.9,
+    "soc0": 1.0,
+    "lost": 1
+   },
+   {
+    "interval": 6,
+    "remaining": 0.75,
+    "duration": 120,
+    "start": 30,
+    "turnaround": 5,
+    "eff": 1.0,
+    "soc0": 0.8,
+    "lost": 2
+   }
+  ],
+  "conditions_proven_infeasible_even_with_max_energy_resources": [],
+  "Q3_policy_comparison": {
+   "fcfs": {
+    "acceptable_designs": 12,
+    "of": 180,
+    "min_cost": {
+     "default": 109.0,
+     "grid_heavy": 189.0,
+     "pad_heavy": 134.0
+    },
+    "cheapest": {
+     "default": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "grid_heavy": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "pad_heavy": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   },
+   "least_laxity": {
+    "acceptable_designs": 18,
+    "of": 180,
+    "min_cost": {
+     "default": 95.0,
+     "grid_heavy": 155.0,
+     "pad_heavy": 120.0
+    },
+    "cheapest": {
+     "default": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "grid_heavy": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "pad_heavy": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ]
+    }
+   },
+   "joint_ll_edf": {
+    "acceptable_designs": 18,
+    "of": 180,
+    "min_cost": {
+     "default": 95.0,
+     "grid_heavy": 155.0,
+     "pad_heavy": 120.0
+    },
+    "cheapest": {
+     "default": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "grid_heavy": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "pad_heavy": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ]
+    }
+   }
+  },
+  "Q2_joint_vs_sequential": {
+   "fcfs|default": {
+    "joint": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 109.0
+    },
+    "sequential_pads_first": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 109.0,
+     "acceptable": true,
+     "flags": []
+    },
+    "sequential_storage_first": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 109.0,
+     "acceptable": true,
+     "flags": []
+    }
+   },
+   "fcfs|grid_heavy": {
+    "joint": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 189.0
+    },
+    "sequential_pads_first": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 189.0,
+     "acceptable": true,
+     "flags": []
+    },
+    "sequential_storage_first": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 189.0,
+     "acceptable": true,
+     "flags": []
+    }
+   },
+   "fcfs|pad_heavy": {
+    "joint": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 134.0
+    },
+    "sequential_pads_first": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 134.0,
+     "acceptable": true,
+     "flags": []
+    },
+    "sequential_storage_first": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 134.0,
+     "acceptable": true,
+     "flags": []
+    }
+   },
+   "least_laxity|default": {
+    "joint": {
+     "design": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "cost": 95.0
+    },
+    "sequential_pads_first": {
+     "design": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "cost": 95.0,
+     "acceptable": true,
+     "flags": []
+    },
+    "sequential_storage_first": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 109.0,
+     "acceptable": true,
+     "flags": []
+    }
+   },
+   "least_laxity|grid_heavy": {
+    "joint": {
+     "design": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "cost": 155.0
+    },
+    "sequential_pads_first": {
+     "design": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "cost": 155.0,
+     "acceptable": true,
+     "flags": []
+    },
+    "sequential_storage_first": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 189.0,
+     "acceptable": true,
+     "flags": []
+    }
+   },
+   "least_laxity|pad_heavy": {
+    "joint": {
+     "design": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "cost": 120.0
+    },
+    "sequential_pads_first": {
+     "design": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "cost": 120.0,
+     "acceptable": true,
+     "flags": []
+    },
+    "sequential_storage_first": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 134.0,
+     "acceptable": true,
+     "flags": []
+    }
+   },
+   "joint_ll_edf|default": {
+    "joint": {
+     "design": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "cost": 95.0
+    },
+    "sequential_pads_first": {
+     "design": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "cost": 95.0,
+     "acceptable": true,
+     "flags": []
+    },
+    "sequential_storage_first": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 109.0,
+     "acceptable": true,
+     "flags": []
+    }
+   },
+   "joint_ll_edf|grid_heavy": {
+    "joint": {
+     "design": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "cost": 155.0
+    },
+    "sequential_pads_first": {
+     "design": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "cost": 155.0,
+     "acceptable": true,
+     "flags": []
+    },
+    "sequential_storage_first": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 189.0,
+     "acceptable": true,
+     "flags": []
+    }
+   },
+   "joint_ll_edf|pad_heavy": {
+    "joint": {
+     "design": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "cost": 120.0
+    },
+    "sequential_pads_first": {
+     "design": [
+      8,
+      10,
+      6.0,
+      [
+       3.0,
+       2.0
+      ]
+     ],
+     "cost": 120.0,
+     "acceptable": true,
+     "flags": []
+    },
+    "sequential_storage_first": {
+     "design": [
+      8,
+      10,
+      8.0,
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "cost": 134.0,
+     "acceptable": true,
+     "flags": []
+    }
+   }
+  },
+  "Q1_congestion_migration_around_baseline": {
+   "baseline": [
+    8,
+    8,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "rows": {
+    "fcfs": [
+     {
+      "vary": "pads",
+      "value": 4,
+      "design": [
+       8,
+       4,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.0,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "pads",
+      "value": 6,
+      "design": [
+       8,
+       6,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.548,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "pads",
+      "value": 8,
+      "design": [
+       8,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.8785,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "pads",
+      "value": 10,
+      "design": [
+       8,
+       10,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.9492,
+      "acceptable": false,
+      "single_relaxation_fixes": [
+       "grid"
+      ]
+     },
+     {
+      "vary": "pads",
+      "value": 12,
+      "design": [
+       8,
+       12,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.952,
+      "acceptable": false,
+      "single_relaxation_fixes": [
+       "grid"
+      ]
+     },
+     {
+      "vary": "chargers",
+      "value": 6,
+      "design": [
+       6,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.7203,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "chargers",
+      "value": 8,
+      "design": [
+       8,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.8785,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "chargers",
+      "value": 10,
+      "design": [
+       10,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.8955,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "chargers",
+      "value": 12,
+      "design": [
+       12,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.8955,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "grid",
+      "value": 4.0,
+      "design": [
+       8,
+       8,
+       4.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.8545,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "grid",
+      "value": 6.0,
+      "design": [
+       8,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.8785,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "grid",
+      "value": 8.0,
+      "design": [
+       8,
+       8,
+       8.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.9306,
+      "acceptable": false,
+      "single_relaxation_fixes": [
+       "pads"
+      ]
+     },
+     {
+      "vary": "storage",
+      "value": [
+       0.0,
+       0.0
+      ],
+      "design": [
+       8,
+       8,
+       6.0,
+       [
+        0.0,
+        0.0
+       ]
+      ],
+      "pass_rate_feasible": 0.8091,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "storage",
+      "value": [
+       2.0,
+       2.0
+      ],
+      "design": [
+       8,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.8785,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "storage",
+      "value": [
+       3.0,
+       2.0
+      ],
+      "design": [
+       8,
+       8,
+       6.0,
+       [
+        3.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.9222,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     }
+    ],
+    "least_laxity": [
+     {
+      "vary": "pads",
+      "value": 4,
+      "design": [
+       8,
+       4,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.0,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "pads",
+      "value": 6,
+      "design": [
+       8,
+       6,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.548,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "pads",
+      "value": 8,
+      "design": [
+       8,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.9011,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "pads",
+      "value": 10,
+      "design": [
+       8,
+       10,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.952,
+      "acceptable": false,
+      "single_relaxation_fixes": [
+       "grid",
+       "storage"
+      ]
+     },
+     {
+      "vary": "pads",
+      "value": 12,
+      "design": [
+       8,
+       12,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.952,
+      "acceptable": false,
+      "single_relaxation_fixes": [
+       "grid",
+       "storage"
+      ]
+     },
+     {
+      "vary": "chargers",
+      "value": 6,
+      "design": [
+       6,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.7401,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "chargers",
+      "value": 8,
+      "design": [
+       8,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.9011,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "chargers",
+      "value": 10,
+      "design": [
+       10,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.9096,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "chargers",
+      "value": 12,
+      "design": [
+       12,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.9096,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "grid",
+      "value": 4.0,
+      "design": [
+       8,
+       8,
+       4.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.8939,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "grid",
+      "value": 6.0,
+      "design": [
+       8,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.9011,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "grid",
+      "value": 8.0,
+      "design": [
+       8,
+       8,
+       8.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.9417,
+      "acceptable": false,
+      "single_relaxation_fixes": [
+       "pads"
+      ]
+     },
+     {
+      "vary": "storage",
+      "value": [
+       0.0,
+       0.0
+      ],
+      "design": [
+       8,
+       8,
+       6.0,
+       [
+        0.0,
+        0.0
+       ]
+      ],
+      "pass_rate_feasible": 0.8212,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "storage",
+      "value": [
+       2.0,
+       2.0
+      ],
+      "design": [
+       8,
+       8,
+       6.0,
+       [
+        2.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.9011,
+      "acceptable": false,
+      "single_relaxation_fixes": []
+     },
+     {
+      "vary": "storage",
+      "value": [
+       3.0,
+       2.0
+      ],
+      "design": [
+       8,
+       8,
+       6.0,
+       [
+        3.0,
+        2.0
+       ]
+      ],
+      "pass_rate_feasible": 0.9417,
+      "acceptable": false,
+      "single_relaxation_fixes": [
+       "pads"
+      ]
+     }
+    ]
+   }
+  },
+  "baseline_design": {
+   "fcfs": {
+    "runs": 360,
+    "passes": 311,
+    "pass_rate_raw": 0.8639,
+    "proven_infeasible_runs": 6,
+    "feasible_runs": 354,
+    "feasible_passes": 311,
+    "pass_rate_feasible": 0.8785,
+    "wilson95_feasible": [
+     0.8404,
+     0.9086
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.8889,
+    "worst_delay": 69.0,
+    "runs_with_interruptions": 39,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.269,
+    "conservation_max_err": 3.637978807091713e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "least_laxity": {
+    "runs": 360,
+    "passes": 319,
+    "pass_rate_raw": 0.8861,
+    "proven_infeasible_runs": 6,
+    "feasible_runs": 354,
+    "feasible_passes": 319,
+    "pass_rate_feasible": 0.9011,
+    "wilson95_feasible": [
+     0.8656,
+     0.928
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.9194,
+    "worst_delay": 62.0,
+    "runs_with_interruptions": 114,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.389,
+    "conservation_max_err": 2.7284841053187847e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "joint_ll_edf": {
+    "runs": 360,
+    "passes": 321,
+    "pass_rate_raw": 0.8917,
+    "proven_infeasible_runs": 6,
+    "feasible_runs": 354,
+    "feasible_passes": 321,
+    "pass_rate_feasible": 0.9068,
+    "wilson95_feasible": [
+     0.872,
+     0.9329
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.925,
+    "worst_delay": 64.0,
+    "runs_with_interruptions": 117,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.383,
+    "conservation_max_err": 2.7284841053187847e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   }
+  },
+  "max_design": {
+   "fcfs": {
+    "runs": 360,
+    "passes": 360,
+    "pass_rate_raw": 1.0,
+    "proven_infeasible_runs": 0,
+    "feasible_runs": 360,
+    "feasible_passes": 360,
+    "pass_rate_feasible": 1.0,
+    "wilson95_feasible": [
+     0.9894,
+     1
+    ],
+    "acceptable": true,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 1.0,
+    "worst_delay": 16.0,
+    "runs_with_interruptions": 2,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.0,
+    "conservation_max_err": 2.7284841053187847e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "least_laxity": {
+    "runs": 360,
+    "passes": 360,
+    "pass_rate_raw": 1.0,
+    "proven_infeasible_runs": 0,
+    "feasible_runs": 360,
+    "feasible_passes": 360,
+    "pass_rate_feasible": 1.0,
+    "wilson95_feasible": [
+     0.9894,
+     1
+    ],
+    "acceptable": true,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 1.0,
+    "worst_delay": 16.0,
+    "runs_with_interruptions": 52,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.0,
+    "conservation_max_err": 3.637978807091713e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "joint_ll_edf": {
+    "runs": 360,
+    "passes": 360,
+    "pass_rate_raw": 1.0,
+    "proven_infeasible_runs": 0,
+    "feasible_runs": 360,
+    "feasible_passes": 360,
+    "pass_rate_feasible": 1.0,
+    "wilson95_feasible": [
+     0.9894,
+     1
+    ],
+    "acceptable": true,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 1.0,
+    "worst_delay": 19.0,
+    "runs_with_interruptions": 52,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.0,
+    "conservation_max_err": 3.637978807091713e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   }
+  },
+  "acceptable_designs_by_policy": {
+   "fcfs": [
+    [
+     8,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     10,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     12,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     12,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     10,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     12,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     12,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     10,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     12,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     12,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ]
+   ],
+   "least_laxity": [
+    [
+     8,
+     10,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     10,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     12,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     12,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     12,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     10,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     10,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     12,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     12,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     12,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     10,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     10,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     12,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     12,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     12,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ]
+   ],
+   "joint_ll_edf": [
+    [
+     8,
+     10,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     10,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     12,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     12,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     8,
+     12,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     10,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     10,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     12,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     12,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     10,
+     12,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     10,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     10,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     12,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     12,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    [
+     12,
+     12,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ]
+   ]
+  }
+ },
+ "_prereg_sha256": "cb0fd95881969fd9fceff05ff9f14df5499a5d03ed470bf7d0c7d61712009a79",
+ "milp": {
+  "note": "MILP: whole-charger binaries, divisible power per aircraft, pad occupancy until finish+turnaround (aircraft may wait OFF the pad, which is more favourable than the engine's pad queue), 8 aircraft. NOT OR-Tools CP-SAT (unavailable offline). 'unknown' = time limit, never read as infeasible.",
+  "instances": [
+   {
+    "design": [
+     8,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 2
+    },
+    "seed": 1463,
+    "milp": "feasible",
+    "milp_seconds": 0.5,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 6,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 15,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1886,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 60,
+     "turnaround": 10,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 1
+    },
+    "seed": 1573,
+    "milp": "feasible",
+    "milp_seconds": 0.2,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.5,
+     "duration": 60,
+     "start": 30,
+     "turnaround": 5,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1877,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     6,
+     6.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 2
+    },
+    "seed": 1946,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     6,
+     6.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 6,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 15,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1799,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     6,
+     6.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 60,
+     "turnaround": 10,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 1
+    },
+    "seed": 1476,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     6,
+     6.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.5,
+     "duration": 60,
+     "start": 30,
+     "turnaround": 5,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1462,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     6,
+     6.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 2
+    },
+    "seed": 1520,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     6,
+     6.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 6,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 15,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1875,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     6,
+     6.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 60,
+     "turnaround": 10,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 1
+    },
+    "seed": 1601,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     6,
+     6.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.5,
+     "duration": 60,
+     "start": 30,
+     "turnaround": 5,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1194,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     6.0,
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 2
+    },
+    "seed": 1189,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     6.0,
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "condition": {
+     "interval": 6,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 15,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1823,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     6.0,
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 60,
+     "turnaround": 10,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 1
+    },
+    "seed": 1524,
+    "milp": "feasible",
+    "milp_seconds": 0.2,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     6.0,
+     [
+      0.0,
+      0.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.5,
+     "duration": 60,
+     "start": 30,
+     "turnaround": 5,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1487,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     10,
+     6,
+     4.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 2
+    },
+    "seed": 1644,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     10,
+     6,
+     4.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 6,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 15,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1628,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     10,
+     6,
+     4.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 60,
+     "turnaround": 10,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 1
+    },
+    "seed": 1812,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     10,
+     6,
+     4.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.5,
+     "duration": 60,
+     "start": 30,
+     "turnaround": 5,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1190,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 2
+    },
+    "seed": 1096,
+    "milp": "feasible",
+    "milp_seconds": 0.2,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 6,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 15,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1457,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 60,
+     "turnaround": 10,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 1
+    },
+    "seed": 1310,
+    "milp": "feasible",
+    "milp_seconds": 0.2,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.5,
+     "duration": 60,
+     "start": 30,
+     "turnaround": 5,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1145,
+    "milp": "feasible",
+    "milp_seconds": 0.1,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   }
+  ],
+  "summary": {
+   "feasible": 24,
+   "infeasible": 0,
+   "unknown": 0
+  },
+  "feasible_but_no_heuristic_passes": 0,
+  "total_seconds": 3.2
+ },
+ "milp_hard_posthoc": {
+  "note": "POST-HOC set, 12 aircraft. MILP as in `milp`. unknown = time limit.",
+  "instances": [
+   {
+    "design": [
+     6,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.25,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 2
+    },
+    "seed": 1001,
+    "milp": "infeasible",
+    "milp_seconds": 1.0,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.25,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 2
+    },
+    "seed": 1002,
+    "milp": "infeasible",
+    "milp_seconds": 1.1,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.5,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1001,
+    "milp": "infeasible",
+    "milp_seconds": 0.6,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.5,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1002,
+    "milp": "infeasible",
+    "milp_seconds": 0.9,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.25,
+     "duration": 60,
+     "start": 30,
+     "turnaround": 15,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 0
+    },
+    "seed": 1001,
+    "milp": "infeasible",
+    "milp_seconds": 0.3,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.25,
+     "duration": 60,
+     "start": 30,
+     "turnaround": 15,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 0
+    },
+    "seed": 1002,
+    "milp": "infeasible",
+    "milp_seconds": 0.4,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 60,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 1.0,
+     "lost": 2
+    },
+    "seed": 1001,
+    "milp": "infeasible",
+    "milp_seconds": 0.7,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 60,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 1.0,
+     "lost": 2
+    },
+    "seed": 1002,
+    "milp": "infeasible",
+    "milp_seconds": 1.1,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.25,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 2
+    },
+    "seed": 1001,
+    "milp": "infeasible",
+    "milp_seconds": 0.4,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.25,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 2
+    },
+    "seed": 1002,
+    "milp": "infeasible",
+    "milp_seconds": 0.7,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.5,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1001,
+    "milp": "infeasible",
+    "milp_seconds": 0.4,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.5,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1002,
+    "milp": "infeasible",
+    "milp_seconds": 0.9,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.25,
+     "duration": 60,
+     "start": 30,
+     "turnaround": 15,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 0
+    },
+    "seed": 1001,
+    "milp": "infeasible",
+    "milp_seconds": 0.3,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.25,
+     "duration": 60,
+     "start": 30,
+     "turnaround": 15,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 0
+    },
+    "seed": 1002,
+    "milp": "infeasible",
+    "milp_seconds": 0.5,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 60,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 1.0,
+     "lost": 2
+    },
+    "seed": 1001,
+    "milp": "infeasible",
+    "milp_seconds": 0.3,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     8,
+     4,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 60,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 1.0,
+     "lost": 2
+    },
+    "seed": 1002,
+    "milp": "infeasible",
+    "milp_seconds": 0.6,
+    "heuristics_pass": {
+     "fcfs": false,
+     "least_laxity": false,
+     "joint_ll_edf": false
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     6,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.25,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 2
+    },
+    "seed": 1001,
+    "milp": "feasible",
+    "milp_seconds": 0.2,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     6,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.25,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 2
+    },
+    "seed": 1002,
+    "milp": "feasible",
+    "milp_seconds": 0.3,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     6,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.5,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1001,
+    "milp": "feasible",
+    "milp_seconds": 0.2,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     6,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.5,
+     "duration": 120,
+     "start": 30,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 0.8,
+     "lost": 1
+    },
+    "seed": 1002,
+    "milp": "feasible",
+    "milp_seconds": 0.2,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     6,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.25,
+     "duration": 60,
+     "start": 30,
+     "turnaround": 15,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 0
+    },
+    "seed": 1001,
+    "milp": "feasible",
+    "milp_seconds": 0.2,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     6,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.25,
+     "duration": 60,
+     "start": 30,
+     "turnaround": 15,
+     "eff": 1.0,
+     "soc0": 1.0,
+     "lost": 0
+    },
+    "seed": 1002,
+    "milp": "feasible",
+    "milp_seconds": 0.5,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     6,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 60,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 1.0,
+     "lost": 2
+    },
+    "seed": 1001,
+    "milp": "feasible",
+    "milp_seconds": 0.3,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   },
+   {
+    "design": [
+     6,
+     6,
+     4.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "condition": {
+     "interval": 4,
+     "remaining": 0.75,
+     "duration": 120,
+     "start": 60,
+     "turnaround": 10,
+     "eff": 0.9,
+     "soc0": 1.0,
+     "lost": 2
+    },
+    "seed": 1002,
+    "milp": "feasible",
+    "milp_seconds": 0.3,
+    "heuristics_pass": {
+     "fcfs": true,
+     "least_laxity": true,
+     "joint_ll_edf": true
+    },
+    "bound_infeasible": false
+   }
+  ],
+  "summary": {
+   "feasible": 8,
+   "infeasible": 16,
+   "unknown": 0
+  },
+  "feasible_but_no_heuristic_passes": 0,
+  "total_seconds": 12.3
+ },
+ "validation": {
+  "conditions": [
+   {
+    "interval": 8,
+    "remaining": 0.4,
+    "duration": 90,
+    "start": 45,
+    "turnaround": 7.5,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 5,
+    "remaining": 0.4,
+    "duration": 90,
+    "start": 45,
+    "turnaround": 20,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 8,
+    "remaining": 0.15,
+    "duration": 150,
+    "start": 45,
+    "turnaround": 7.5,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 5,
+    "remaining": 0.6,
+    "duration": 150,
+    "start": 45,
+    "turnaround": 20,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 5,
+    "remaining": 0.15,
+    "duration": 90,
+    "start": 45,
+    "turnaround": 20,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 8,
+    "remaining": 0.4,
+    "duration": 150,
+    "start": 45,
+    "turnaround": 7.5,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 8,
+    "remaining": 0.4,
+    "duration": 150,
+    "start": 45,
+    "turnaround": 20,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 8,
+    "remaining": 0.4,
+    "duration": 90,
+    "start": 45,
+    "turnaround": 20,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 5,
+    "remaining": 0.4,
+    "duration": 90,
+    "start": 45,
+    "turnaround": 7.5,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 5,
+    "remaining": 0.15,
+    "duration": 90,
+    "start": 45,
+    "turnaround": 7.5,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 8,
+    "remaining": 0.15,
+    "duration": 90,
+    "start": 45,
+    "turnaround": 20,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 8,
+    "remaining": 0.15,
+    "duration": 90,
+    "start": 45,
+    "turnaround": 7.5,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 8,
+    "remaining": 0.6,
+    "duration": 150,
+    "start": 45,
+    "turnaround": 7.5,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 8,
+    "remaining": 0.6,
+    "duration": 150,
+    "start": 45,
+    "turnaround": 20,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 5,
+    "remaining": 0.15,
+    "duration": 150,
+    "start": 45,
+    "turnaround": 7.5,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 8,
+    "remaining": 0.6,
+    "duration": 90,
+    "start": 45,
+    "turnaround": 7.5,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 8,
+    "remaining": 0.15,
+    "duration": 150,
+    "start": 45,
+    "turnaround": 20,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 5,
+    "remaining": 0.6,
+    "duration": 90,
+    "start": 45,
+    "turnaround": 20,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 5,
+    "remaining": 0.15,
+    "duration": 150,
+    "start": 45,
+    "turnaround": 20,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 8,
+    "remaining": 0.6,
+    "duration": 90,
+    "start": 45,
+    "turnaround": 20,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 5,
+    "remaining": 0.4,
+    "duration": 150,
+    "start": 45,
+    "turnaround": 20,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 5,
+    "remaining": 0.4,
+    "duration": 150,
+    "start": 45,
+    "turnaround": 7.5,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 5,
+    "remaining": 0.6,
+    "duration": 150,
+    "start": 45,
+    "turnaround": 7.5,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   },
+   {
+    "interval": 5,
+    "remaining": 0.6,
+    "duration": 90,
+    "start": 45,
+    "turnaround": 7.5,
+    "eff": 0.85,
+    "soc0": 0.9,
+    "lost": 3
+   }
+  ],
+  "seeds": [
+   500,
+   501,
+   502,
+   503,
+   504,
+   505,
+   506,
+   507,
+   508,
+   509,
+   510,
+   511,
+   512,
+   513,
+   514,
+   515,
+   516,
+   517,
+   518,
+   519
+  ],
+  "selected_from": "training only",
+  "rows": {
+   "joint|fcfs": {
+    "design": [
+     8,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "policy": "fcfs",
+    "cost_default": 109.0,
+    "runs": 480,
+    "passes": 440,
+    "pass_rate_raw": 0.9167,
+    "proven_infeasible_runs": 2,
+    "feasible_runs": 478,
+    "feasible_passes": 440,
+    "pass_rate_feasible": 0.9205,
+    "wilson95_feasible": [
+     0.8928,
+     0.9415
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.9187,
+    "worst_delay": 89.0,
+    "runs_with_interruptions": 178,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.235,
+    "conservation_max_err": 4.547473508864641e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "sequential_pads_first|fcfs": {
+    "design": [
+     8,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "policy": "fcfs",
+    "cost_default": 109.0,
+    "runs": 480,
+    "passes": 440,
+    "pass_rate_raw": 0.9167,
+    "proven_infeasible_runs": 2,
+    "feasible_runs": 478,
+    "feasible_passes": 440,
+    "pass_rate_feasible": 0.9205,
+    "wilson95_feasible": [
+     0.8928,
+     0.9415
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.9187,
+    "worst_delay": 89.0,
+    "runs_with_interruptions": 178,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.235,
+    "conservation_max_err": 4.547473508864641e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "sequential_storage_first|fcfs": {
+    "design": [
+     8,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "policy": "fcfs",
+    "cost_default": 109.0,
+    "runs": 480,
+    "passes": 440,
+    "pass_rate_raw": 0.9167,
+    "proven_infeasible_runs": 2,
+    "feasible_runs": 478,
+    "feasible_passes": 440,
+    "pass_rate_feasible": 0.9205,
+    "wilson95_feasible": [
+     0.8928,
+     0.9415
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.9187,
+    "worst_delay": 89.0,
+    "runs_with_interruptions": 178,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.235,
+    "conservation_max_err": 4.547473508864641e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "joint|least_laxity": {
+    "design": [
+     8,
+     10,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    "policy": "least_laxity",
+    "cost_default": 95.0,
+    "runs": 480,
+    "passes": 448,
+    "pass_rate_raw": 0.9333,
+    "proven_infeasible_runs": 0,
+    "feasible_runs": 480,
+    "feasible_passes": 448,
+    "pass_rate_feasible": 0.9333,
+    "wilson95_feasible": [
+     0.9074,
+     0.9524
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.9958,
+    "worst_delay": 74.0,
+    "runs_with_interruptions": 402,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.246,
+    "conservation_max_err": 5.4569682106375694e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "sequential_pads_first|least_laxity": {
+    "design": [
+     8,
+     10,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    "policy": "least_laxity",
+    "cost_default": 95.0,
+    "runs": 480,
+    "passes": 448,
+    "pass_rate_raw": 0.9333,
+    "proven_infeasible_runs": 0,
+    "feasible_runs": 480,
+    "feasible_passes": 448,
+    "pass_rate_feasible": 0.9333,
+    "wilson95_feasible": [
+     0.9074,
+     0.9524
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.9958,
+    "worst_delay": 74.0,
+    "runs_with_interruptions": 402,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.246,
+    "conservation_max_err": 5.4569682106375694e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "sequential_storage_first|least_laxity": {
+    "design": [
+     8,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "policy": "least_laxity",
+    "cost_default": 109.0,
+    "runs": 480,
+    "passes": 440,
+    "pass_rate_raw": 0.9167,
+    "proven_infeasible_runs": 2,
+    "feasible_runs": 478,
+    "feasible_passes": 440,
+    "pass_rate_feasible": 0.9205,
+    "wilson95_feasible": [
+     0.8928,
+     0.9415
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.9708,
+    "worst_delay": 74.0,
+    "runs_with_interruptions": 404,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.423,
+    "conservation_max_err": 5.4569682106375694e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "joint|joint_ll_edf": {
+    "design": [
+     8,
+     10,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    "policy": "joint_ll_edf",
+    "cost_default": 95.0,
+    "runs": 480,
+    "passes": 448,
+    "pass_rate_raw": 0.9333,
+    "proven_infeasible_runs": 0,
+    "feasible_runs": 480,
+    "feasible_passes": 448,
+    "pass_rate_feasible": 0.9333,
+    "wilson95_feasible": [
+     0.9074,
+     0.9524
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.9958,
+    "worst_delay": 74.0,
+    "runs_with_interruptions": 402,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.246,
+    "conservation_max_err": 5.4569682106375694e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "sequential_pads_first|joint_ll_edf": {
+    "design": [
+     8,
+     10,
+     6.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    "policy": "joint_ll_edf",
+    "cost_default": 95.0,
+    "runs": 480,
+    "passes": 448,
+    "pass_rate_raw": 0.9333,
+    "proven_infeasible_runs": 0,
+    "feasible_runs": 480,
+    "feasible_passes": 448,
+    "pass_rate_feasible": 0.9333,
+    "wilson95_feasible": [
+     0.9074,
+     0.9524
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.9958,
+    "worst_delay": 74.0,
+    "runs_with_interruptions": 402,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.246,
+    "conservation_max_err": 5.4569682106375694e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "sequential_storage_first|joint_ll_edf": {
+    "design": [
+     8,
+     10,
+     8.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "policy": "joint_ll_edf",
+    "cost_default": 109.0,
+    "runs": 480,
+    "passes": 440,
+    "pass_rate_raw": 0.9167,
+    "proven_infeasible_runs": 2,
+    "feasible_runs": 478,
+    "feasible_passes": 440,
+    "pass_rate_feasible": 0.9205,
+    "wilson95_feasible": [
+     0.8928,
+     0.9415
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.9708,
+    "worst_delay": 74.0,
+    "runs_with_interruptions": 404,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.423,
+    "conservation_max_err": 5.4569682106375694e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "baseline|fcfs": {
+    "design": [
+     8,
+     8,
+     6.0,
+     [
+      2.0,
+      2.0
+     ]
+    ],
+    "policy": "fcfs",
+    "cost_default": 88.0,
+    "runs": 480,
+    "passes": 391,
+    "pass_rate_raw": 0.8146,
+    "proven_infeasible_runs": 40,
+    "feasible_runs": 440,
+    "feasible_passes": 391,
+    "pass_rate_feasible": 0.8886,
+    "wilson95_feasible": [
+     0.8558,
+     0.9147
+    ],
+    "acceptable": false,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 0.8354,
+    "worst_delay": 109.0,
+    "runs_with_interruptions": 161,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.704,
+    "conservation_max_err": 8.185452315956354e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "max_design|fcfs": {
+    "design": [
+     12,
+     12,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    "policy": "fcfs",
+    "cost_default": 120.0,
+    "runs": 480,
+    "passes": 480,
+    "pass_rate_raw": 1.0,
+    "proven_infeasible_runs": 0,
+    "feasible_runs": 480,
+    "feasible_passes": 480,
+    "pass_rate_feasible": 1.0,
+    "wilson95_feasible": [
+     0.9921,
+     1
+    ],
+    "acceptable": true,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 1.0,
+    "worst_delay": 35.0,
+    "runs_with_interruptions": 38,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.0,
+    "conservation_max_err": 2.7284841053187847e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   },
+   "max_design|joint_ll_edf": {
+    "design": [
+     12,
+     12,
+     8.0,
+     [
+      3.0,
+      2.0
+     ]
+    ],
+    "policy": "joint_ll_edf",
+    "cost_default": 120.0,
+    "runs": 480,
+    "passes": 480,
+    "pass_rate_raw": 1.0,
+    "proven_infeasible_runs": 0,
+    "feasible_runs": 480,
+    "feasible_passes": 480,
+    "pass_rate_feasible": 1.0,
+    "wilson95_feasible": [
+     0.9921,
+     1
+    ],
+    "acceptable": true,
+    "infeasible_but_passed": 0,
+    "pass_rate_initial_wait_only": 1.0,
+    "worst_delay": 30.0,
+    "runs_with_interruptions": 80,
+    "max_unmet_kwh": 0.0,
+    "mean_deadline_misses": 0.0,
+    "conservation_max_err": 2.7284841053187847e-12,
+    "soc_viol": 0,
+    "pow_viol": 0
+   }
+  }
+ }
+}

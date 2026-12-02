@@ -1,0 +1,621 @@
+{
+ "matrix_version": "cov-0.1",
+ "topics": [
+  "Airport compatibility",
+  "Approval process",
+  "Definitions",
+  "Dimensions and setbacks",
+  "Noise",
+  "Permitted vs conditional use",
+  "References to other code sections",
+  "State and federal approvals",
+  "Where facilities are allowed"
+ ],
+ "jurisdictions": [
+  "Palm Beach",
+  "Orlando",
+  "Lakeland"
+ ],
+ "states": [
+  "not_captured",
+  "captured_retrieval_only",
+  "captured_ai_run_unfinished",
+  "captured_ai_run_finished",
+  "captured_ai_structurally_valid"
+ ],
+ "cells": {
+  "Palm Beach": {
+   "Airport compatibility": {
+    "state": "captured_ai_run_unfinished",
+    "questions": [
+     "PBC-06"
+    ],
+    "retrieved_pages": [
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      9
+     ],
+     [
+      "pbc_article4",
+      63
+     ],
+     [
+      "pbc_article4",
+      88
+     ],
+     [
+      "pbc_article4",
+      122
+     ],
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      149
+     ]
+    ],
+    "ai_runs": [
+     {
+      "question": "PBC-06",
+      "run": "C1",
+      "exec_status": "completed",
+      "review_status": null,
+      "structurally_valid": null
+     },
+     {
+      "question": "PBC-06",
+      "run": "C2",
+      "exec_status": "truncated",
+      "review_status": "Needs review",
+      "structurally_valid": 0
+     }
+    ],
+    "caveat": "Describes what we hold and ran. Not a measure of whether the jurisdiction's rules are covered, and not a compliance finding."
+   },
+   "Approval process": {
+    "state": "captured_ai_run_unfinished",
+    "questions": [
+     "PBC-05"
+    ],
+    "retrieved_pages": [
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      75
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      172
+     ],
+     [
+      "pbc_article4",
+      190
+     ]
+    ],
+    "ai_runs": [
+     {
+      "question": "PBC-05",
+      "run": "C1",
+      "exec_status": "completed",
+      "review_status": null,
+      "structurally_valid": null
+     },
+     {
+      "question": "PBC-05",
+      "run": "C2",
+      "exec_status": "truncated",
+      "review_status": "Needs review",
+      "structurally_valid": 0
+     }
+    ],
+    "caveat": "Describes what we hold and ran. Not a measure of whether the jurisdiction's rules are covered, and not a compliance finding."
+   },
+   "Definitions": {
+    "state": "captured_ai_structurally_valid",
+    "questions": [
+     "PBC-01",
+     "PBC-02"
+    ],
+    "retrieved_pages": [
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      94
+     ],
+     [
+      "pbc_article4",
+      122
+     ],
+     [
+      "pbc_article4",
+      123
+     ],
+     [
+      "pbc_article4",
+      128
+     ],
+     [
+      "pbc_article4",
+      130
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ]
+    ],
+    "ai_runs": [
+     {
+      "question": "PBC-01",
+      "run": "C1",
+      "exec_status": "completed",
+      "review_status": null,
+      "structurally_valid": null
+     },
+     {
+      "question": "PBC-01",
+      "run": "C2",
+      "exec_status": "answered",
+      "review_status": "Supported with review flags",
+      "structurally_valid": 1
+     },
+     {
+      "question": "PBC-02",
+      "run": "C1",
+      "exec_status": "completed",
+      "review_status": null,
+      "structurally_valid": null
+     },
+     {
+      "question": "PBC-02",
+      "run": "C2",
+      "exec_status": "answered",
+      "review_status": "Supported with review flags",
+      "structurally_valid": 1
+     }
+    ],
+    "caveat": "Describes what we hold and ran. Not a measure of whether the jurisdiction's rules are covered, and not a compliance finding."
+   },
+   "Dimensions and setbacks": {
+    "state": "captured_ai_run_unfinished",
+    "questions": [
+     "PBC-09"
+    ],
+    "retrieved_pages": [
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      59
+     ],
+     [
+      "pbc_article4",
+      130
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      161
+     ]
+    ],
+    "ai_runs": [
+     {
+      "question": "PBC-09",
+      "run": "C1",
+      "exec_status": "completed",
+      "review_status": null,
+      "structurally_valid": null
+     },
+     {
+      "question": "PBC-09",
+      "run": "C2",
+      "exec_status": "unsent",
+      "review_status": "Needs review",
+      "structurally_valid": 0
+     }
+    ],
+    "caveat": "Describes what we hold and ran. Not a measure of whether the jurisdiction's rules are covered, and not a compliance finding."
+   },
+   "Noise": {
+    "state": "captured_ai_run_finished",
+    "questions": [
+     "PBC-07"
+    ],
+    "retrieved_pages": [
+     [
+      "pbc_article4",
+      128
+     ],
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      193
+     ],
+     [
+      "pbc_article4",
+      195
+     ]
+    ],
+    "ai_runs": [
+     {
+      "question": "PBC-07",
+      "run": "C1",
+      "exec_status": "completed",
+      "review_status": null,
+      "structurally_valid": null
+     },
+     {
+      "question": "PBC-07",
+      "run": "C2",
+      "exec_status": "abstained",
+      "review_status": "Needs review",
+      "structurally_valid": 0
+     }
+    ],
+    "caveat": "Describes what we hold and ran. Not a measure of whether the jurisdiction's rules are covered, and not a compliance finding."
+   },
+   "Permitted vs conditional use": {
+    "state": "captured_ai_run_unfinished",
+    "questions": [
+     "PBC-04"
+    ],
+    "retrieved_pages": [
+     [
+      "pbc_article4",
+      60
+     ],
+     [
+      "pbc_article4",
+      75
+     ],
+     [
+      "pbc_article4",
+      130
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      154
+     ]
+    ],
+    "ai_runs": [
+     {
+      "question": "PBC-04",
+      "run": "C1",
+      "exec_status": "completed",
+      "review_status": null,
+      "structurally_valid": null
+     },
+     {
+      "question": "PBC-04",
+      "run": "C2",
+      "exec_status": "truncated",
+      "review_status": "Needs review",
+      "structurally_valid": 0
+     }
+    ],
+    "caveat": "Describes what we hold and ran. Not a measure of whether the jurisdiction's rules are covered, and not a compliance finding."
+   },
+   "References to other code sections": {
+    "state": "captured_ai_run_unfinished",
+    "questions": [
+     "PBC-10"
+    ],
+    "retrieved_pages": [
+     [
+      "pbc_article4",
+      1
+     ],
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      130
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      141
+     ]
+    ],
+    "ai_runs": [
+     {
+      "question": "PBC-10",
+      "run": "C1",
+      "exec_status": "completed",
+      "review_status": null,
+      "structurally_valid": null
+     },
+     {
+      "question": "PBC-10",
+      "run": "C2",
+      "exec_status": "unsent",
+      "review_status": "Needs review",
+      "structurally_valid": 0
+     }
+    ],
+    "caveat": "Describes what we hold and ran. Not a measure of whether the jurisdiction's rules are covered, and not a compliance finding."
+   },
+   "State and federal approvals": {
+    "state": "captured_ai_run_unfinished",
+    "questions": [
+     "PBC-08"
+    ],
+    "retrieved_pages": [
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      88
+     ],
+     [
+      "pbc_article4",
+      128
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      149
+     ],
+     [
+      "pbc_article4",
+      155
+     ]
+    ],
+    "ai_runs": [
+     {
+      "question": "PBC-08",
+      "run": "C1",
+      "exec_status": "completed",
+      "review_status": null,
+      "structurally_valid": null
+     },
+     {
+      "question": "PBC-08",
+      "run": "C2",
+      "exec_status": "http_failed",
+      "review_status": "Needs review",
+      "structurally_valid": 0
+     }
+    ],
+    "caveat": "Describes what we hold and ran. Not a measure of whether the jurisdiction's rules are covered, and not a compliance finding."
+   },
+   "Where facilities are allowed": {
+    "state": "captured_ai_run_unfinished",
+    "questions": [
+     "PBC-03"
+    ],
+    "retrieved_pages": [
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      63
+     ],
+     [
+      "pbc_article4",
+      88
+     ],
+     [
+      "pbc_article4",
+      130
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ]
+    ],
+    "ai_runs": [
+     {
+      "question": "PBC-03",
+      "run": "C1",
+      "exec_status": "completed",
+      "review_status": null,
+      "structurally_valid": null
+     },
+     {
+      "question": "PBC-03",
+      "run": "C2",
+      "exec_status": "truncated",
+      "review_status": "Needs review",
+      "structurally_valid": 0
+     }
+    ],
+    "caveat": "Describes what we hold and ran. Not a measure of whether the jurisdiction's rules are covered, and not a compliance finding."
+   }
+  },
+  "Orlando": {
+   "Airport compatibility": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "Approval process": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "Definitions": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "Dimensions and setbacks": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "Noise": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "Permitted vs conditional use": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "References to other code sections": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "State and federal approvals": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "Where facilities are allowed": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   }
+  },
+  "Lakeland": {
+   "Airport compatibility": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "Approval process": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "Definitions": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "Dimensions and setbacks": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "Noise": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "Permitted vs conditional use": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "References to other code sections": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "State and federal approvals": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   },
+   "Where facilities are allowed": {
+    "state": "not_captured",
+    "detail": "no captured documents for this jurisdiction",
+    "questions": []
+   }
+  }
+ },
+ "sha256": "2655e2f7815c75d4b6c59ee3739ecf1377da55f666635c6ad659bf23e9f156e3"
+}

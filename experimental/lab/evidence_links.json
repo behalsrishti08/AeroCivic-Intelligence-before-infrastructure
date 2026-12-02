@@ -1,0 +1,5 @@
+{"version": "links-1", "note": "Human-reviewed claim-to-passage links. Only a link listed here lets a retrieved local page be shown as SUPPORTING evidence, and only for the stated claim; the anchor text must still be present on the page when the brief is built or the link is demoted to 'contextual'. Everything else retrieved by keyword is contextual or keyword-only. Reviewed by Claude from the page text on 2026-11-30; an owner review is still advisable.",
+ "links": [
+  {"doc_id": "pbc_article4", "page": 133, "issues": ["land-use"], "claim": "Palm Beach County's Transportation Use Matrix lists a Heliport or Vertiport use with an approval-type code per zoning district.", "anchor": "Heliport"},
+  {"doc_id": "pbc_article4", "page": 135, "issues": ["land-use", "design-criteria"], "claim": "Palm Beach County's supplementary standards define Heliport or Vertiport and set a 50-foot minimum setback of structures and navigation aids from any property line for aviation facilities not owned by the State, the County or a hospital.", "anchor": "Heliport or Vertiport"}
+ ]}

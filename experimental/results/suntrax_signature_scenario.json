@@ -1,0 +1,516 @@
+{
+ "kind": "suntrax_signature_scenario_offline",
+ "conceptual": true,
+ "location": {
+  "lat": 28.10376,
+  "lon": -81.88522
+ },
+ "grid": {
+  "pads": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "chargers": [
+   2,
+   4,
+   6,
+   8
+  ]
+ },
+ "geographic": {
+  "geo_layers": [],
+  "nearest": {
+   "measurement": "geometric distance only; not a standard, setback or finding",
+   "results": [
+    {
+     "name": "SUNTRAX AIR",
+     "ident": "67FA",
+     "facility_kind": "heliport",
+     "feature_status": "verified_geographic",
+     "distance_km": 5.308,
+     "distance_nm": 2.866,
+     "distance_ft": 17413
+    },
+    {
+     "name": "LAKE GIBSON",
+     "ident": "8FA0",
+     "facility_kind": "seaplane_base",
+     "feature_status": "verified_geographic",
+     "distance_km": 7.227,
+     "distance_nm": 3.902,
+     "distance_ft": 23710
+    },
+    {
+     "name": "LONDONO'S LANDING",
+     "ident": "1FL0",
+     "facility_kind": "seaplane_base",
+     "feature_status": "verified_geographic",
+     "distance_km": 7.779,
+     "distance_nm": 4.2,
+     "distance_ft": 25522
+    }
+   ],
+   "jurisdiction_hint": {
+    "jurisdiction": "Lakeland",
+    "distance_km": 9.5,
+    "max_km": 60,
+    "method": "nearest schematic city centre; NOT a boundary test. Replace with official boundary polygons before any claim about which jurisdiction governs a point."
+   },
+   "inventory_size": 940
+  },
+  "obstacles": {
+   "status": "ok",
+   "count": 5,
+   "vintage": {
+    "data_currency": "CURRENCY DATE = 09/27/26",
+    "layout_readme_date": "2026-05-21 (DOF_README)",
+    "note": "currency date is the data vintage; the README date is the format document"
+   },
+   "file_sha256": "4ecca5300c611ac9",
+   "tallest": [
+    {
+     "number": "236165",
+     "type": "T-L TWR",
+     "agl_ft": 89,
+     "amsl_ft": 221,
+     "status": "unverified",
+     "distance_m": 2963,
+     "lighting": "none",
+     "vertical_accuracy": "\u00b150 ft"
+    },
+    {
+     "number": "229157",
+     "type": "T-L TWR",
+     "agl_ft": 78,
+     "amsl_ft": 230,
+     "status": "unverified",
+     "distance_m": 2881,
+     "lighting": "none",
+     "vertical_accuracy": "\u00b150 ft"
+    },
+    {
+     "number": "229158",
+     "type": "T-L TWR",
+     "agl_ft": 78,
+     "amsl_ft": 229,
+     "status": "unverified",
+     "distance_m": 2972,
+     "lighting": "none",
+     "vertical_accuracy": "\u00b150 ft"
+    },
+    {
+     "number": "229900",
+     "type": "T-L TWR",
+     "agl_ft": 77,
+     "amsl_ft": 214,
+     "status": "unverified",
+     "distance_m": 2779,
+     "lighting": "none",
+     "vertical_accuracy": "\u00b150 ft"
+    },
+    {
+     "number": "229156",
+     "type": "T-L TWR",
+     "agl_ft": 73,
+     "amsl_ft": 226,
+     "status": "unverified",
+     "distance_m": 2824,
+     "lighting": "none",
+     "vertical_accuracy": "\u00b150 ft"
+    }
+   ],
+   "caveat": "Known obstacles of aviation interest only; verified (O) and unverified (U) are different reliability; not a Part 77 evaluation, not a clearance finding."
+  }
+ },
+ "faa_guidance": {
+  "source": {
+   "doc_id": "faa_eb105a",
+   "title": "FAA Engineering Brief 105A, Vertiport Design (supplemental guidance to AC 150/5390-2D), Dec 27, 2024",
+   "authority": "FAA guidance: 'not legally binding in its own right'; conformity 'voluntary only' (PDF p4)"
+  },
+  "binding_status": "guidance, not a regulation; does not change existing statutes, regulations or grant assurances; can be a condition of federal funding or local adoption only if those instruments say so (not established here).",
+  "criteria": [
+   {
+    "element": "TLOF minimum dimension",
+    "value": "1 RD",
+    "pdf_page": 16,
+    "table": "Table 2-1"
+   },
+   {
+    "element": "FATO minimum dimension",
+    "value": "2 RD",
+    "pdf_page": 16,
+    "table": "Table 2-1"
+   },
+   {
+    "element": "Safety Area minimum dimension",
+    "value": "2.5 D",
+    "pdf_page": 16,
+    "table": "Table 2-1"
+   }
+  ],
+  "reg_status": {
+   "current": {
+    "id": "faa-eb105a",
+    "title": "Engineering Brief 105A, Vertiport Design (supplement to AC 150/5390-2D)",
+    "status": "current",
+    "version": "memorandum dated 27 Dec 2024; revision of EB 105 (21 Sep 2022)"
+   },
+   "draft": {
+    "id": "faa-ac-150-5390-4",
+    "title": "DRAFT Advisory Circular 150/5390-4, Vertical Flight Aircraft Infrastructure Design",
+    "status": "draft (not a requirement)",
+    "version": "draft issued 2026-10-22",
+    "note": "Comment deadline 2027-01-11 and a virtual industry day on 2026-11-10 (10:00-13:30 ET) are stated on the FAA AAM infrastructure page (airports/new_entrants/aam_infrastructure, last updated 2026-10-23), read 2026-11-28. The final publication date is not stated. Page status field reads Active but the document is labelled draft."
+   },
+   "statement": "Treat EB 105A as the current FAA vertiport guidance until a final circular is published. Provision-level comparison needs both texts ingested."
+  }
+ },
+ "fdot_planning": {
+  "workflow": "data/kb/fdot_workflow_map.json",
+  "checklist_items": 20,
+  "checklist_for_pads": [
+   "operations frequency over 1-5, 6-10 and 11-20 years",
+   "proposed support facilities",
+   "timeline for FAA Form 7480-1 or 7460-1",
+   "nearby airports, heliports, vertiports, military installations and airspace impacts",
+   "approach and departure surface versus prevailing winds",
+   "vehicle traffic impacts",
+   "other transport modes and intermodal connections",
+   "distance to nearest fire station; emergency response and site safety plan, with emphasis on battery incidents",
+   "alternative approach/departure procedure for emergency or missed approach",
+   "discussions with adjacent owners about height limits on approach/departure paths",
+   "power upgrades and coordination with the local utility"
+  ]
+ },
+ "nasa": {
+  "status": "research considerations compiled from SME working-group brainstorming (Oct 2021); NOT regulations, standards or requirements",
+  "items_status": "ocr_approximate",
+  "categories_touched": [
+   "Federal Regulatory",
+   "State, Tribal & Local Regulatory",
+   "Physical - Fixed",
+   "Physical - Mobile and Temporary",
+   "Surrounding Uses",
+   "Vertiport Configuration",
+   "Environmental",
+   "Airspace",
+   "Demand",
+   "Contingency",
+   "Equity",
+   "Utilities",
+   "Safety"
+  ],
+  "no_planning_question": [
+   "Economic",
+   "Communications and Data",
+   "Security",
+   "Automation",
+   "Other"
+  ]
+ },
+ "energy": {
+  "rows": [
+   {
+    "pads": 1,
+    "chargers": 2,
+    "350_kW_each": {
+     "charging_demand_kw": 700.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1223.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 640.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1163.0
+    }
+   },
+   {
+    "pads": 1,
+    "chargers": 4,
+    "350_kW_each": {
+     "charging_demand_kw": 1400.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1923.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 1280.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1803.0
+    }
+   },
+   {
+    "pads": 1,
+    "chargers": 6,
+    "350_kW_each": {
+     "charging_demand_kw": 2100.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 2623.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 1920.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 2443.0
+    }
+   },
+   {
+    "pads": 1,
+    "chargers": 8,
+    "350_kW_each": {
+     "charging_demand_kw": 2800.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 3323.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 2560.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 3083.0
+    }
+   },
+   {
+    "pads": 2,
+    "chargers": 2,
+    "350_kW_each": {
+     "charging_demand_kw": 700.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1223.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 640.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1163.0
+    }
+   },
+   {
+    "pads": 2,
+    "chargers": 4,
+    "350_kW_each": {
+     "charging_demand_kw": 1400.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1923.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 1280.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1803.0
+    }
+   },
+   {
+    "pads": 2,
+    "chargers": 6,
+    "350_kW_each": {
+     "charging_demand_kw": 2100.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 2623.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 1920.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 2443.0
+    }
+   },
+   {
+    "pads": 2,
+    "chargers": 8,
+    "350_kW_each": {
+     "charging_demand_kw": 2800.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 3323.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 2560.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 3083.0
+    }
+   },
+   {
+    "pads": 3,
+    "chargers": 2,
+    "350_kW_each": {
+     "charging_demand_kw": 700.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1223.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 640.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1163.0
+    }
+   },
+   {
+    "pads": 3,
+    "chargers": 4,
+    "350_kW_each": {
+     "charging_demand_kw": 1400.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1923.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 1280.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1803.0
+    }
+   },
+   {
+    "pads": 3,
+    "chargers": 6,
+    "350_kW_each": {
+     "charging_demand_kw": 2100.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 2623.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 1920.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 2443.0
+    }
+   },
+   {
+    "pads": 3,
+    "chargers": 8,
+    "350_kW_each": {
+     "charging_demand_kw": 2800.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 3323.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 2560.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 3083.0
+    }
+   },
+   {
+    "pads": 4,
+    "chargers": 2,
+    "350_kW_each": {
+     "charging_demand_kw": 700.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1223.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 640.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1163.0
+    }
+   },
+   {
+    "pads": 4,
+    "chargers": 4,
+    "350_kW_each": {
+     "charging_demand_kw": 1400.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1923.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 1280.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 1803.0
+    }
+   },
+   {
+    "pads": 4,
+    "chargers": 6,
+    "350_kW_each": {
+     "charging_demand_kw": 2100.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 2623.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 1920.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 2443.0
+    }
+   },
+   {
+    "pads": 4,
+    "chargers": 8,
+    "350_kW_each": {
+     "charging_demand_kw": 2800.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 3323.0
+    },
+    "320_kW_each": {
+     "charging_demand_kw": 2560.0,
+     "other_loads_kw": 523,
+     "illustrative_facility_demand_kw": 3083.0
+    }
+   }
+  ],
+  "note": "All chargers at once = upper bound; other loads are FDOT's 2-charger example (523 kW), NOT scaled to this site. Charging demand, illustrative facility demand and utility capacity (unknown) are separate.",
+  "utility_capacity_kw": null
+ },
+ "dependencies": {
+  "1": {
+   "counts": {
+    "nodes": 15,
+    "edges": 38,
+    "documented": 2,
+    "hypothesis": 3
+   },
+   "tensions": [
+    "fed-state-traffic-pattern",
+    "guidance-vs-binding",
+    "sequence-dependency",
+    "gap-airspace-notice",
+    "gap-landing-area-notice",
+    "gap-state-site-approval"
+   ]
+  },
+  "2": {
+   "counts": {
+    "nodes": 15,
+    "edges": 38,
+    "documented": 2,
+    "hypothesis": 3
+   },
+   "tensions": [
+    "fed-state-traffic-pattern",
+    "guidance-vs-binding",
+    "sequence-dependency",
+    "gap-airspace-notice",
+    "gap-landing-area-notice",
+    "gap-state-site-approval"
+   ]
+  },
+  "3": {
+   "counts": {
+    "nodes": 15,
+    "edges": 38,
+    "documented": 2,
+    "hypothesis": 3
+   },
+   "tensions": [
+    "fed-state-traffic-pattern",
+    "guidance-vs-binding",
+    "sequence-dependency",
+    "gap-airspace-notice",
+    "gap-landing-area-notice",
+    "gap-state-site-approval"
+   ]
+  },
+  "4": {
+   "counts": {
+    "nodes": 15,
+    "edges": 38,
+    "documented": 2,
+    "hypothesis": 3
+   },
+   "tensions": [
+    "fed-state-traffic-pattern",
+    "guidance-vs-binding",
+    "sequence-dependency",
+    "gap-airspace-notice",
+    "gap-landing-area-notice",
+    "gap-state-site-approval"
+   ]
+  }
+ },
+ "local_code": {
+  "jurisdiction": "Polk County",
+  "pages_captured": 0,
+  "statement": "no local code captured: no local finding possible"
+ },
+ "determination": "none"
+}

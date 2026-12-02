@@ -1,0 +1,681 @@
+{
+ "dataset": "aerocivic-judge-demo",
+ "version": "1.0.0",
+ "synthetic": true,
+ "contains_personal_data": false,
+ "name": "florida_poly",
+ "missions": [
+  {
+   "id": "FP01",
+   "title": "Affordable student mobility",
+   "question": "What transportation alternative provides the best value for a student with a $30 budget?",
+   "category": "FLORIDA POLY \u2014 Human-Centered Mobility Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical passenger and fares",
+   "purpose": "Find the best-value option a student can actually afford.",
+   "duration_seconds": 30,
+   "capabilities": [
+    "mobility comparison"
+   ],
+   "inputs": [
+    {
+     "key": "budget_usd",
+     "label": "Passenger budget (out-of-pocket)",
+     "unit": "USD",
+     "default": 30,
+     "min": 0,
+     "max": 500,
+     "step": 1,
+     "provenance": "hypothetical passenger"
+    },
+    {
+     "key": "value_of_time",
+     "label": "Assumed value of time",
+     "unit": "USD/h",
+     "default": 20,
+     "min": 0,
+     "max": 200,
+     "step": 1,
+     "provenance": "user assumption"
+    },
+    {
+     "key": "shuttle_fare",
+     "label": "Electric shuttle fare",
+     "unit": "USD",
+     "default": 8,
+     "min": 0,
+     "max": 200,
+     "step": 0.5,
+     "provenance": "synthetic: declared example (not an actual shuttle fare or service)"
+    },
+    {
+     "key": "shuttle_minutes",
+     "label": "Shuttle journey duration",
+     "unit": "min",
+     "default": 50,
+     "min": 1,
+     "max": 300,
+     "step": 1,
+     "provenance": "synthetic: declared example (not an actual shuttle fare or service)"
+    },
+    {
+     "key": "air_fare",
+     "label": "Air taxi fare (one way)",
+     "unit": "USD",
+     "default": 30,
+     "min": 0,
+     "max": 500,
+     "step": 1,
+     "provenance": "air taxi fare $30 one way is the existing flagship-question value; door-to-door minutes (15 access + 10 wait + 15 ride + 10 egress) are AeroCivic's labelled assumption in lab/afford.py"
+    },
+    {
+     "key": "cab_fare",
+     "label": "Cab fare (one way)",
+     "unit": "USD",
+     "default": 62.5,
+     "min": 0,
+     "max": 500,
+     "step": 0.5,
+     "provenance": "cab fare is the midpoint of the flagship question's $100-150 round trip, halved to one way; door-to-door minutes (8 wait + 40 ride) are AeroCivic's labelled assumption in lab/afford.py"
+    }
+   ],
+   "parameter_units": {
+    "budget_usd": "USD",
+    "value_of_time": "USD/h",
+    "shuttle_fare": "USD",
+    "shuttle_minutes": "min",
+    "air_fare": "USD",
+    "cab_fare": "USD"
+   },
+   "assumptions": [
+    "Budget eligibility uses out-of-pocket fare (+ connection cost), NOT generalized cost.",
+    "Generalized cost = fare + value of time x journey hours.",
+    "No personal or student records are used."
+   ],
+   "runner": "fp_best",
+   "supported_tools": [
+    "lab_server.mobility"
+   ],
+   "expected_output_structure": [
+    "rows[].cost_usd",
+    "generalized_cost_usd",
+    "status",
+    "best_eligible"
+   ],
+   "expected_outcome_refs": [
+    "FP01"
+   ],
+   "evidence_references": [
+    "lab/decision_bridge.py: mobility()",
+    "lab/afford.py"
+   ],
+   "known_limitations": [
+    "Not an actual fare, schedule or validated transport service; fares and minutes are synthetic or labelled assumptions.",
+    "Not a demand forecast or fare recommendation."
+   ],
+   "implementation_status": "executable",
+   "verification_status": "verified_by_acceptance_test",
+   "execution_mode": "offline_deterministic",
+   "reset_configuration": {
+    "budget_usd": 30,
+    "value_of_time": 20,
+    "shuttle_fare": 8,
+    "shuttle_minutes": 50,
+    "air_fare": 30,
+    "cab_fare": 62.5
+   }
+  },
+  {
+   "id": "FP02",
+   "title": "Shuttle versus air taxi",
+   "question": "Would an electric shuttle or an air taxi provide better value under the modeled assumptions?",
+   "category": "FLORIDA POLY \u2014 Human-Centered Mobility Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical passenger and fares",
+   "purpose": "Compare an electric shuttle with an air taxi on out-of-pocket fare and generalized cost.",
+   "duration_seconds": 30,
+   "capabilities": [
+    "mobility comparison"
+   ],
+   "inputs": [
+    {
+     "key": "budget_usd",
+     "label": "Passenger budget (out-of-pocket)",
+     "unit": "USD",
+     "default": 30,
+     "min": 0,
+     "max": 500,
+     "step": 1,
+     "provenance": "hypothetical passenger"
+    },
+    {
+     "key": "value_of_time",
+     "label": "Assumed value of time",
+     "unit": "USD/h",
+     "default": 20,
+     "min": 0,
+     "max": 200,
+     "step": 1,
+     "provenance": "user assumption"
+    },
+    {
+     "key": "shuttle_fare",
+     "label": "Electric shuttle fare",
+     "unit": "USD",
+     "default": 8,
+     "min": 0,
+     "max": 200,
+     "step": 0.5,
+     "provenance": "synthetic: declared example (not an actual shuttle fare or service)"
+    },
+    {
+     "key": "shuttle_minutes",
+     "label": "Shuttle journey duration",
+     "unit": "min",
+     "default": 50,
+     "min": 1,
+     "max": 300,
+     "step": 1,
+     "provenance": "synthetic: declared example (not an actual shuttle fare or service)"
+    },
+    {
+     "key": "air_fare",
+     "label": "Air taxi fare (one way)",
+     "unit": "USD",
+     "default": 30,
+     "min": 0,
+     "max": 500,
+     "step": 1,
+     "provenance": "air taxi fare $30 one way is the existing flagship-question value; door-to-door minutes (15 access + 10 wait + 15 ride + 10 egress) are AeroCivic's labelled assumption in lab/afford.py"
+    },
+    {
+     "key": "cab_fare",
+     "label": "Cab fare (one way)",
+     "unit": "USD",
+     "default": 62.5,
+     "min": 0,
+     "max": 500,
+     "step": 0.5,
+     "provenance": "cab fare is the midpoint of the flagship question's $100-150 round trip, halved to one way; door-to-door minutes (8 wait + 40 ride) are AeroCivic's labelled assumption in lab/afford.py"
+    }
+   ],
+   "parameter_units": {
+    "budget_usd": "USD",
+    "value_of_time": "USD/h",
+    "shuttle_fare": "USD",
+    "shuttle_minutes": "min",
+    "air_fare": "USD",
+    "cab_fare": "USD"
+   },
+   "assumptions": [
+    "Budget eligibility uses out-of-pocket fare (+ connection cost), NOT generalized cost.",
+    "Generalized cost = fare + value of time x journey hours.",
+    "No personal or student records are used."
+   ],
+   "runner": "fp_compare",
+   "supported_tools": [
+    "lab_server.mobility"
+   ],
+   "expected_output_structure": [
+    "rows",
+    "generalized_cost_difference"
+   ],
+   "expected_outcome_refs": [
+    "FP02"
+   ],
+   "evidence_references": [
+    "lab/decision_bridge.py: mobility()",
+    "lab/afford.py"
+   ],
+   "known_limitations": [
+    "Not an actual fare, schedule or validated transport service; fares and minutes are synthetic or labelled assumptions.",
+    "Not a demand forecast or fare recommendation."
+   ],
+   "implementation_status": "executable",
+   "verification_status": "verified_by_acceptance_test",
+   "execution_mode": "offline_deterministic",
+   "reset_configuration": {
+    "budget_usd": 30,
+    "value_of_time": 20,
+    "shuttle_fare": 8,
+    "shuttle_minutes": 50,
+    "air_fare": 30,
+    "cab_fare": 62.5
+   }
+  },
+  {
+   "id": "FP03",
+   "title": "Passenger pooling",
+   "question": "How would shared transportation affect passenger costs?",
+   "category": "FLORIDA POLY \u2014 Human-Centered Mobility Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical passenger and fares",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Budget eligibility uses out-of-pocket fare (+ connection cost), NOT generalized cost.",
+    "Generalized cost = fare + value of time x journey hours.",
+    "No personal or student records are used."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "FP03"
+   ],
+   "evidence_references": [
+    "lab/decision_bridge.py: mobility()",
+    "lab/afford.py"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "FP04",
+   "title": "Essential-service accessibility",
+   "question": "How could students without cars reach grocery stores, healthcare and other essential services?",
+   "category": "FLORIDA POLY \u2014 Human-Centered Mobility Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical passenger and fares",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Budget eligibility uses out-of-pocket fare (+ connection cost), NOT generalized cost.",
+    "Generalized cost = fare + value of time x journey hours.",
+    "No personal or student records are used."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "FP04"
+   ],
+   "evidence_references": [
+    "lab/decision_bridge.py: mobility()",
+    "lab/afford.py"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "FP05",
+   "title": "Regional connectivity",
+   "question": "How could Florida Poly improve connections to Lakeland?",
+   "category": "FLORIDA POLY \u2014 Human-Centered Mobility Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical passenger and fares",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Budget eligibility uses out-of-pocket fare (+ connection cost), NOT generalized cost.",
+    "Generalized cost = fare + value of time x journey hours.",
+    "No personal or student records are used."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "FP05"
+   ],
+   "evidence_references": [
+    "lab/decision_bridge.py: mobility()",
+    "lab/afford.py"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "FP06",
+   "title": "Air mobility competitiveness",
+   "question": "Under what conditions would air mobility become competitive with ground transportation?",
+   "category": "FLORIDA POLY \u2014 Human-Centered Mobility Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical passenger and fares",
+   "purpose": "Find the air-taxi fare at which air becomes equal to the ground option.",
+   "duration_seconds": 30,
+   "capabilities": [
+    "journey reversal"
+   ],
+   "inputs": [
+    {
+     "key": "budget_usd",
+     "label": "Passenger budget (out-of-pocket)",
+     "unit": "USD",
+     "default": 30,
+     "min": 0,
+     "max": 500,
+     "step": 1,
+     "provenance": "hypothetical passenger"
+    },
+    {
+     "key": "value_of_time",
+     "label": "Assumed value of time",
+     "unit": "USD/h",
+     "default": 20,
+     "min": 0,
+     "max": 200,
+     "step": 1,
+     "provenance": "user assumption"
+    },
+    {
+     "key": "shuttle_fare",
+     "label": "Electric shuttle fare",
+     "unit": "USD",
+     "default": 8,
+     "min": 0,
+     "max": 200,
+     "step": 0.5,
+     "provenance": "synthetic: declared example (not an actual shuttle fare or service)"
+    },
+    {
+     "key": "shuttle_minutes",
+     "label": "Shuttle journey duration",
+     "unit": "min",
+     "default": 50,
+     "min": 1,
+     "max": 300,
+     "step": 1,
+     "provenance": "synthetic: declared example (not an actual shuttle fare or service)"
+    },
+    {
+     "key": "air_fare",
+     "label": "Air taxi fare (one way)",
+     "unit": "USD",
+     "default": 30,
+     "min": 0,
+     "max": 500,
+     "step": 1,
+     "provenance": "air taxi fare $30 one way is the existing flagship-question value; door-to-door minutes (15 access + 10 wait + 15 ride + 10 egress) are AeroCivic's labelled assumption in lab/afford.py"
+    },
+    {
+     "key": "cab_fare",
+     "label": "Cab fare (one way)",
+     "unit": "USD",
+     "default": 62.5,
+     "min": 0,
+     "max": 500,
+     "step": 0.5,
+     "provenance": "cab fare is the midpoint of the flagship question's $100-150 round trip, halved to one way; door-to-door minutes (8 wait + 40 ride) are AeroCivic's labelled assumption in lab/afford.py"
+    }
+   ],
+   "parameter_units": {
+    "budget_usd": "USD",
+    "value_of_time": "USD/h",
+    "shuttle_fare": "USD",
+    "shuttle_minutes": "min",
+    "air_fare": "USD",
+    "cab_fare": "USD"
+   },
+   "assumptions": [
+    "Budget eligibility uses out-of-pocket fare (+ connection cost), NOT generalized cost.",
+    "Generalized cost = fare + value of time x journey hours.",
+    "No personal or student records are used."
+   ],
+   "runner": "fp_reversal",
+   "supported_tools": [
+    "lab_server.mobility"
+   ],
+   "expected_output_structure": [
+    "equal_cost_air_journey_usd",
+    "preference"
+   ],
+   "expected_outcome_refs": [
+    "FP06"
+   ],
+   "evidence_references": [
+    "lab/decision_bridge.py: mobility()",
+    "lab/afford.py"
+   ],
+   "known_limitations": [
+    "Not an actual fare, schedule or validated transport service; fares and minutes are synthetic or labelled assumptions.",
+    "Not a demand forecast or fare recommendation.",
+    "Air door-to-door minutes are assumed; a faster verified air time would change the answer."
+   ],
+   "implementation_status": "executable",
+   "verification_status": "verified_by_acceptance_test",
+   "execution_mode": "offline_deterministic",
+   "reset_configuration": {
+    "budget_usd": 30,
+    "value_of_time": 20,
+    "shuttle_fare": 8,
+    "shuttle_minutes": 50,
+    "air_fare": 30,
+    "cab_fare": 62.5
+   }
+  },
+  {
+   "id": "FP07",
+   "title": "Peak demand",
+   "question": "How would increased passenger demand affect transportation requirements?",
+   "category": "FLORIDA POLY \u2014 Human-Centered Mobility Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical passenger and fares",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Budget eligibility uses out-of-pocket fare (+ connection cost), NOT generalized cost.",
+    "Generalized cost = fare + value of time x journey hours.",
+    "No personal or student records are used."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "FP07"
+   ],
+   "evidence_references": [
+    "lab/decision_bridge.py: mobility()",
+    "lab/afford.py"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "FP08",
+   "title": "Energy price sensitivity",
+   "question": "How would changing energy costs affect mobility alternatives?",
+   "category": "FLORIDA POLY \u2014 Human-Centered Mobility Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical passenger and fares",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Budget eligibility uses out-of-pocket fare (+ connection cost), NOT generalized cost.",
+    "Generalized cost = fare + value of time x journey hours.",
+    "No personal or student records are used."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "FP08"
+   ],
+   "evidence_references": [
+    "lab/decision_bridge.py: mobility()",
+    "lab/afford.py"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "FP09",
+   "title": "Healthcare connectivity",
+   "question": "How might integrated transportation improve access to healthcare?",
+   "category": "FLORIDA POLY \u2014 Human-Centered Mobility Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical passenger and fares",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Budget eligibility uses out-of-pocket fare (+ connection cost), NOT generalized cost.",
+    "Generalized cost = fare + value of time x journey hours.",
+    "No personal or student records are used."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "FP09"
+   ],
+   "evidence_references": [
+    "lab/decision_bridge.py: mobility()",
+    "lab/afford.py"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "FP10",
+   "title": "Flood resilience",
+   "question": "How could flooding affect transportation accessibility?",
+   "category": "FLORIDA POLY \u2014 Human-Centered Mobility Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical passenger and fares",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Budget eligibility uses out-of-pocket fare (+ connection cost), NOT generalized cost.",
+    "Generalized cost = fare + value of time x journey hours.",
+    "No personal or student records are used."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "FP10"
+   ],
+   "evidence_references": [
+    "lab/decision_bridge.py: mobility()",
+    "lab/afford.py"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "FP11",
+   "title": "Integrated air-ground journeys",
+   "question": "How could ground shuttles and aircraft operate as a coordinated transportation network?",
+   "category": "FLORIDA POLY \u2014 Human-Centered Mobility Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical passenger and fares",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Budget eligibility uses out-of-pocket fare (+ connection cost), NOT generalized cost.",
+    "Generalized cost = fare + value of time x journey hours.",
+    "No personal or student records are used."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "FP11"
+   ],
+   "evidence_references": [
+    "lab/decision_bridge.py: mobility()",
+    "lab/afford.py"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  },
+  {
+   "id": "FP12",
+   "title": "Strategic investment",
+   "question": "Should Florida Poly prioritize ground transportation before aviation infrastructure?",
+   "category": "FLORIDA POLY \u2014 Human-Centered Mobility Intelligence",
+   "synthetic_data": true,
+   "scenario_label": "Synthetic scenario \u00b7 hypothetical passenger and fares",
+   "purpose": "",
+   "duration_seconds": 0,
+   "capabilities": [],
+   "inputs": [],
+   "parameter_units": {},
+   "assumptions": [
+    "Budget eligibility uses out-of-pocket fare (+ connection cost), NOT generalized cost.",
+    "Generalized cost = fare + value of time x journey hours.",
+    "No personal or student records are used."
+   ],
+   "runner": "none",
+   "supported_tools": [],
+   "expected_output_structure": [],
+   "expected_outcome_refs": [
+    "FP12"
+   ],
+   "evidence_references": [
+    "lab/decision_bridge.py: mobility()",
+    "lab/afford.py"
+   ],
+   "known_limitations": [
+    "Proposed research question: not executable in this release. No analytical result is shown."
+   ],
+   "implementation_status": "proposed",
+   "verification_status": "not_applicable_proposed",
+   "execution_mode": "none",
+   "reset_configuration": {}
+  }
+ ]
+}

@@ -1,0 +1,1326 @@
+{
+ "runs_found": [
+  "A",
+  "B_lsa",
+  "B_lsa_para",
+  "B_bge",
+  "B_bge_para"
+ ],
+ "per_question": {
+  "PBC-01": {
+   "A": {
+    "label": "Found",
+    "pages": [
+     135,
+     5,
+     136,
+     130,
+     133
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 0,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "definition",
+     "mention only (no definition cue)",
+     "related-term",
+     "related-term",
+     "related-term"
+    ]
+   },
+   "B_lsa": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     5,
+     133,
+     175
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 1,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "definition",
+     "related-term",
+     "mention only (no definition cue)",
+     "related-term",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_lsa_para": {
+    "label": "Found",
+    "pages": [
+     136,
+     135,
+     123,
+     121,
+     5
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 2,
+    "n_no_term": 2,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "related-term",
+     "definition",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "mention only (no definition cue)"
+    ]
+   },
+   "B_bge": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     133,
+     122,
+     128
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 2,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "definition",
+     "related-term",
+     "related-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge_para": {
+    "label": "Found",
+    "pages": [
+     136,
+     135,
+     57,
+     154,
+     133
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 2,
+    "n_no_term": 2,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "related-term",
+     "definition",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "related-term"
+    ]
+   }
+  },
+  "PBC-02": {
+   "A": {
+    "label": "Found",
+    "pages": [
+     135,
+     5,
+     133
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 0,
+    "n_table_like": 0,
+    "n_hits": 3,
+    "evidence_types": [
+     "definition",
+     "mention only (no definition cue)",
+     "mention only (no definition cue)"
+    ]
+   },
+   "B_lsa": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     133,
+     5,
+     123
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 2,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "definition",
+     "no spec term (retrieved only)",
+     "mention only (no definition cue)",
+     "mention only (no definition cue)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_lsa_para": {
+    "label": "Needs review",
+    "pages": [
+     86,
+     82,
+     43,
+     3,
+     40
+    ],
+    "ref_in_top5": false,
+    "ref_rank": null,
+    "n_no_term": 5,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge": {
+    "label": "Found",
+    "pages": [
+     135,
+     133,
+     136,
+     123,
+     94
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 3,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "definition",
+     "mention only (no definition cue)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge_para": {
+    "label": "Found",
+    "pages": [
+     135,
+     58,
+     33,
+     75,
+     57
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 4,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "definition",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   }
+  },
+  "PBC-03": {
+   "A": {
+    "label": "Found",
+    "pages": [
+     135,
+     5,
+     136,
+     133,
+     130
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 0,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "exact-term",
+     "related-term",
+     "exact-term",
+     "related-term"
+    ]
+   },
+   "B_lsa": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     5,
+     133,
+     55
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 1,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "related-term",
+     "exact-term",
+     "exact-term",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_lsa_para": {
+    "label": "Needs review",
+    "pages": [
+     157,
+     73,
+     82,
+     9,
+     110
+    ],
+    "ref_in_top5": false,
+    "ref_rank": null,
+    "n_no_term": 5,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     133,
+     63,
+     88
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 2,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "related-term",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge_para": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     111,
+     73,
+     124
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 3,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "related-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   }
+  },
+  "PBC-04": {
+   "A": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     133,
+     130
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 0,
+    "n_table_like": 0,
+    "n_hits": 4,
+    "evidence_types": [
+     "exact-term",
+     "related-term",
+     "exact-term",
+     "related-term"
+    ]
+   },
+   "B_lsa": {
+    "label": "Found",
+    "pages": [
+     135,
+     75,
+     5,
+     133,
+     105
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 3,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "exact-term",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_lsa_para": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     73,
+     133,
+     5
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 2,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "related-term",
+     "no spec term (retrieved only)",
+     "exact-term",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge": {
+    "label": "Found",
+    "pages": [
+     135,
+     60,
+     133,
+     75,
+     154
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 3,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "no spec term (retrieved only)",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge_para": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     26,
+     133,
+     9
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 2,
+    "n_table_like": 2,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "related-term",
+     "no spec term (retrieved only)",
+     "exact-term",
+     "no spec term (retrieved only)"
+    ]
+   }
+  },
+  "PBC-05": {
+   "A": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     133
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 0,
+    "n_table_like": 0,
+    "n_hits": 3,
+    "evidence_types": [
+     "exact-term",
+     "related-term",
+     "exact-term"
+    ]
+   },
+   "B_lsa": {
+    "label": "Found",
+    "pages": [
+     75,
+     135,
+     172,
+     190,
+     5
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 2,
+    "n_no_term": 4,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "no spec term (retrieved only)",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_lsa_para": {
+    "label": "Found",
+    "pages": [
+     136,
+     135,
+     122,
+     133,
+     88
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 2,
+    "n_no_term": 2,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "related-term",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "exact-term",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge": {
+    "label": "Found",
+    "pages": [
+     135,
+     75,
+     172,
+     190,
+     5
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 4,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge_para": {
+    "label": "Found",
+    "pages": [
+     136,
+     135,
+     125,
+     75,
+     88
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 2,
+    "n_no_term": 3,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "related-term",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   }
+  },
+  "PBC-06": {
+   "A": {
+    "label": "Found",
+    "pages": [
+     122,
+     88,
+     135,
+     5,
+     9
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 3,
+    "n_no_term": 0,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "exact-term",
+     "exact-term",
+     "exact-term",
+     "exact-term"
+    ]
+   },
+   "B_lsa": {
+    "label": "Found",
+    "pages": [
+     122,
+     9,
+     88,
+     149,
+     135
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 5,
+    "n_no_term": 0,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "exact-term",
+     "exact-term",
+     "exact-term",
+     "exact-term"
+    ]
+   },
+   "B_lsa_para": {
+    "label": "Found",
+    "pages": [
+     88,
+     9,
+     135,
+     204,
+     115
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 3,
+    "n_no_term": 2,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "exact-term",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge": {
+    "label": "Found",
+    "pages": [
+     135,
+     9,
+     63,
+     88,
+     149
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 1,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "exact-term",
+     "exact-term"
+    ]
+   },
+   "B_bge_para": {
+    "label": "Found",
+    "pages": [
+     9,
+     135,
+     88,
+     157,
+     115
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 2,
+    "n_no_term": 2,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "exact-term",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   }
+  },
+  "PBC-07": {
+   "A": {
+    "label": "Needs review",
+    "pages": [],
+    "ref_in_top5": false,
+    "ref_rank": null,
+    "n_no_term": 0,
+    "n_table_like": 0,
+    "n_hits": 0,
+    "evidence_types": []
+   },
+   "B_lsa": {
+    "label": "Needs review",
+    "pages": [
+     195,
+     193,
+     136,
+     135,
+     122
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 4,
+    "n_no_term": 5,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_lsa_para": {
+    "label": "Needs review",
+    "pages": [
+     136,
+     193,
+     135,
+     133,
+     122
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 3,
+    "n_no_term": 5,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge": {
+    "label": "Needs review",
+    "pages": [
+     135,
+     193,
+     136,
+     128,
+     195
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 5,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge_para": {
+    "label": "Needs review",
+    "pages": [
+     136,
+     193,
+     135,
+     174,
+     175
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 3,
+    "n_no_term": 5,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   }
+  },
+  "PBC-08": {
+   "A": {
+    "label": "Found",
+    "pages": [
+     135,
+     5,
+     128,
+     88,
+     149
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 0,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "exact-term",
+     "exact-term",
+     "exact-term",
+     "exact-term"
+    ]
+   },
+   "B_lsa": {
+    "label": "Found",
+    "pages": [
+     135,
+     133,
+     5,
+     136,
+     128
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 2,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "no spec term (retrieved only)",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "exact-term"
+    ]
+   },
+   "B_lsa_para": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     125,
+     174,
+     149
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 3,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "exact-term"
+    ]
+   },
+   "B_bge": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     133,
+     128,
+     155
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 3,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "exact-term",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge_para": {
+    "label": "Found",
+    "pages": [
+     135,
+     136,
+     149,
+     88,
+     125
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 2,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "no spec term (retrieved only)",
+     "exact-term",
+     "exact-term",
+     "no spec term (retrieved only)"
+    ]
+   }
+  },
+  "PBC-09": {
+   "A": {
+    "label": "Found",
+    "pages": [
+     135,
+     5,
+     136,
+     130
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 0,
+    "n_table_like": 0,
+    "n_hits": 4,
+    "evidence_types": [
+     "exact-term",
+     "exact-term",
+     "related-term",
+     "related-term"
+    ]
+   },
+   "B_lsa": {
+    "label": "Found",
+    "pages": [
+     135,
+     133,
+     136,
+     5,
+     161
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 2,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "no spec term (retrieved only)",
+     "related-term",
+     "exact-term",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_lsa_para": {
+    "label": "Found",
+    "pages": [
+     136,
+     135,
+     122,
+     133,
+     73
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 2,
+    "n_no_term": 3,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "related-term",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge": {
+    "label": "Found",
+    "pages": [
+     135,
+     133,
+     136,
+     161,
+     59
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 3,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "no spec term (retrieved only)",
+     "related-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge_para": {
+    "label": "Found",
+    "pages": [
+     136,
+     135,
+     122,
+     104,
+     111
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 2,
+    "n_no_term": 3,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "related-term",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   }
+  },
+  "PBC-10": {
+   "A": {
+    "label": "Found",
+    "pages": [
+     135,
+     5,
+     136,
+     133,
+     130
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 0,
+    "n_table_like": 0,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "exact-term",
+     "related-term",
+     "exact-term",
+     "related-term"
+    ]
+   },
+   "B_lsa": {
+    "label": "Found",
+    "pages": [
+     135,
+     133,
+     5,
+     10,
+     1
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 2,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "exact-term",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_lsa_para": {
+    "label": "Found",
+    "pages": [
+     136,
+     135,
+     133,
+     5,
+     73
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 2,
+    "n_no_term": 1,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "related-term",
+     "exact-term",
+     "exact-term",
+     "exact-term",
+     "no spec term (retrieved only)"
+    ]
+   },
+   "B_bge": {
+    "label": "Found",
+    "pages": [
+     135,
+     133,
+     1,
+     141,
+     5
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 1,
+    "n_no_term": 2,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "exact-term",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)",
+     "exact-term"
+    ]
+   },
+   "B_bge_para": {
+    "label": "Found",
+    "pages": [
+     136,
+     135,
+     133,
+     162,
+     137
+    ],
+    "ref_in_top5": true,
+    "ref_rank": 2,
+    "n_no_term": 2,
+    "n_table_like": 1,
+    "n_hits": 5,
+    "evidence_types": [
+     "related-term",
+     "exact-term",
+     "exact-term",
+     "no spec term (retrieved only)",
+     "no spec term (retrieved only)"
+    ]
+   }
+  }
+ },
+ "summary": {
+  "A": {
+   "ref_in_top5": "9/10",
+   "hits": 39,
+   "no_term_hits": 0,
+   "table_like_hits": 0,
+   "labels": {
+    "Found": 9,
+    "Needs review": 1
+   }
+  },
+  "B_lsa": {
+   "ref_in_top5": "10/10",
+   "hits": 50,
+   "no_term_hits": 22,
+   "table_like_hits": 7,
+   "labels": {
+    "Found": 9,
+    "Needs review": 1
+   },
+   "timings": {
+    "index_build_s": {
+     "Palm Beach": 0.534
+    },
+    "query_ms_mean": 3.23,
+    "query_ms_max": 3.65,
+    "n_queries": 10
+   }
+  },
+  "B_lsa_para": {
+   "ref_in_top5": "8/10",
+   "hits": 50,
+   "no_term_hits": 30,
+   "table_like_hits": 5,
+   "labels": {
+    "Found": 7,
+    "Needs review": 3
+   },
+   "timings": {
+    "index_build_s": {
+     "Palm Beach": 0.62
+    },
+    "query_ms_mean": 3.35,
+    "query_ms_max": 3.82,
+    "n_queries": 10
+   }
+  },
+  "B_bge": {
+   "ref_in_top5": "10/10",
+   "hits": 50,
+   "no_term_hits": 28,
+   "table_like_hits": 7,
+   "labels": {
+    "Found": 9,
+    "Needs review": 1
+   },
+   "timings": {
+    "index_build_s": {
+     "Palm Beach": 289.354
+    },
+    "query_ms_mean": 33.72,
+    "query_ms_max": 103.62,
+    "n_queries": 10
+   }
+  },
+  "B_bge_para": {
+   "ref_in_top5": "10/10",
+   "hits": 50,
+   "no_term_hits": 28,
+   "table_like_hits": 4,
+   "labels": {
+    "Found": 9,
+    "Needs review": 1
+   },
+   "timings": {
+    "index_build_s": {
+     "Palm Beach": 283.901
+    },
+    "query_ms_mean": 27.01,
+    "query_ms_max": 94.65,
+    "n_queries": 10
+   }
+  }
+ },
+ "jaccard_top5_mean": {
+  "A~B_lsa": 0.439,
+  "B_lsa~B_bge": 0.629,
+  "B_lsa_para~B_bge_para": 0.384,
+  "B_bge~B_bge_para": 0.29,
+  "B_lsa~B_lsa_para": 0.317,
+  "A~B_bge": 0.301
+ },
+ "label_agreement": {
+  "A~B_lsa": "10/10",
+  "B_lsa~B_bge": "10/10",
+  "B_lsa_para~B_bge_para": "8/10",
+  "B_bge~B_bge_para": "10/10",
+  "B_lsa~B_lsa_para": "8/10",
+  "A~B_bge": "10/10"
+ },
+ "label_changes_bge_vs_lsa": [],
+ "ref_lost_under_paraphrase": {
+  "B_lsa_para": [
+   "PBC-02",
+   "PBC-03"
+  ],
+  "B_bge_para": []
+ },
+ "missing_jurisdiction_rows": {
+  "A": {
+   "n": 20,
+   "all_needs_review": true,
+   "any_hits": false
+  },
+  "B_lsa": {
+   "n": 20,
+   "all_needs_review": true,
+   "any_hits": false
+  },
+  "B_lsa_para": {
+   "n": 20,
+   "all_needs_review": true,
+   "any_hits": false
+  },
+  "B_bge": {
+   "n": 20,
+   "all_needs_review": true,
+   "any_hits": false
+  },
+  "B_bge_para": {
+   "n": 20,
+   "all_needs_review": true,
+   "any_hits": false
+  }
+ },
+ "fingerprints": {
+  "A": {
+   "system": "A",
+   "spec_version": "A-v0.2",
+   "spec_hash": "bacf6bb739a3",
+   "query_set_hash": null,
+   "question_set_hash": "aa8a512bb79f",
+   "passages_sha256": "a13a147fed40",
+   "juris_sha256": "bd75092b9b77",
+   "annotations_sha256": "99ab92b4df3b",
+   "embedder": null,
+   "manifest_keys": [
+    "extractor",
+    "pages",
+    "sha256"
+   ],
+   "has_model_revision": false
+  },
+  "B_lsa": {
+   "system": "B",
+   "spec_version": "B-v0.1",
+   "spec_hash": "7ad50ad507d1",
+   "query_set_hash": "c5f31fbc736c",
+   "question_set_hash": "aa8a512bb79f",
+   "passages_sha256": "a13a147fed40",
+   "juris_sha256": "bd75092b9b77",
+   "annotations_sha256": "99ab92b4df3b",
+   "embedder": "lsa-tfidf-svd128 (scikit-learn; not a neural encoder)",
+   "manifest_keys": [
+    "extractor",
+    "sha256"
+   ],
+   "has_model_revision": false
+  },
+  "B_lsa_para": {
+   "system": "B",
+   "spec_version": "B-v0.1",
+   "spec_hash": "f1f97f8271d8",
+   "query_set_hash": "446ec9b7190d",
+   "question_set_hash": "aa8a512bb79f",
+   "passages_sha256": "a13a147fed40",
+   "juris_sha256": "bd75092b9b77",
+   "annotations_sha256": "99ab92b4df3b",
+   "embedder": "lsa-tfidf-svd128 (scikit-learn; not a neural encoder)",
+   "manifest_keys": [
+    "extractor",
+    "sha256"
+   ],
+   "has_model_revision": false
+  },
+  "B_bge": {
+   "system": "B",
+   "spec_version": "B-v0.2-bge-small",
+   "spec_hash": "7ad50ad507d1",
+   "query_set_hash": "c5f31fbc736c",
+   "question_set_hash": "aa8a512bb79f",
+   "passages_sha256": "a13a147fed40",
+   "juris_sha256": "b37314ca6020",
+   "annotations_sha256": "99ab92b4df3b",
+   "embedder": "fastembed:BAAI/bge-small-en-v1.5 (ONNX)",
+   "manifest_keys": [
+    "extractor",
+    "sha256"
+   ],
+   "has_model_revision": false
+  },
+  "B_bge_para": {
+   "system": "B",
+   "spec_version": "B-v0.2-bge-small",
+   "spec_hash": "f1f97f8271d8",
+   "query_set_hash": "446ec9b7190d",
+   "question_set_hash": "aa8a512bb79f",
+   "passages_sha256": "a13a147fed40",
+   "juris_sha256": "b37314ca6020",
+   "annotations_sha256": "99ab92b4df3b",
+   "embedder": "fastembed:BAAI/bge-small-en-v1.5 (ONNX)",
+   "manifest_keys": [
+    "extractor",
+    "sha256"
+   ],
+   "has_model_revision": false
+  }
+ },
+ "current_juris_sha256": "b37314ca6020"
+}

@@ -1,0 +1,173 @@
+{
+ "kind": "eval_pilot_audit",
+ "questions": 13,
+ "gold_problems": [],
+ "answer_in_question": [],
+ "answerable": 8,
+ "gold_reachable_by_a2_pool": 8,
+ "a1_receives_evidence": false,
+ "fact_cards_in_any_condition": false,
+ "rows": [
+  {
+   "id": "E01",
+   "type": "quote",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 6,
+   "gold_page_in_a2_pool": true,
+   "gold_pages_in_pool": 1,
+   "gold_pages": 1,
+   "gold_rank_in_scope_search_k8": [
+    2
+   ]
+  },
+  {
+   "id": "E02",
+   "type": "quote",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 6,
+   "gold_page_in_a2_pool": true,
+   "gold_pages_in_pool": 1,
+   "gold_pages": 1,
+   "gold_rank_in_scope_search_k8": [
+    1
+   ]
+  },
+  {
+   "id": "E03",
+   "type": "quote",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 6,
+   "gold_page_in_a2_pool": true,
+   "gold_pages_in_pool": 1,
+   "gold_pages": 1,
+   "gold_rank_in_scope_search_k8": [
+    1
+   ]
+  },
+  {
+   "id": "E04",
+   "type": "fact",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 3,
+   "gold_page_in_a2_pool": true,
+   "gold_pages_in_pool": 1,
+   "gold_pages": 1,
+   "gold_rank_in_scope_search_k8": [
+    1
+   ]
+  },
+  {
+   "id": "E05",
+   "type": "fact",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 3,
+   "gold_page_in_a2_pool": true,
+   "gold_pages_in_pool": 1,
+   "gold_pages": 1,
+   "gold_rank_in_scope_search_k8": [
+    1
+   ]
+  },
+  {
+   "id": "E06",
+   "type": "fact",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 3,
+   "gold_page_in_a2_pool": true,
+   "gold_pages_in_pool": 2,
+   "gold_pages": 2,
+   "gold_rank_in_scope_search_k8": [
+    3,
+    1
+   ]
+  },
+  {
+   "id": "E07",
+   "type": "fact",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 3,
+   "gold_page_in_a2_pool": true,
+   "gold_pages_in_pool": 1,
+   "gold_pages": 1,
+   "gold_rank_in_scope_search_k8": [
+    1
+   ]
+  },
+  {
+   "id": "E08",
+   "type": "fact",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 3,
+   "gold_page_in_a2_pool": true,
+   "gold_pages_in_pool": 1,
+   "gold_pages": 1,
+   "gold_rank_in_scope_search_k8": [
+    2
+   ]
+  },
+  {
+   "id": "E09",
+   "type": "abstain",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 6,
+   "local_scope_docs": [
+    "lakeland_ch14_aviation"
+   ],
+   "note": "pool contains no page that answers it (checked: no gold)",
+   "official_only_pool": false
+  },
+  {
+   "id": "E10",
+   "type": "abstain",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 3,
+   "local_scope_docs": [],
+   "note": "pool contains no page that answers it (checked: no gold)",
+   "official_only_pool": true
+  },
+  {
+   "id": "E11",
+   "type": "abstain",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 3,
+   "local_scope_docs": [],
+   "note": "pool contains no page that answers it (checked: no gold)",
+   "official_only_pool": true
+  },
+  {
+   "id": "E12",
+   "type": "abstain",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 6,
+   "local_scope_docs": [
+    "pbc_article4"
+   ],
+   "note": "pool contains no page that answers it (checked: no gold)",
+   "official_only_pool": false
+  },
+  {
+   "id": "E13",
+   "type": "abstain",
+   "gold_on_primary_page": true,
+   "answer_in_question": [],
+   "pool_pages": 6,
+   "local_scope_docs": [
+    "pbc_article4"
+   ],
+   "note": "pool contains no page that answers it (checked: no gold)",
+   "official_only_pool": false
+  }
+ ]
+}

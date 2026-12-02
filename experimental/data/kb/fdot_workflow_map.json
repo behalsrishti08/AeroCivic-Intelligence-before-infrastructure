@@ -1,0 +1,97 @@
+{
+ "id": "fdot-workflow-map",
+ "source": {
+  "doc_id": "fdot_landuse_guidebook",
+  "title": "AAM Land Use Compatibility and Site Approval Guidebook, Sept 2024",
+  "authority": "state agency guidance (not a regulation); it cites Fla. Stat. 330.30, 333 and FAC 14-60.005"
+ },
+ "note": "Maps the guidebook's approval workflow to the existing dependency-graph issue ids (lab/coordination.py). 'pdf_page' is the PDF index in our corpus; printed page = pdf_page - 3 in this file (heuristic, verify).",
+ "steps": [
+  {
+   "n": 1,
+   "step": "Local government planning: lead staff, stakeholder education, review comprehensive plan and zoning",
+   "actor": "local",
+   "issue_ids": [
+    "land-use",
+    "accessibility-community"
+   ],
+   "pdf_page": 15,
+   "printed_page": "12"
+  },
+  {
+   "n": 2,
+   "step": "Pre-application meeting; applicant provides conceptual plan; local gives application and requirements",
+   "actor": "local",
+   "issue_ids": [
+    "land-use"
+   ],
+   "pdf_page": 22
+  },
+  {
+   "n": 3,
+   "step": "Local zoning and building approval (required for public- and private-use vertiports); may be made contingent on FAA determination and FDOT site approval",
+   "actor": "local",
+   "issue_ids": [
+    "land-use",
+    "state-site-approval"
+   ],
+   "pdf_page": 21
+  },
+  {
+   "n": 4,
+   "step": "Applicant files FAA Form 7480-1 (14 CFR Part 157) to start airspace evaluation; FAA issues no objection / conditional / objection",
+   "actor": "federal",
+   "issue_ids": [
+    "landing-area-notice",
+    "airspace-notice"
+   ],
+   "pdf_page": 22
+  },
+  {
+   "n": 5,
+   "step": "FDOT site approval order (s. 330.30 F.S.; FAC 14-60.005); begins after local zoning and favorable FAA determination",
+   "actor": "state",
+   "issue_ids": [
+    "state-site-approval"
+   ],
+   "pdf_page": 22
+  },
+  {
+   "n": 6,
+   "step": "Airport hazard area zoning (Ch. 333 F.S.) required for public-use vertiports",
+   "actor": "local",
+   "issue_ids": [
+    "hazard-zones"
+   ],
+   "pdf_page": 21
+  },
+  {
+   "n": 7,
+   "step": "FDOT license (public use, annual inspection) or registration (private use, renewed every two years); construction may begin after the site approval order",
+   "actor": "state",
+   "issue_ids": [
+    "state-site-approval"
+   ],
+   "pdf_page": 21
+  },
+  {
+   "n": 8,
+   "step": "FAA protects approach/departure airspace only for public-use vertiports (private only with an instrument approach procedure)",
+   "actor": "federal",
+   "issue_ids": [
+    "airspace-notice"
+   ],
+   "pdf_page": 21
+  }
+ ],
+ "local_government_checklist": {
+  "pdf_pages": [
+   34
+  ],
+  "items": 20,
+  "file": "data/kb/fdot_local_checklist.json",
+  "note": "complete; supersedes the partial list"
+ },
+ "existing_graph_edges_documented_by_this_source": "land-use precedes state-site-approval; state-site-approval coordinates_with landing-area-notice (already in coordination.EDGES).",
+ "does_not_substitute_for": "local land development code (use tables, setbacks, conditional-use rules)"
+}

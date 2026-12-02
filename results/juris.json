@@ -1,0 +1,19 @@
+{
+ "Palm Beach": {
+  "documents": [
+   "pbc_article4"
+  ],
+  "required_documents": [
+   "Article 4 Use Regulations"
+  ],
+  "coverage_verified": false,
+  "document_meta": {
+   "pbc_article4": {
+    "stated_version": "Supplement No. 32, printed 10/25 (per document)",
+    "retrieved": "file received 2026-11-23; original download date not recorded",
+    "source_url": "https://pbc.gov/uldc/pdf/Article4.pdf"
+   }
+  },
+  "superseded_documents": []
+ }
+}

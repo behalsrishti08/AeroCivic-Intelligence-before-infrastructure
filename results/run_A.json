@@ -1,0 +1,779 @@
+{
+ "system": "A",
+ "spec_version": "A-v0.2",
+ "spec_hash": "bacf6bb739a3",
+ "k": 5,
+ "generated": "2026-11-24T01:24:44+00:00",
+ "inputs": {
+  "passages_sha256": "a13a147fed40ab6356337c92391c0179312e66d0aeb1cf5d6fbfa3c6c14b5414",
+  "juris_sha256": "bd75092b9b774b2f091842f045e5191fa6581f9b8367f8e0b15baa95fa623ff2",
+  "annotations_sha256_at_run": "99ab92b4df3bb523d2c45b635cb25d1279440a3b8e483e9387e7b1b887e4ff6a",
+  "question_set_hash": "aa8a512bb79f",
+  "corpus_manifest": {
+   "pbc_article4": {
+    "sha256": "3fc0558093bac76116300bdb84c07757b0404c5d77a118f5dc360b72feb2b951",
+    "pages": 207,
+    "extractor": "pdftotext-layout"
+   }
+  },
+  "coverage": {
+   "Palm Beach": {
+    "documents": [
+     "pbc_article4"
+    ],
+    "required": [
+     "Article 4 Use Regulations"
+    ],
+    "coverage_verified": false,
+    "covered": false
+   }
+  }
+ },
+ "results": [
+  {
+   "id": "LAK-01",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-02",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-03",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-04",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-05",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-06",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-07",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-08",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-09",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-10",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-01",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-02",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-03",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-04",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-05",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-06",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-07",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-08",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-09",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-10",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "PBC-01",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 49.892,
+     "evidence_type": "definition",
+     "exact": [
+      "vertiport"
+     ],
+     "related": [
+      "heliport",
+      "helipad",
+      "rotorcraft",
+      "helicopter",
+      "vertical take-off",
+      "landing area"
+     ],
+     "snippet": "entary Use Standards for Specific Uses 1. Airport a. Definition Any facility designed to accommodate landing or take-off operations of aircraft. 2. Heliport or Vertiport a. Definition A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures,"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 5,
+     "score": 15.978,
+     "evidence_type": "mention only (no definition cue)",
+     "exact": [],
+     "related": [
+      "heliport",
+      "vertiport"
+     ],
+     "snippet": "Airport ................................................................................................................................................ 135 2. Heliport or Vertiport .......................................................................................................................... 135 3. Landing Strip .."
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 14.05,
+     "evidence_type": "related-term",
+     "exact": [],
+     "related": [
+      "aircraft landing",
+      "landing area"
+     ],
+     "snippet": "l buildings, structures, and aircraft parked onshore shall be located a minimum distance from all property lines of at least 50 feet. g. Landing Operations All aircraft landings shall be performed under Visual Flying Rules (VFR) and shall not be conducted during the hours between sunset and sunrise. h. Parking Shore facilities shall pr"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 130,
+     "score": 5.0,
+     "evidence_type": "related-term",
+     "exact": [],
+     "related": [
+      "aviation facilit*"
+     ],
+     "snippet": "ility shall be prohibited in the LSA except for use by schools or located in the United Technologies Corporation Protection Overlay or the North County General Aviation Facility. b) If a package treatment facility is proposed to be developed in the LSA, confirmation shall be provided from the PBCHD that use of a package treatment plan"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 3.646,
+     "evidence_type": "related-term",
+     "exact": [],
+     "related": [
+      "heliport"
+     ],
+     "snippet": "- - A - - - - - - - - - - - A A A Airport 1 - - - - - - - - - A A A - - A - A - - - - - - - - - - - - - - - - - - - - - - - - - A A A A - A - - - A - - D D P D Heliport 2 - - - - - - A - - A A A - - A A A - - - - - - - - A A A - - - - - - - - - - - - - - - A - - - - - - - - - - - A A A Landing Strip 3 - - - - - - - - - A A A -"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false
+  },
+  {
+   "id": "PBC-02",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 49.111,
+     "evidence_type": "definition",
+     "exact": [
+      "heliport"
+     ],
+     "related": [
+      "rotorcraft",
+      "helicopter",
+      "helipad"
+     ],
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall comply with the following standards: 1. Setba"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 5,
+     "score": 10.308,
+     "evidence_type": "mention only (no definition cue)",
+     "exact": [],
+     "related": [
+      "heliport"
+     ],
+     "snippet": "Airport ................................................................................................................................................ 135 2. Heliport or Vertiport .......................................................................................................................... 135 3. Landing Strip .."
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 7.291,
+     "evidence_type": "mention only (no definition cue)",
+     "exact": [],
+     "related": [
+      "heliport"
+     ],
+     "snippet": "- - A - - - - - - - - - - - A A A Airport 1 - - - - - - - - - A A A - - A - A - - - - - - - - - - - - - - - - - - - - - - - - - A A A A - A - - - A - - D D P D Heliport 2 - - - - - - A - - A A A - - A A A - - - - - - - - A A A - - - - - - - - - - - - - - - A - - - - - - - - - - - A A A Landing Strip 3 - - - - - - - - - A A A -"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false
+  },
+  {
+   "id": "PBC-03",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 66.633,
+     "evidence_type": "exact-term",
+     "exact": [
+      "vertiport",
+      "heliport",
+      "helipad"
+     ],
+     "related": [
+      "rotorcraft",
+      "helicopter",
+      "vertical take-off",
+      "landing area"
+     ],
+     "snippet": "entary Use Standards for Specific Uses 1. Airport a. Definition Any facility designed to accommodate landing or take-off operations of aircraft. 2. Heliport or Vertiport a. Definition A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures,"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 5,
+     "score": 20.276,
+     "evidence_type": "exact-term",
+     "exact": [
+      "vertiport",
+      "heliport"
+     ],
+     "related": [],
+     "snippet": "............................................................................................................................................ 135 2. Heliport or Vertiport .......................................................................................................................... 135 3. Landing Strip ..............."
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 15.103,
+     "evidence_type": "related-term",
+     "exact": [],
+     "related": [
+      "aircraft landing",
+      "landing area"
+     ],
+     "snippet": "l buildings, structures, and aircraft parked onshore shall be located a minimum distance from all property lines of at least 50 feet. g. Landing Operations All aircraft landings shall be performed under Visual Flying Rules (VFR) and shall not be conducted during the hours between sunset and sunrise. h. Parking Shore facilities shall pr"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 8.94,
+     "evidence_type": "exact-term",
+     "exact": [
+      "heliport"
+     ],
+     "related": [],
+     "snippet": "- - A - - - - - - - - - - - A A A Airport 1 - - - - - - - - - A A A - - A - A - - - - - - - - - - - - - - - - - - - - - - - - - A A A A - A - - - A - - D D P D Heliport 2 - - - - - - A - - A A A - - A A A - - - - - - - - A A A - - - - - - - - - - - - - - - A - - - - - - - - - - - A A A Landing Strip 3 - - - - - - - - - A A A -"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 130,
+     "score": 6.614,
+     "evidence_type": "related-term",
+     "exact": [],
+     "related": [
+      "aviation facilit*"
+     ],
+     "snippet": "ility shall be prohibited in the LSA except for use by schools or located in the United Technologies Corporation Protection Overlay or the North County General Aviation Facility. b) If a package treatment facility is proposed to be developed in the LSA, confirmation shall be provided from the PBCHD that use of a package treatment plan"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false
+  },
+  {
+   "id": "PBC-04",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 68.146,
+     "evidence_type": "exact-term",
+     "exact": [
+      "vertiport",
+      "heliport",
+      "helipad"
+     ],
+     "related": [
+      "rotorcraft",
+      "helicopter",
+      "vertical take-off",
+      "landing area"
+     ],
+     "snippet": "entary Use Standards for Specific Uses 1. Airport a. Definition Any facility designed to accommodate landing or take-off operations of aircraft. 2. Heliport or Vertiport a. Definition A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures,"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 15.247,
+     "evidence_type": "related-term",
+     "exact": [],
+     "related": [
+      "aircraft landing",
+      "landing area"
+     ],
+     "snippet": "l buildings, structures, and aircraft parked onshore shall be located a minimum distance from all property lines of at least 50 feet. g. Landing Operations All aircraft landings shall be performed under Visual Flying Rules (VFR) and shall not be conducted during the hours between sunset and sunrise. h. Parking Shore facilities shall pr"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 8.71,
+     "evidence_type": "exact-term",
+     "exact": [
+      "heliport"
+     ],
+     "related": [],
+     "snippet": "- - A - - - - - - - - - - - A A A Airport 1 - - - - - - - - - A A A - - A - A - - - - - - - - - - - - - - - - - - - - - - - - - A A A A - A - - - A - - D D P D Heliport 2 - - - - - - A - - A A A - - A A A - - - - - - - - A A A - - - - - - - - - - - - - - - A - - - - - - - - - - - A A A Landing Strip 3 - - - - - - - - - A A A -"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 130,
+     "score": 5.281,
+     "evidence_type": "related-term",
+     "exact": [],
+     "related": [
+      "aviation facilit*"
+     ],
+     "snippet": "ility shall be prohibited in the LSA except for use by schools or located in the United Technologies Corporation Protection Overlay or the North County General Aviation Facility. b) If a package treatment facility is proposed to be developed in the LSA, confirmation shall be provided from the PBCHD that use of a package treatment plan"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false
+  },
+  {
+   "id": "PBC-05",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 66.849,
+     "evidence_type": "exact-term",
+     "exact": [
+      "vertiport",
+      "heliport",
+      "helipad"
+     ],
+     "related": [
+      "rotorcraft",
+      "helicopter",
+      "vertical take-off",
+      "landing area"
+     ],
+     "snippet": "entary Use Standards for Specific Uses 1. Airport a. Definition Any facility designed to accommodate landing or take-off operations of aircraft. 2. Heliport or Vertiport a. Definition A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures,"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 14.395,
+     "evidence_type": "related-term",
+     "exact": [],
+     "related": [
+      "aircraft landing",
+      "landing area"
+     ],
+     "snippet": "l buildings, structures, and aircraft parked onshore shall be located a minimum distance from all property lines of at least 50 feet. g. Landing Operations All aircraft landings shall be performed under Visual Flying Rules (VFR) and shall not be conducted during the hours between sunset and sunrise. h. Parking Shore facilities shall pr"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 8.324,
+     "evidence_type": "exact-term",
+     "exact": [
+      "heliport"
+     ],
+     "related": [],
+     "snippet": "- - A - - - - - - - - - - - A A A Airport 1 - - - - - - - - - A A A - - A - A - - - - - - - - - - - - - - - - - - - - - - - - - A A A A - A - - - A - - D D P D Heliport 2 - - - - - - A - - A A A - - A A A - - - - - - - - A A A - - - - - - - - - - - - - - - A - - - - - - - - - - - A A A Landing Strip 3 - - - - - - - - - A A A -"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false
+  },
+  {
+   "id": "PBC-06",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 122,
+     "score": 20.697,
+     "evidence_type": "exact-term",
+     "exact": [
+      "airport"
+     ],
+     "related": [
+      "runway"
+     ],
+     "snippet": "d-spreading site, injection well, or surface impoundment. b. SWA Permit Prior to operation of the facility, the owner or operator shall obtain a SWA Permit. c. Airport Land Use Compatibility Zoning 1) New Landfills are prohibited, and existing Landfills within the following areas are restricted pursuant to Art. 16.C.1.E, Gene"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 88,
+     "score": 12.95,
+     "evidence_type": "exact-term",
+     "exact": [
+      "airport"
+     ],
+     "related": [
+      "aviation"
+     ],
+     "snippet": "ch anchor base, and each tower accessory building to limit access. (5) Sign-Off The School Board shall provide a written sign-off from the County Department of Airports stating the tower will not encroach into any public or private airport approach space as established by the Federal Aviation Administration. (6) Removal Obsole"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 12.633,
+     "evidence_type": "exact-term",
+     "exact": [
+      "airport"
+     ],
+     "related": [
+      "aviation"
+     ],
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall comply with the following standard"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 5,
+     "score": 11.96,
+     "evidence_type": "exact-term",
+     "exact": [
+      "airport"
+     ],
+     "related": [
+      "aviation"
+     ],
+     "snippet": "............................. 135 C. Definitions and Supplementary Use Standards for Specific Uses ..................................................... 135 1. Airport ................................................................................................................................................ 135 2. Helipor"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 9,
+     "score": 11.604,
+     "evidence_type": "exact-term",
+     "exact": [
+      "airport"
+     ],
+     "related": [],
+     "snippet": "an Overlay, then additional requirements and limitations may apply to those uses additional to the regulations under the Supplementary Use Standards. Section 5 Airport Zones Uses in Airport Zones may be further restricted or subject to special regulations as specified in Art. 16, Airport Regulations. Section 6 Specific Regula"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false
+  },
+  {
+   "id": "PBC-07",
+   "jurisdiction": "Palm Beach",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "note": "no hit, but corpus coverage is not verified, so absence is not concluded"
+  },
+  {
+   "id": "PBC-08",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 37.577,
+     "evidence_type": "exact-term",
+     "exact": [
+      "faa",
+      "fdot"
+     ],
+     "related": [
+      "federal",
+      "florida statutes"
+     ],
+     "snippet": "ctures. Hangars accessory to an Agriculturally Classified Use as established by State Statutes shall be located on parcels containing a minimum of 20 acres. 4. FAA and FDOT Requirements DRO and Class A Conditional Use approvals as related to FAA and FDOT requirements shall be in accordance with F.S. \u00a7 125.022(4), Developm"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 5,
+     "score": 32.812,
+     "evidence_type": "exact-term",
+     "exact": [
+      "faa",
+      "fdot",
+      "department of transportation"
+     ],
+     "related": [],
+     "snippet": ". Hangars .............................................................................................................................................. 135 4. FAA and FDOT Requirements ......................................................................................................... 135 C. Definitions and Suppleme"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 128,
+     "score": 12.897,
+     "evidence_type": "exact-term",
+     "exact": [
+      "faa"
+     ],
+     "related": [
+      "federal"
+     ],
+     "snippet": "re the safety of low-flying aircraft, any application shall demonstrate compliance with 14 CFR \u00a7 77.9 and notification requirements to the Administrator of the FAA. In the event there are no applicable FAA requirements for safety markings of Wind Turbines or MET Towers the following safety marking requirements shall be ap"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 88,
+     "score": 12.257,
+     "evidence_type": "exact-term",
+     "exact": [
+      "federal aviation"
+     ],
+     "related": [
+      "federal"
+     ],
+     "snippet": "ten sign-off from the County Department of Airports stating the tower will not encroach into any public or private airport approach space as established by the Federal Aviation Administration. (6) Removal Obsolete or abandoned towers shall be removed within 12 months of cessation of use. 5) Setbacks Setbacks for Public Schools shall b"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 149,
+     "score": 9.994,
+     "evidence_type": "exact-term",
+     "exact": [
+      "faa"
+     ],
+     "related": [
+      "federal"
+     ],
+     "snippet": "that structure is an integral element of a principal building or structure. 9. Lighting The least intensive nighttime method of illumination acceptable to the FAA shall be utilized. To the extent possible, strobe lighting or similar types of lighting shall not be utilized. All required lighting shall be maintained on an"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false
+  },
+  {
+   "id": "PBC-09",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 67.121,
+     "evidence_type": "exact-term",
+     "exact": [
+      "vertiport",
+      "heliport",
+      "helipad"
+     ],
+     "related": [
+      "rotorcraft",
+      "helicopter",
+      "vertical take-off",
+      "landing area"
+     ],
+     "snippet": "entary Use Standards for Specific Uses 1. Airport a. Definition Any facility designed to accommodate landing or take-off operations of aircraft. 2. Heliport or Vertiport a. Definition A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures,"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 5,
+     "score": 23.252,
+     "evidence_type": "exact-term",
+     "exact": [
+      "vertiport",
+      "heliport"
+     ],
+     "related": [],
+     "snippet": "............................................................................................................................................ 135 2. Heliport or Vertiport .......................................................................................................................... 135 3. Landing Strip ..............."
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 17.367,
+     "evidence_type": "related-term",
+     "exact": [],
+     "related": [
+      "aircraft landing",
+      "landing area"
+     ],
+     "snippet": "l buildings, structures, and aircraft parked onshore shall be located a minimum distance from all property lines of at least 50 feet. g. Landing Operations All aircraft landings shall be performed under Visual Flying Rules (VFR) and shall not be conducted during the hours between sunset and sunrise. h. Parking Shore facilities shall pr"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 130,
+     "score": 7.056,
+     "evidence_type": "related-term",
+     "exact": [],
+     "related": [
+      "aviation facilit*"
+     ],
+     "snippet": "ility shall be prohibited in the LSA except for use by schools or located in the United Technologies Corporation Protection Overlay or the North County General Aviation Facility. b) If a package treatment facility is proposed to be developed in the LSA, confirmation shall be provided from the PBCHD that use of a package treatment plan"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false
+  },
+  {
+   "id": "PBC-10",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 65.962,
+     "evidence_type": "exact-term",
+     "exact": [
+      "vertiport",
+      "heliport",
+      "helipad"
+     ],
+     "related": [
+      "rotorcraft",
+      "helicopter",
+      "vertical take-off",
+      "landing area"
+     ],
+     "snippet": "entary Use Standards for Specific Uses 1. Airport a. Definition Any facility designed to accommodate landing or take-off operations of aircraft. 2. Heliport or Vertiport a. Definition A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures,"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 5,
+     "score": 20.277,
+     "evidence_type": "exact-term",
+     "exact": [
+      "vertiport",
+      "heliport"
+     ],
+     "related": [],
+     "snippet": "............................................................................................................................................ 135 2. Heliport or Vertiport .......................................................................................................................... 135 3. Landing Strip ..............."
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 13.927,
+     "evidence_type": "related-term",
+     "exact": [],
+     "related": [
+      "aircraft landing",
+      "landing area"
+     ],
+     "snippet": "l buildings, structures, and aircraft parked onshore shall be located a minimum distance from all property lines of at least 50 feet. g. Landing Operations All aircraft landings shall be performed under Visual Flying Rules (VFR) and shall not be conducted during the hours between sunset and sunrise. h. Parking Shore facilities shall pr"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 8.063,
+     "evidence_type": "exact-term",
+     "exact": [
+      "heliport"
+     ],
+     "related": [],
+     "snippet": "- - A - - - - - - - - - - - A A A Airport 1 - - - - - - - - - A A A - - A - A - - - - - - - - - - - - - - - - - - - - - - - - - A A A A - A - - - A - - D D P D Heliport 2 - - - - - - A - - A A A - - A A A - - - - - - - - A A A - - - - - - - - - - - - - - - A - - - - - - - - - - - A A A Landing Strip 3 - - - - - - - - - A A A -"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 130,
+     "score": 5.001,
+     "evidence_type": "related-term",
+     "exact": [],
+     "related": [
+      "aviation facilit*"
+     ],
+     "snippet": "ility shall be prohibited in the LSA except for use by schools or located in the United Technologies Corporation Protection Overlay or the North County General Aviation Facility. b) If a package treatment facility is proposed to be developed in the LSA, confirmation shall be provided from the PBCHD that use of a package treatment plan"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false
+  }
+ ]
+}

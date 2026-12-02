@@ -1,0 +1,1043 @@
+{
+ "Palm Beach": {
+  "kind": "baseline_vs_agentic_offline",
+  "jurisdiction": "Palm Beach",
+  "engine": "local-shim",
+  "planners": {
+   "baseline_rag_single_search": "RulePlanner",
+   "agentic_offline_standin": "StakeholderPlanner"
+  },
+  "results": {
+   "baseline_rag_single_search": {
+    "rows": [
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 0,
+      "uncaptured_provisions": 6,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 7,
+      "question_id": "airspace-notice"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 0,
+      "uncaptured_provisions": 1,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 7,
+      "question_id": "landing-area-notice"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 0,
+      "uncaptured_provisions": 7,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 7,
+      "question_id": "design-criteria"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 0,
+      "uncaptured_provisions": 8,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 7,
+      "question_id": "land-use"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 0,
+      "uncaptured_provisions": 8,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 7,
+      "question_id": "hazard-zones"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 0,
+      "uncaptured_provisions": 3,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 7,
+      "question_id": "noise-environment"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 0,
+      "uncaptured_provisions": 3,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 7,
+      "question_id": "power-charging"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 0,
+      "uncaptured_provisions": 5,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 7,
+      "question_id": "ground-access"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 0,
+      "uncaptured_provisions": 6,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 7,
+      "question_id": "accessibility-community"
+     }
+    ],
+    "totals": {
+     "pages": 45,
+     "gaps": 0,
+     "uncaptured_provisions": 47,
+     "tool_calls": 9,
+     "official_source_lookups": 0,
+     "planner_calls": 0,
+     "cost_usd": 0.0,
+     "questions": 9
+    }
+   },
+   "agentic_offline_standin": {
+    "rows": [
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 0,
+      "uncaptured_provisions": 6,
+      "tool_calls": 3,
+      "tools": [
+       "list_xrefs",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 13,
+      "question_id": "airspace-notice"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 1,
+      "uncaptured_provisions": 1,
+      "tool_calls": 3,
+      "tools": [
+       "list_xrefs",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 13,
+      "question_id": "landing-area-notice"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 1,
+      "uncaptured_provisions": 7,
+      "tool_calls": 3,
+      "tools": [
+       "list_xrefs",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 13,
+      "question_id": "design-criteria"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 1,
+      "uncaptured_provisions": 8,
+      "tool_calls": 3,
+      "tools": [
+       "list_xrefs",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 13,
+      "question_id": "land-use"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 1,
+      "uncaptured_provisions": 8,
+      "tool_calls": 3,
+      "tools": [
+       "list_xrefs",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 13,
+      "question_id": "hazard-zones"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 1,
+      "uncaptured_provisions": 3,
+      "tool_calls": 3,
+      "tools": [
+       "list_xrefs",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 13,
+      "question_id": "noise-environment"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 0,
+      "uncaptured_provisions": 3,
+      "tool_calls": 3,
+      "tools": [
+       "list_xrefs",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 13,
+      "question_id": "power-charging"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 1,
+      "uncaptured_provisions": 5,
+      "tool_calls": 3,
+      "tools": [
+       "list_xrefs",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 13,
+      "question_id": "ground-access"
+     },
+     {
+      "status": "evidence_found",
+      "pages": 5,
+      "docs": 1,
+      "gaps": 0,
+      "uncaptured_provisions": 6,
+      "tool_calls": 3,
+      "tools": [
+       "list_xrefs",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 13,
+      "question_id": "accessibility-community"
+     }
+    ],
+    "totals": {
+     "pages": 45,
+     "gaps": 6,
+     "uncaptured_provisions": 47,
+     "tool_calls": 27,
+     "official_source_lookups": 9,
+     "planner_calls": 0,
+     "cost_usd": 0.0,
+     "questions": 9
+    }
+   }
+  },
+  "reading": "Counts of what was retrieved or surfaced. Not accuracy. No gold labels exist and no independent human evaluation has been done. Offline planners are deterministic stand-ins, not Gemini.",
+  "model_calls": 0
+ },
+ "Orlando": {
+  "kind": "baseline_vs_agentic_offline",
+  "jurisdiction": "Orlando",
+  "engine": "local-shim",
+  "planners": {
+   "baseline_rag_single_search": "RulePlanner",
+   "agentic_offline_standin": "StakeholderPlanner"
+  },
+  "results": {
+   "baseline_rag_single_search": {
+    "rows": [
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "airspace-notice"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "landing-area-notice"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "design-criteria"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "land-use"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "hazard-zones"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "noise-environment"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "power-charging"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "ground-access"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "accessibility-community"
+     }
+    ],
+    "totals": {
+     "pages": 0,
+     "gaps": 9,
+     "uncaptured_provisions": 0,
+     "tool_calls": 9,
+     "official_source_lookups": 0,
+     "planner_calls": 0,
+     "cost_usd": 0.0,
+     "questions": 9
+    }
+   },
+   "agentic_offline_standin": {
+    "rows": [
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "airspace-notice"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "landing-area-notice"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "design-criteria"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "land-use"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "hazard-zones"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "noise-environment"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "power-charging"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "ground-access"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "accessibility-community"
+     }
+    ],
+    "totals": {
+     "pages": 0,
+     "gaps": 18,
+     "uncaptured_provisions": 0,
+     "tool_calls": 27,
+     "official_source_lookups": 9,
+     "planner_calls": 0,
+     "cost_usd": 0.0,
+     "questions": 9
+    }
+   }
+  },
+  "reading": "Counts of what was retrieved or surfaced. Not accuracy. No gold labels exist and no independent human evaluation has been done. Offline planners are deterministic stand-ins, not Gemini.",
+  "model_calls": 0
+ },
+ "Lakeland": {
+  "kind": "baseline_vs_agentic_offline",
+  "jurisdiction": "Lakeland",
+  "engine": "local-shim",
+  "planners": {
+   "baseline_rag_single_search": "RulePlanner",
+   "agentic_offline_standin": "StakeholderPlanner"
+  },
+  "results": {
+   "baseline_rag_single_search": {
+    "rows": [
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "airspace-notice"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "landing-area-notice"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "design-criteria"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "land-use"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "hazard-zones"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "noise-environment"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "power-charging"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "ground-access"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 1,
+      "uncaptured_provisions": 0,
+      "tool_calls": 1,
+      "tools": [
+       "search_pages"
+      ],
+      "official_source_lookups": 0,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 6,
+      "question_id": "accessibility-community"
+     }
+    ],
+    "totals": {
+     "pages": 0,
+     "gaps": 9,
+     "uncaptured_provisions": 0,
+     "tool_calls": 9,
+     "official_source_lookups": 0,
+     "planner_calls": 0,
+     "cost_usd": 0.0,
+     "questions": 9
+    }
+   },
+   "agentic_offline_standin": {
+    "rows": [
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "airspace-notice"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "landing-area-notice"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "design-criteria"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "land-use"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "hazard-zones"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "noise-environment"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "power-charging"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "ground-access"
+     },
+     {
+      "status": "evidence_gap",
+      "pages": 0,
+      "docs": 0,
+      "gaps": 2,
+      "uncaptured_provisions": 0,
+      "tool_calls": 3,
+      "tools": [
+       "check_coverage",
+       "official_sources",
+       "search_pages"
+      ],
+      "official_source_lookups": 1,
+      "planner_calls": 0,
+      "cost_usd": 0.0,
+      "trace_events": 12,
+      "question_id": "accessibility-community"
+     }
+    ],
+    "totals": {
+     "pages": 0,
+     "gaps": 18,
+     "uncaptured_provisions": 0,
+     "tool_calls": 27,
+     "official_source_lookups": 9,
+     "planner_calls": 0,
+     "cost_usd": 0.0,
+     "questions": 9
+    }
+   }
+  },
+  "reading": "Counts of what was retrieved or surfaced. Not accuracy. No gold labels exist and no independent human evaluation has been done. Offline planners are deterministic stand-ins, not Gemini.",
+  "model_calls": 0
+ }
+}

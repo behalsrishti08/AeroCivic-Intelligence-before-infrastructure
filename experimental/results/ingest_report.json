@@ -1,0 +1,189 @@
+{
+ "at": "2026-11-28T07:32:01Z",
+ "dry_run": false,
+ "items": [
+  {
+   "id": "fdot-business-plan",
+   "action": "ingest_local",
+   "expected_filename": "fdot-aam-business-plan-_nov_2025_final.pdf",
+   "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/aviation/aam/fdot-aam-business-plan-_nov_2025_final.pdf",
+   "where": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/aviation/aam/fdot-aam-business-plan-_nov_2025_final.pdf",
+   "result": {
+    "pages": 25,
+    "basis": "pdf_page",
+    "sha256": "93194a50ef6e",
+    "printed_labels": 23
+   }
+  },
+  {
+   "id": "fdot-aam-exec-summary",
+   "action": "blocked_reuse_not_reviewed",
+   "expected_filename": "fdot_aam_exec_summary.pdf",
+   "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/aviation/fdot-aam-executive-summary---june-28-2022-final.pdf",
+   "where": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/aviation/fdot-aam-executive-summary---june-28-2022-final.pdf",
+   "result": null
+  },
+  {
+   "id": "fdot-aamwg-report",
+   "action": "blocked_reuse_not_reviewed",
+   "expected_filename": "fdot_aamwg_report.pdf",
+   "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/aviation/pdfs/fdot-aamwg-final-report---august-10-2023.pdf",
+   "where": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/aviation/pdfs/fdot-aamwg-final-report---august-10-2023.pdf",
+   "result": null
+  },
+  {
+   "id": "fdot-landuse-guidebook",
+   "action": "ingest_local",
+   "expected_filename": "fdot-aam-land-use-compatibility-and-site-approval-guidebook---sept-2024-final.pdf",
+   "url": "",
+   "where": "https://fdot.gov/aviation/advanced-air-mobility (find 'Land Use Compatibility and Site Approval Guidebook', Sept 2024)",
+   "result": {
+    "pages": 39,
+    "basis": "pdf_page",
+    "sha256": "4269c2d61a68",
+    "printed_labels": 37
+   }
+  },
+  {
+   "id": "faa-eb105a",
+   "action": "ingest_local",
+   "expected_filename": "eb_105a_vertiports.pdf",
+   "url": "https://www.faa.gov/airports/engineering/engineering_briefs/eb_105a_vertiports",
+   "where": "https://www.faa.gov/airports/engineering/engineering_briefs/eb_105a_vertiports",
+   "result": {
+    "pages": 67,
+    "basis": "pdf_page",
+    "sha256": "4eaa3696d9e5",
+    "printed_labels": 65
+   }
+  },
+  {
+   "id": "faa-ac-150-5390-4",
+   "action": "blocked_reuse_not_reviewed",
+   "expected_filename": "faa_ac_150_5390_4.html",
+   "url": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1045778",
+   "where": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1045778",
+   "result": null
+  },
+  {
+   "id": "palm-beach-uldc-art4",
+   "action": "already_ingested",
+   "expected_filename": "pbc_article4.pdf",
+   "url": "https://pbc.gov/uldc/pdf/Article4.pdf",
+   "where": "https://pbc.gov/uldc/pdf/Article4.pdf",
+   "result": null
+  },
+  {
+   "id": "palm-beach-uldc-art5",
+   "action": "blocked_reuse_not_reviewed",
+   "expected_filename": "pbc_article5.pdf",
+   "url": "https://pbc.gov/uldc/pdf/Article5.pdf",
+   "where": "https://pbc.gov/uldc/pdf/Article5.pdf",
+   "result": null
+  },
+  {
+   "id": "palm-beach-uldc-art3",
+   "action": "blocked_reuse_not_reviewed",
+   "expected_filename": "pbc_article3.pdf",
+   "url": "https://pbc.gov/uldc/pdf/Article3.pdf",
+   "where": "https://pbc.gov/uldc/pdf/Article3.pdf",
+   "result": null
+  },
+  {
+   "id": "pbc-uldc-art16",
+   "action": "missing_manual_file",
+   "expected_filename": "pbc_article16.pdf",
+   "url": "",
+   "where": "https://discover.pbc.gov/pzb/zoning/Pages/ULDC.aspx (Article 16 PDF link)",
+   "result": null
+  },
+  {
+   "id": "orlando-aam-env-memo",
+   "action": "blocked_reuse_not_reviewed",
+   "expected_filename": "orlando_aam_env_memo.pdf",
+   "url": "https://orlando.gov/files/sharedassets/public/v/1/initiatives/future-ready/aam-transportation-environmental-tech-memo.pdf",
+   "where": "https://orlando.gov/files/sharedassets/public/v/1/initiatives/future-ready/aam-transportation-environmental-tech-memo.pdf",
+   "result": null
+  },
+  {
+   "id": "orlando-ldc",
+   "action": "missing_manual_file",
+   "expected_filename": "orlando_ldc.pdf",
+   "url": "",
+   "where": "Orlando Land Development Code via the City's Planning / Municode page (print or save chapters as PDF)",
+   "result": null
+  },
+  {
+   "id": "orange-aam-feasibility-2026",
+   "action": "blocked_reuse_not_reviewed",
+   "expected_filename": "orange_aam_feasibility_2026.pdf",
+   "url": "https://www.orangecountyfl.net/Portals/0/Library/Innovation/docs/AAM%20Recommendations%20Report%20v4%20clean.pdf",
+   "where": "https://www.orangecountyfl.net/Portals/0/Library/Innovation/docs/AAM%20Recommendations%20Report%20v4%20clean.pdf",
+   "result": null
+  },
+  {
+   "id": "lakeland-ldc",
+   "action": "blocked_reuse_not_reviewed",
+   "expected_filename": "lakeland_ldc.pdf",
+   "url": "https://lakelandgov.net/media/2871/article-4-general-site-development-standards.pdf",
+   "where": "https://lakelandgov.net/media/2871/article-4-general-site-development-standards.pdf",
+   "result": null
+  },
+  {
+   "id": "lakeland-ldc-other",
+   "action": "missing_manual_file",
+   "expected_filename": "lakeland_ldc_other.pdf",
+   "url": "",
+   "where": "Lakeland LDC articles via Municode or lakelandgov.net (save as PDF)",
+   "result": null
+  },
+  {
+   "id": "lakeland-comp-plan",
+   "action": "blocked_reuse_not_reviewed",
+   "expected_filename": "lakeland_comp_plan.pdf",
+   "url": "https://www.lakelandgov.net/media/22876/comp-plan_effective-01-20-26_ord-6132__.pdf",
+   "where": "https://www.lakelandgov.net/media/22876/comp-plan_effective-01-20-26_ord-6132__.pdf",
+   "result": null
+  },
+  {
+   "id": "polk-ldc",
+   "action": "missing_manual_file",
+   "expected_filename": "polk_ldc.pdf",
+   "url": "",
+   "where": "https://www.polkfl.gov/?p=376 (follow the LDC link; save PDF)",
+   "result": null
+  },
+  {
+   "id": "nasa-vertiport-considerations",
+   "action": "ingest_local",
+   "expected_filename": "Vertiport Considerations Paper Final v2.pdf",
+   "url": "",
+   "where": "",
+   "result": {
+    "pages": 26,
+    "basis": "pdf_page",
+    "sha256": "9f454768997f",
+    "printed_labels": 22
+   }
+  },
+  {
+   "id": "lakeland-ch14-aviation",
+   "action": "ingest_local",
+   "expected_filename": "Chapter_14_AVIATION.docx",
+   "url": "",
+   "where": "",
+   "result": {
+    "pages": 209,
+    "basis": "docx_chunk",
+    "sha256": "68496c2ea34d",
+    "printed_labels": 0
+   }
+  }
+ ],
+ "counts": {
+  "already_ingested": 1,
+  "ingest_local": 5,
+  "blocked_reuse_not_reviewed": 9,
+  "missing_manual_file": 4
+ }
+}

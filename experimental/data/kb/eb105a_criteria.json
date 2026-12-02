@@ -1,0 +1,40 @@
+{
+ "id": "eb105a-criteria",
+ "source": {
+  "doc_id": "faa_eb105a",
+  "title": "FAA Engineering Brief 105A, Vertiport Design (supplemental guidance to AC 150/5390-2D), Dec 27, 2024",
+  "authority": "FAA guidance: 'not legally binding in its own right'; conformity 'voluntary only' (PDF p4)"
+ },
+ "applicability": "Heliports serving VTOL aircraft that meet the reference aircraft criteria in Table 1-1 (pdf p1, p14). Pre-production reference aircraft; the guidance will be updated as data develop (pdf p1).",
+ "binding_status": "guidance, not a regulation; does not change existing statutes, regulations or grant assurances; can be a condition of federal funding or local adoption only if those instruments say so (not established here).",
+ "relation": "revises EB 105 of Sept 21, 2022; the 1991 vertiport AC was cancelled July 28, 2010 (pdf p4). A draft AC 150/5390-4 is separate and is NOT current guidance.",
+ "criteria": [
+  {
+   "element": "TLOF minimum dimension",
+   "value": "1 RD",
+   "pdf_page": 16,
+   "table": "Table 2-1"
+  },
+  {
+   "element": "FATO minimum dimension",
+   "value": "2 RD",
+   "pdf_page": 16,
+   "table": "Table 2-1"
+  },
+  {
+   "element": "Safety Area minimum dimension",
+   "value": "2.5 D",
+   "pdf_page": 16,
+   "table": "Table 2-1"
+  }
+ ],
+ "notes": [
+  "RD / D are the rotor diameter / overall dimension of the DESIGN VTOL aircraft defined in the EB (pdf p16); there is no site conclusion without the design aircraft.",
+  "Landing-accuracy option may reduce the non-load-bearing FATO (pdf p16).",
+  "Other criteria (lighting Table 4-1, runway separation Table 6-1) exist in the document; extract on demand from the corpus pages."
+ ],
+ "limitations": [
+  "Not a local siting rule; local code governs zoning.",
+  "Reference aircraft is not any specific OEM aircraft."
+ ]
+}

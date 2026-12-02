@@ -1,0 +1,1631 @@
+{
+ "id": "planning-considerations",
+ "retrieved_on": "2026-11-28",
+ "status": "authored map; each consideration states its basis and its evidence. 'hypothesis' and 'unknown' items are prompts, not findings. No duration, cost or approval outcome is asserted.",
+ "basis_values": {
+  "documented": "a primary source we read states it",
+  "documented_secondary": "only professional commentary or news states it",
+  "documented_research": "research or NASA considerations, not regulation",
+  "hypothesis": "our inference or prompt, no source",
+  "unknown": "no source found"
+ },
+ "domains": {
+  "site_selection": "Site selection",
+  "aviation": "Aviation feasibility",
+  "infrastructure": "Infrastructure readiness",
+  "environment_community": "Environmental and community impact",
+  "commercial": "Commercial feasibility",
+  "safety": "Safety",
+  "resilience": "Resilience",
+  "approvals": "Approvals"
+ },
+ "triggers": {
+  "pads": "Number of pads",
+  "charging_units": "Number of charging units",
+  "terminal": "Passenger terminal included",
+  "aircraft_class": "Aircraft class",
+  "jurisdiction": "Jurisdiction (location)",
+  "component": "Selected component"
+ },
+ "considerations": [
+  {
+   "id": "site-control",
+   "domain": "site_selection",
+   "title": "Control of the site",
+   "question": "Who owns the parcel, garage or roof, and what rights does the developer hold (ownership, lease, access, structural)?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "GB",
+     "loc": "PDF p27",
+     "note": "FDOT's airport site approval application lists proof of property ownership or lease among its supporting documents."
+    },
+    {
+     "src": "GB",
+     "loc": "PDF p29",
+     "note": "A local government may lease a site to a private entity that builds and operates the facility."
+    }
+   ],
+   "unknowns": [
+    "Lease terms and landlord consents for a garage or rooftop",
+    "Whether any anchor tenant or operator commitment exists",
+    "Cost of land (NASA Economic lists land purchase cost; no Florida figure found)"
+   ],
+   "owners": [
+    "site_owner",
+    "fdot_aviation"
+   ],
+   "issue_ids": [
+    "state-site-approval"
+   ],
+   "nasa_categories": [
+    "Economic"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "jurisdiction",
+    "terminal"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "zoning-land-use",
+   "domain": "site_selection",
+   "title": "Local zoning and comprehensive-plan compatibility",
+   "question": "Is a vertiport or heliport a permitted, conditional or prohibited use on this parcel, and does the comprehensive plan allow it?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "GB",
+     "loc": "PDF p21-22",
+     "note": "Guidebook workflow: local zoning and building approval for public- and private-use vertiports; approval may be conditional on FAA and FDOT steps."
+    },
+    {
+     "src": "GB",
+     "loc": "PDF p34",
+     "note": "Local-government checklist asks about comprehensive plan, special districts and adjacent land uses."
+    }
+   ],
+   "unknowns": [
+    "Local code text for the jurisdiction (not captured for Polk, Orlando; Palm Beach Art. 4 only; Lakeland Ch. 14 has no landing-pad terms)",
+    "Whether the jurisdiction has amended its code for vertiports since 2024",
+    "Whether 2026 state siting-code ideas became law (draft only per our verification)"
+   ],
+   "owners": [
+    "local_planning"
+   ],
+   "issue_ids": [
+    "land-use"
+   ],
+   "nasa_categories": [
+    "State, Tribal & Local Regulatory",
+    "Surrounding Uses"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "jurisdiction",
+    "pads",
+    "terminal"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "surrounding-uses",
+   "domain": "site_selection",
+   "title": "Nearby uses, wildlife attractants and neighbours' height limits",
+   "question": "What lies around the site (wetlands, landfills, preserves, tall structures) that affects operations or that the operation affects?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "GB",
+     "loc": "PDF p9",
+     "note": "Guidebook questions ask about wetlands, landfills and nature preserves that attract hazardous wildlife near aircraft."
+    },
+    {
+     "src": "GB",
+     "loc": "PDF p34",
+     "note": "Checklist asks whether adjacent owners' height limits were considered."
+    }
+   ],
+   "unknowns": [
+    "Site-specific bird/wildlife hazard analysis",
+    "Neighbouring height and use restrictions"
+   ],
+   "owners": [
+    "local_planning",
+    "faa_adoro"
+   ],
+   "issue_ids": [
+    "hazard-zones"
+   ],
+   "nasa_categories": [
+    "Surrounding Uses"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "pads"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "ground-access",
+   "domain": "site_selection",
+   "title": "Ground access, parking and intermodal links",
+   "question": "How do passengers, staff, freight and emergency vehicles reach the site, and where do people park or transfer?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "BP",
+     "loc": "PDF p13",
+     "note": "FDOT lists power availability, ground access and airspace clearance as the three criteria a suitable site must meet."
+    },
+    {
+     "src": "GB",
+     "loc": "PDF p34",
+     "note": "Checklist includes traffic and intermodal connection questions."
+    }
+   ],
+   "unknowns": [
+    "Traffic impact and access permits for the parcel",
+    "Transit or parking arrangements"
+   ],
+   "owners": [
+    "local_public_works",
+    "fdot_aviation"
+   ],
+   "issue_ids": [
+    "ground-access"
+   ],
+   "nasa_categories": [
+    "Other"
+   ],
+   "applies_when": [
+    "terminal"
+   ],
+   "triggers": [
+    "terminal",
+    "pads"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "faa-airspace-notice",
+   "domain": "aviation",
+   "title": "FAA airspace and landing-area notice",
+   "question": "Which FAA notice applies (Form 7480-1 for an off-airport vertiport; Form 7460-1 for on-airport work after a layout-plan update), and when must it be filed?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "FAAINF",
+     "loc": "page text",
+     "note": "Off-airport vertiports file Form 7480-1 and receive an airspace determination the FAA aims to issue in about 90 working days; the page says vertiport reviews are running longer than that goal. On-airport vertiports file Form 7460-1 and need an airport layout plan update first."
+    },
+    {
+     "src": "GB",
+     "loc": "PDF p22",
+     "note": "Guidebook: applicant files Form 7480-1; FAA responds no objection, conditional, or objection."
+    }
+   ],
+   "unknowns": [
+    "Actual review time for this site",
+    "Whether the site is on a federally obligated airport"
+   ],
+   "owners": [
+    "faa_adoro"
+   ],
+   "issue_ids": [
+    "landing-area-notice",
+    "airspace-notice"
+   ],
+   "nasa_categories": [
+    "Federal Regulatory"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "pads",
+    "aircraft_class",
+    "jurisdiction"
+   ],
+   "bottleneck": {
+    "level": "documented",
+    "note": "FAA's own page says vertiport reviews are running longer than its roughly 90-working-day goal (page last updated 2026-10-23). No actual duration for a Florida project was found.",
+    "src": "FAAINF"
+   }
+  },
+  {
+   "id": "design-criteria",
+   "domain": "aviation",
+   "title": "Design criteria and which guidance version applies",
+   "question": "Which dimensions and safety areas apply (EB 105A today; a draft advisory circular that would replace it), and are they voluntary here?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "EB",
+     "loc": "PDF p4",
+     "note": "EB 105A describes its criteria as voluntary guidance."
+    },
+    {
+     "src": "EB",
+     "loc": "PDF p16",
+     "note": "Table 2-1: TLOF 1 RD, FATO 2 RD, Safety Area 2.5 D (RD/D defined in the brief)."
+    },
+    {
+     "src": "FAAINF",
+     "loc": "page text",
+     "note": "EB 105A covers pilot-onboard eVTOL in VMC up to 12,500 lb; draft AC 150/5390-4 (comments to 2027-01-11) would cancel EB 105A and AC 150/5390-2D once final."
+    }
+   ],
+   "unknowns": [
+    "Whether FDOT or the local code makes EB 105A (or its replacement) binding",
+    "The specific aircraft's dimensions",
+    "Final content of the replacement circular"
+   ],
+   "owners": [
+    "faa_adoro",
+    "fdot_aviation"
+   ],
+   "issue_ids": [
+    "design-criteria"
+   ],
+   "nasa_categories": [
+    "Physical - Fixed",
+    "Physical - Mobile and Temporary",
+    "Vertiport Configuration"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "aircraft_class",
+    "pads"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "obstacles-airspace",
+   "domain": "aviation",
+   "title": "Obstacles and approach/departure airspace",
+   "question": "Do known obstacles or airspace surfaces constrain approach and departure paths at this point?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "BP",
+     "loc": "PDF p10, p13",
+     "note": "FDOT's suitability screening examined airspace constraints; the plan says airspace clearance should be checked with geospatial data and as-built plans."
+    },
+    {
+     "src": "GB",
+     "loc": "PDF p34",
+     "note": "Checklist covers neighbours' height limits."
+    }
+   ],
+   "unknowns": [
+    "Survey-grade obstacle data (the FAA obstacle file is not a survey and absence is not clearance)",
+    "Part 77 surfaces for the actual design"
+   ],
+   "owners": [
+    "faa_adoro"
+   ],
+   "issue_ids": [
+    "airspace-notice",
+    "hazard-zones"
+   ],
+   "nasa_categories": [
+    "Surrounding Uses"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "pads",
+    "jurisdiction"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "airport-integration",
+   "domain": "aviation",
+   "title": "Airport integration, layout plan and hazard zoning",
+   "question": "If the site is on or near an airport, what must the sponsor update (layout plan, hazard zoning) and what environmental review follows?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "FAAINF",
+     "loc": "page text",
+     "note": "Federally obligated airports must update their layout plan for on-airport vertiports or charging stations; on-airport vertiports need NEPA review."
+    },
+    {
+     "src": "AAMWG",
+     "loc": "report summary (snippet)",
+     "note": "FDOT produced airport compatibility considerations to identify location risk levels for vertiports near airports."
+    }
+   ],
+   "unknowns": [
+    "Whether this site is on or near an airport",
+    "Local airport hazard-zone rules"
+   ],
+   "owners": [
+    "airport_sponsor",
+    "faa_adoro"
+   ],
+   "issue_ids": [
+    "hazard-zones"
+   ],
+   "nasa_categories": [
+    "Federal Regulatory"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "jurisdiction"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "utility-interconnection",
+   "domain": "infrastructure",
+   "title": "Electric utility capacity and interconnection",
+   "question": "How much power does the proposal need, who serves the parcel, can they supply it, at what cost and by when?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "GB",
+     "loc": "PDF p18",
+     "note": "FDOT says that, depending on the site, it can take several years before an adequate supply can be provided, so utilities should be involved early."
+    },
+    {
+     "src": "BP",
+     "loc": "PDF p12",
+     "note": "FDOT says at least 1 MW should be planned and utility upgrade timelines should be aligned with deployment; its two-charger example is 700 kW of aircraft charging plus other loads."
+    },
+    {
+     "src": "NREL1",
+     "loc": "news page",
+     "note": "NREL's study found all studied sites would need local electrical upgrades; its authors say an average vertiport needs 1 MW or more of charging capacity."
+    }
+   ],
+   "unknowns": [
+    "Which utility serves the parcel and its available capacity (no value is assumed anywhere in AeroCivic)",
+    "Upgrade scope, cost and queue time for that utility (no Florida figure found)",
+    "Whether any large-load tariff applies at this size (not established)"
+   ],
+   "owners": [
+    "utility"
+   ],
+   "issue_ids": [
+    "power-charging"
+   ],
+   "nasa_categories": [
+    "Economic"
+   ],
+   "applies_when": [
+    "charging"
+   ],
+   "triggers": [
+    "charging_units",
+    "pads",
+    "jurisdiction"
+   ],
+   "bottleneck": {
+    "level": "documented",
+    "note": "FDOT's Guidebook states supply can take several years depending on the site. This is qualitative; no duration for a specific Florida utility was found, and none is estimated here.",
+    "src": "GB"
+   }
+  },
+  {
+   "id": "onsite-storage",
+   "domain": "infrastructure",
+   "title": "On-site battery storage and generation",
+   "question": "Would on-site storage or generation reduce the grid ask, and what does it add (cost, fire code, space)?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "BP",
+     "loc": "PDF p12",
+     "note": "Power infrastructure described by FDOT includes on-site battery energy storage systems alongside distribution equipment."
+    },
+    {
+     "src": "NREL1",
+     "loc": "news page",
+     "note": "NREL researchers say on-site generation and storage can help optimize the added demand; no sizing or cost given in the article."
+    }
+   ],
+   "unknowns": [
+    "Sizing, cost and fire-code treatment of storage at the site"
+   ],
+   "owners": [
+    "utility",
+    "local_building_fire"
+   ],
+   "issue_ids": [
+    "power-charging"
+   ],
+   "nasa_categories": [
+    "Physical - Fixed"
+   ],
+   "applies_when": [
+    "charging"
+   ],
+   "triggers": [
+    "charging_units"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "charging-standards-permits",
+   "domain": "infrastructure",
+   "title": "Charging standards and charging-station approvals",
+   "question": "Which charging standard, siting criteria and approvals apply to the chargers?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "FAAINF",
+     "loc": "page text",
+     "note": "Final FAA charging-station siting criteria are not yet available; EB 105A suggestions apply in the interim; charging stations need an airspace review (OE/AAA); hydrogen has no national guidance."
+    },
+    {
+     "src": "HB1093",
+     "loc": "Senate summary",
+     "note": "The enacted summary lists funding and public-private-partnership provisions only; the draft's charging-permit preemption is not in it (see verification note)."
+    }
+   ],
+   "unknowns": [
+    "Which charging standard the chosen aircraft uses",
+    "Local electrical permitting rules for chargers"
+   ],
+   "owners": [
+    "faa_adoro",
+    "local_building_fire"
+   ],
+   "issue_ids": [
+    "power-charging"
+   ],
+   "nasa_categories": [
+    "Physical - Fixed"
+   ],
+   "applies_when": [
+    "charging"
+   ],
+   "triggers": [
+    "charging_units",
+    "aircraft_class"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "comms-data",
+   "domain": "infrastructure",
+   "title": "Communications and data exchange",
+   "question": "What data links and operational data exchange does the operator need with air traffic services, other operators and responders?",
+   "basis": "documented_research",
+   "evidence": [
+    {
+     "src": "NASA",
+     "loc": "PDF p17",
+     "note": "NASA's Communications and Data grouping lists data exchange, spectrum, comms plans, data security and interoperability with first-responder equipment (items OCR-approximate; category name verified)."
+    },
+    {
+     "src": "DOTCP",
+     "loc": "Rec 2.3",
+     "note": "The federal plan calls for identifying facility and equipment needs for remotely piloted and autonomous operations at vertiports."
+    }
+   ],
+   "unknowns": [
+    "Which operational data the first operator will require at this site"
+   ],
+   "owners": [
+    "oem_operator",
+    "faa_adoro"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [
+    "Communications and Data"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "aircraft_class"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "security-cyber",
+   "domain": "infrastructure",
+   "title": "Physical security and cybersecurity",
+   "question": "What security measures and cyber protections do the facility and charging systems need?",
+   "basis": "documented_research",
+   "evidence": [
+    {
+     "src": "NASA",
+     "loc": "PDF p18",
+     "note": "NASA's Security grouping covers physical security, screening, system security plans and cyber measures (items OCR-approximate; category name verified)."
+    },
+    {
+     "src": "DOTCP",
+     "loc": "Recs 3.1-3.8; App. B",
+     "note": "The federal plan calls for security risk assessments and cyber vulnerability evaluation, including charging-station support infrastructure (research marked started)."
+    }
+   ],
+   "unknowns": [
+    "Applicable requirements for a private vertiport (none identified in sources read)"
+   ],
+   "owners": [
+    "federal_security",
+    "site_owner",
+    "oem_operator"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [
+    "Security"
+   ],
+   "applies_when": [
+    "charging"
+   ],
+   "triggers": [
+    "charging_units",
+    "terminal"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "automation-ops",
+   "domain": "infrastructure",
+   "title": "Automation and operations readiness",
+   "question": "Which parts of passenger handling, charging and surface movement will be automated, and what must be in place?",
+   "basis": "documented_research",
+   "evidence": [
+    {
+     "src": "NASA",
+     "loc": "PDF p21",
+     "note": "NASA's Automation grouping lists reservations and screening, automated charging, surface movement management, remote-pilot operations and reliability (items OCR-approximate; category name verified)."
+    }
+   ],
+   "unknowns": [
+    "Operator's concept of operations for this site"
+   ],
+   "owners": [
+    "oem_operator"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [
+    "Automation"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "terminal",
+    "aircraft_class"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "noise-compatibility",
+   "domain": "environment_community",
+   "title": "Noise and land-use compatibility",
+   "question": "What sound will neighbours experience, which metric will the local process use, and does local guidance cover it?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "GB",
+     "loc": "PDF p34",
+     "note": "Checklist asks whether noise and other environmental impacts were identified."
+    },
+    {
+     "src": "DOTCP",
+     "loc": "Rec 4.3",
+     "note": "Federal plan links noise research to approval of infrastructure in land-use and environmental review."
+    },
+    {
+     "src": "JAAM",
+     "loc": "abstract",
+     "note": "A 2023 study suggests current land-use compatibility guidance may be inadequate for rotorcraft and eVTOL operations; it found a rooftop installation gave some noise-mitigation advantage."
+    },
+    {
+     "src": "UDOT",
+     "loc": "snippet",
+     "note": "Utah's toolkit notes a private vertiport not subject to federal grant obligations may have more flexibility to set operating conditions through local permitting."
+    }
+   ],
+   "unknowns": [
+    "Aircraft-specific noise data",
+    "Which noise metric and threshold the local process uses"
+   ],
+   "owners": [
+    "local_planning",
+    "community",
+    "faa_adoro"
+   ],
+   "issue_ids": [
+    "noise-environment"
+   ],
+   "nasa_categories": [
+    "Surrounding Uses"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "pads",
+    "aircraft_class",
+    "terminal"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "federal-environmental-review",
+   "domain": "environment_community",
+   "title": "Federal environmental review (NEPA) trigger",
+   "question": "Is there an FAA action or federal funding that triggers NEPA review, and at what level?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "FAAINF",
+     "loc": "page text",
+     "note": "On-airport vertiports need NEPA review."
+    },
+    {
+     "src": "ERP",
+     "loc": "n/a",
+     "note": "FAA Order 1050.1G (June 30, 2025) governs how FAA performs NEPA review; we did not read it."
+    }
+   ],
+   "unknowns": [
+    "Whether any off-airport private project triggers FAA NEPA review (not established in sources read)"
+   ],
+   "owners": [
+    "faa_adoro"
+   ],
+   "issue_ids": [
+    "noise-environment"
+   ],
+   "nasa_categories": [
+    "Federal Regulatory"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "jurisdiction"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "wetlands-stormwater",
+   "domain": "environment_community",
+   "title": "Wetlands and stormwater (Environmental Resource Permit)",
+   "question": "Will the site alter surface-water flows or create enough impervious area to need a state Environmental Resource Permit, and are wetlands present?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "ERP",
+     "loc": "state program pages (snippets)",
+     "note": "Florida requires an ERP for activities that alter surface-water flows, including stormwater from upland construction and work in wetlands; DEP and five water management districts issue them, with district-specific handbooks."
+    },
+    {
+     "src": "GB",
+     "loc": "PDF p9",
+     "note": "Guidebook design questions include space for stormwater management."
+    },
+    {
+     "src": "BP",
+     "loc": "PDF p7",
+     "note": "FDOT's SunTrax expansion text says it impacts no wetlands."
+    }
+   ],
+   "unknowns": [
+    "Acreage, impervious area and wetland presence for the actual parcel",
+    "Which district's rules apply and which permit tier"
+   ],
+   "owners": [
+    "wmd_dep",
+    "local_planning"
+   ],
+   "issue_ids": [
+    "noise-environment"
+   ],
+   "nasa_categories": [
+    "Surrounding Uses"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "pads",
+    "terminal",
+    "jurisdiction"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "emissions-sustainability",
+   "domain": "environment_community",
+   "title": "Emissions and sustainability evidence",
+   "question": "What does the research say about lifecycle emissions, and could that become a public question in a hearing?",
+   "basis": "documented_research",
+   "evidence": [
+    {
+     "src": "ZHAO",
+     "loc": "abstract",
+     "note": "In a Tampa Bay case study, modelled on-demand UAM produced more greenhouse gases and most other pollutants (not NOx) than ground modes; results depend on the power mix; more vertiports increased emissions."
+    }
+   ],
+   "unknowns": [
+    "Any local requirement to report emissions (none identified)"
+   ],
+   "owners": [
+    "community"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [
+    "Other"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "pads"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "public-engagement",
+   "domain": "environment_community",
+   "title": "Public notice, hearings and community acceptance",
+   "question": "What notice and hearing will the approvals involve, and what concerns are likely to be raised?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "GB",
+     "loc": "PDF p27",
+     "note": "After FDOT grants the site approval order it is advertised publicly for 21 days."
+    },
+    {
+     "src": "GB",
+     "loc": "PDF p34",
+     "note": "Checklist asks whether community meetings were held and for a summary."
+    },
+    {
+     "src": "DOTCP",
+     "loc": "Rec 4.2",
+     "note": "Federal plan calls for community-involvement resources for elected officials and planners."
+    },
+    {
+     "src": "BISNOW",
+     "loc": "snippet",
+     "note": "At a West Palm Beach hearing, opponents raised noise, flight paths, emergency procedures and why the site was downtown rather than at the airport; the commission approved unanimously."
+    }
+   ],
+   "unknowns": [
+    "Notice radius and hearing sequence in the specific jurisdiction"
+   ],
+   "owners": [
+    "local_planning",
+    "community",
+    "fdot_aviation"
+   ],
+   "issue_ids": [
+    "accessibility-community"
+   ],
+   "nasa_categories": [
+    "Surrounding Uses",
+    "Other"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "terminal",
+    "pads",
+    "jurisdiction"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "demand-business-case",
+   "domain": "commercial",
+   "title": "Demand and business case",
+   "question": "What traffic and revenue does the site realistically need and who will supply it?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "BP",
+     "loc": "PDF p19, p24",
+     "note": "FDOT's business plan lists revenue opportunities and uses an assumed unit revenue of about $2.5 per passenger mile in its profitability section; these are FDOT planning assumptions, not guarantees."
+    },
+    {
+     "src": "NASA",
+     "loc": "PDF p11",
+     "note": "NASA's Economic grouping lists business-case fit, funding sources, public-good contribution and local economic goals."
+    }
+   ],
+   "unknowns": [
+    "Site-specific demand, tenants and fare levels"
+   ],
+   "owners": [
+    "lender_investor",
+    "oem_operator"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [
+    "Economic"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "pads",
+    "terminal"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "capital-cost",
+   "domain": "commercial",
+   "title": "Construction and capital cost",
+   "question": "What will the site, pads, charging, storage, terminal and upgrades cost to build and maintain?",
+   "basis": "unknown",
+   "evidence": [
+    {
+     "src": "NASA",
+     "loc": "PDF p11",
+     "note": "NASA's Economic grouping lists land, building, operating, maintenance, equipment and end-of-life costs as considerations (no amounts)."
+    }
+   ],
+   "unknowns": [
+    "No verified Florida vertiport construction-cost source was found; AeroCivic gives no cost estimate",
+    "Utility upgrade cost (see utility interconnection)"
+   ],
+   "owners": [
+    "lender_investor",
+    "site_owner"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [
+    "Economic"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "pads",
+    "charging_units",
+    "terminal"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "financing-public-funding",
+   "domain": "commercial",
+   "title": "Financing and public funding",
+   "question": "Which funding or partnership structures are available, and what conditions come with them?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "HB1093",
+     "loc": "Senate summary",
+     "note": "Vertiports and charging systems are qualifying public-private-partnership projects; FDOT may fund up to 100 percent of public vertiport project costs when federal funds are unavailable, and up to 80 percent of the nonfederal share when they are."
+    },
+    {
+     "src": "HK",
+     "loc": "snippet",
+     "note": "Law-firm alert says government entities holding suitable parcels may partner with developers on design, build and operation."
+    }
+   ],
+   "unknowns": [
+    "Eligibility and conditions for a specific project (FDOT is the body to ask)",
+    "Whether private vertiports can receive funding (the summary refers to public vertiports)"
+   ],
+   "owners": [
+    "fdot_aviation",
+    "lender_investor"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [
+    "Economic"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "jurisdiction"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "operator-anchor",
+   "domain": "commercial",
+   "title": "Operator and anchor customers",
+   "question": "Who will operate the site and who guarantees the traffic that pays for it?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "GOAA",
+     "loc": "snippet",
+     "note": "Greater Orlando Aviation Authority solicited proposals (ITN 25-141) for vertiport operations at MCO and a Central Florida network, with a published phase schedule."
+    },
+    {
+     "src": "FAAINF",
+     "loc": "page text",
+     "note": "At federally obligated airports, sponsor-furnished charging should be open to all aeronautical users on a non-exclusive basis."
+    },
+    {
+     "src": "BISNOW",
+     "loc": "snippet",
+     "note": "A developer announced a partnership with an aircraft maker to build out vertiport locations in Florida."
+    }
+   ],
+   "unknowns": [
+    "Outcome of the GOAA solicitation (not established)",
+    "Offtake or minimum-traffic commitments"
+   ],
+   "owners": [
+    "oem_operator",
+    "airport_sponsor",
+    "site_owner"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [
+    "Economic"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "jurisdiction",
+    "terminal"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "insurance-liability",
+   "domain": "commercial",
+   "title": "Insurance and liability",
+   "question": "Can the site and operation be insured, on what terms, and what safety evidence will underwriters ask for?",
+   "basis": "documented_secondary",
+   "evidence": [
+    {
+     "src": "WTW",
+     "loc": "snippet",
+     "note": "Broker commentary says insurers must weigh passenger, third-party property and cyber exposures, and that limits must cover catastrophic events without making cover unaffordable for new operators."
+    },
+    {
+     "src": "ML",
+     "loc": "snippet",
+     "note": "Law-firm commentary lists risk modelling, obstacle analysis and ground-risk management as increasingly important for planning and compliance."
+    }
+   ],
+   "unknowns": [
+    "No vertiport-specific Florida insurance requirement found",
+    "Premiums and available limits for a specific site",
+    "Whether the draft sovereign-immunity provision (draft only) applies to anyone"
+   ],
+   "owners": [
+    "insurer_broker"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [
+    "Economic"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "pads",
+    "charging_units",
+    "terminal"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "aircraft-readiness",
+   "domain": "commercial",
+   "title": "Aircraft availability and certification timing",
+   "question": "Which aircraft will use the site, are they certified for the intended operation, and when?",
+   "basis": "documented_secondary",
+   "evidence": [
+    {
+     "src": "FAAEIPP",
+     "loc": "snippet",
+     "note": "Florida has run demonstration flights under FAA's eVTOL Integration Pilot Program in 2026."
+    },
+    {
+     "src": "DRONEXL",
+     "loc": "snippet",
+     "note": "Press says FDOT's late-2026 commercial target is FDOT's, not the industry's."
+    }
+   ],
+   "unknowns": [
+    "Certification status and delivery dates for any candidate aircraft (not established here)"
+   ],
+   "owners": [
+    "oem_operator"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [
+    "Other"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "aircraft_class"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "battery-fire-response",
+   "domain": "safety",
+   "title": "Battery fire safety and emergency response",
+   "question": "How will fire and rescue respond to a battery incident, and what must the facility provide them?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "GB",
+     "loc": "PDF p18",
+     "note": "First-generation eVTOLs are expected to use lithium-ion batteries, which pose fire-safety issues unlike aviation fuel; the Guidebook urges early fire department coordination."
+    },
+    {
+     "src": "GB",
+     "loc": "PDF p34",
+     "note": "Checklist asks about emergency response including battery incidents."
+    },
+    {
+     "src": "EB",
+     "loc": "PDF p48",
+     "note": "EB 105A section on fire fighting and safety considerations points to fire codes and NFPA standards."
+    },
+    {
+     "src": "NREL2",
+     "loc": "abstract",
+     "note": "NREL report documents potential hazards of electric aircraft charging infrastructure and relevant standards."
+    },
+    {
+     "src": "AAMWG",
+     "loc": "report summary (snippet)",
+     "note": "FDOT's 2022 gap analysis covered aircraft rescue and firefighting needs."
+    }
+   ],
+   "unknowns": [
+    "Local fire code adoption and the fire marshal's expectations",
+    "Response capability near the site"
+   ],
+   "owners": [
+    "emergency_services",
+    "local_building_fire"
+   ],
+   "issue_ids": [
+    "power-charging"
+   ],
+   "nasa_categories": [
+    "Physical - Fixed"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "charging_units",
+    "pads",
+    "terminal"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "downwash-ground-risk",
+   "domain": "safety",
+   "title": "Downwash, outwash and ground risk",
+   "question": "Who and what is on the ground near the pads, and does the design protect them?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "FAAINF",
+     "loc": "page text",
+     "note": "A facility not meeting EB 105A's load-bearing area, downwash caution area and site-safety requirements should be marked as a vertiport only if it conforms (page paraphrase)."
+    },
+    {
+     "src": "ML",
+     "loc": "snippet",
+     "note": "Commentary lists downwash, outwash, obstacle clearance and ground-risk management as central safety questions."
+    }
+   ],
+   "unknowns": [
+    "Site-specific downwash analysis"
+   ],
+   "owners": [
+    "faa_adoro",
+    "local_building_fire"
+   ],
+   "issue_ids": [
+    "design-criteria"
+   ],
+   "nasa_categories": [
+    "Physical - Fixed"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "pads",
+    "aircraft_class"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "site-hazard-analysis",
+   "domain": "safety",
+   "title": "Site-specific hazard analysis",
+   "question": "Has a hazard analysis covered natural, human and technological hazards before charging systems are deployed?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "BP",
+     "loc": "PDF p13",
+     "note": "FDOT says site authorities and operators should conduct site-specific hazard analysis, develop a hazard management framework and train staff before deploying charging systems; categories include natural, human and technological hazards."
+    }
+   ],
+   "unknowns": [
+    "Who performs it and when (not specified)"
+   ],
+   "owners": [
+    "site_owner",
+    "emergency_services"
+   ],
+   "issue_ids": [
+    "power-charging"
+   ],
+   "nasa_categories": [
+    "Physical - Fixed"
+   ],
+   "applies_when": [
+    "charging"
+   ],
+   "triggers": [
+    "charging_units"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "hurricane-flood",
+   "domain": "resilience",
+   "title": "Hurricane, wind and flood exposure",
+   "question": "Is the site in a flood hazard area, how are wind and surge handled for pads, chargers and storage, and what is the post-storm plan?",
+   "basis": "unknown",
+   "evidence": [
+    {
+     "src": "BP",
+     "loc": "PDF p13 (figure text, verify visually)",
+     "note": "FDOT's hazard figure lists flooding and hurricanes among natural hazards to consider."
+    },
+    {
+     "src": "UFEV",
+     "loc": "snippet",
+     "note": "University research on EV charging resilience in hurricane-prone Florida (EV chargers, not vertiports)."
+    }
+   ],
+   "unknowns": [
+    "No vertiport-specific Florida flood or wind design requirement found in sources read",
+    "FEMA flood zone, elevation and local floodplain rules for the parcel",
+    "Post-storm restoration of power and access"
+   ],
+   "owners": [
+    "local_building_fire",
+    "wmd_dep",
+    "utility"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "pads",
+    "charging_units",
+    "jurisdiction"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "power-continuity",
+   "domain": "resilience",
+   "title": "Power outage and continuity",
+   "question": "What happens to operations and charging during a grid outage, and does the site have a role in emergency response?",
+   "basis": "hypothesis",
+   "evidence": [
+    {
+     "src": "NREL1",
+     "loc": "news page",
+     "note": "On-site generation and storage are described as helping manage demand; continuity benefit is our inference."
+    },
+    {
+     "src": "DOTCP",
+     "loc": "Rec 4.4",
+     "note": "Federal plan lists emergency response and medical transport as public-good uses."
+    }
+   ],
+   "unknowns": [
+    "Whether any funder or authority expects backup power"
+   ],
+   "owners": [
+    "utility",
+    "site_owner"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [],
+   "applies_when": [
+    "charging"
+   ],
+   "triggers": [
+    "charging_units"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "fdot-site-approval",
+   "domain": "approvals",
+   "title": "FDOT site approval order and license or registration",
+   "question": "What does FDOT require before construction and before operation, and in what order?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "GB",
+     "loc": "PDF p27",
+     "note": "Sponsor obtains local zoning approval (may be conditional) and an FAA airspace determination, submits the site approval application with ownership proof, diagram, location map, zoning determination, nearby-facilities list and FAA documents; FDOT's order is advertised 21 days; after construction a physical inspection leads to licensing (public use) or registration (private use)."
+    },
+    {
+     "src": "FDOTSTEPS",
+     "loc": "page text",
+     "note": "FDOT's page lists the same sequence for airports and heliports; applicability to vertiports to be confirmed with FDOT."
+    }
+   ],
+   "unknowns": [
+    "Whether any 2026 change alters these steps for vertiports (draft siting-code language is not shown as enacted)",
+    "Processing time (none found)"
+   ],
+   "owners": [
+    "fdot_aviation"
+   ],
+   "issue_ids": [
+    "state-site-approval"
+   ],
+   "nasa_categories": [
+    "State, Tribal & Local Regulatory"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "jurisdiction",
+    "pads",
+    "terminal"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "local-building-permits",
+   "domain": "approvals",
+   "title": "Local building, electrical and fire permits",
+   "question": "Which local permits are needed before construction and who reviews them?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "GB",
+     "loc": "PDF p29",
+     "note": "The Guidebook says a local building permit is needed before development of the vertiport."
+    }
+   ],
+   "unknowns": [
+    "Local permit list, fees and review times"
+   ],
+   "owners": [
+    "local_building_fire"
+   ],
+   "issue_ids": [
+    "land-use"
+   ],
+   "nasa_categories": [
+    "State, Tribal & Local Regulatory"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "terminal",
+    "charging_units",
+    "pads"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "approval-ordering",
+   "domain": "approvals",
+   "title": "Order of approvals and conditional approvals",
+   "question": "Can zoning, FAA and FDOT steps run in parallel through conditional approvals, or must each finish first?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "GB",
+     "loc": "PDF p21, p27",
+     "note": "Guidebook allows local approval to be conditional; the FDOT application needs the zoning determination and FAA paperwork as inputs."
+    },
+    {
+     "src": "FDOTSTEPS",
+     "loc": "page text",
+     "note": "FDOT's web page presents local zoning first, then the FAA notice, then FDOT approval."
+    }
+   ],
+   "unknowns": [
+    "Which ordering FDOT will accept for a vertiport; this needs a direct answer from FDOT"
+   ],
+   "owners": [
+    "fdot_aviation",
+    "local_planning",
+    "faa_adoro"
+   ],
+   "issue_ids": [
+    "state-site-approval",
+    "land-use",
+    "landing-area-notice"
+   ],
+   "nasa_categories": [
+    "State, Tribal & Local Regulatory",
+    "Federal Regulatory"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "jurisdiction"
+   ],
+   "bottleneck": null
+  },
+  {
+   "id": "law-currency",
+   "domain": "approvals",
+   "title": "Which law and guidance text is currently in force",
+   "question": "Which version of each statute, order and guidance document applies on the date of decision?",
+   "basis": "documented",
+   "evidence": [
+    {
+     "src": "HB1093",
+     "loc": "Senate summary vs draft c2",
+     "note": "The 2026 act's summary lists funding and public-private-partnership items; the earlier draft also had preemption and a model siting code. The team's note says the enrolled text still needs a human read."
+    },
+    {
+     "src": "FAAINF",
+     "loc": "page text",
+     "note": "Draft AC 150/5390-4 is open for comment and would cancel EB 105A when final; EB 105A is current guidance until then."
+    }
+   ],
+   "unknowns": [
+    "Enrolled text of HB 1093 (human reading pending)",
+    "Date a replacement advisory circular becomes final"
+   ],
+   "owners": [
+    "local_planning",
+    "fdot_aviation"
+   ],
+   "issue_ids": [],
+   "nasa_categories": [
+    "Federal Regulatory",
+    "State, Tribal & Local Regulatory"
+   ],
+   "applies_when": [
+    "always"
+   ],
+   "triggers": [
+    "jurisdiction"
+   ],
+   "bottleneck": null
+  }
+ ],
+ "edges": [
+  {
+   "source": "site-control",
+   "target": "fdot-site-approval",
+   "relation": "required_input",
+   "basis": "documented",
+   "evidence": [
+    "GB p27"
+   ],
+   "note": "Proof of ownership or lease is a listed supporting document for the FDOT application."
+  },
+  {
+   "source": "zoning-land-use",
+   "target": "fdot-site-approval",
+   "relation": "required_input",
+   "basis": "documented",
+   "evidence": [
+    "GB p27"
+   ],
+   "note": "A zoning determination from each zoning authority is a listed supporting document."
+  },
+  {
+   "source": "faa-airspace-notice",
+   "target": "fdot-site-approval",
+   "relation": "required_input",
+   "basis": "documented",
+   "evidence": [
+    "GB p27"
+   ],
+   "note": "A copy of Form 7480-1 and the FAA's responses are listed supporting documents."
+  },
+  {
+   "source": "zoning-land-use",
+   "target": "faa-airspace-notice",
+   "relation": "may_run_in_parallel",
+   "basis": "documented",
+   "evidence": [
+    "GB p21",
+    "GB p27"
+   ],
+   "note": "Guidebook allows local approval to be conditional on FAA and FDOT steps, so strict serial order is not required there; FDOT's web page shows zoning first. Ask FDOT (see approval-ordering)."
+  },
+  {
+   "source": "airport-integration",
+   "target": "faa-airspace-notice",
+   "relation": "must_precede",
+   "basis": "documented",
+   "evidence": [
+    "FAAINF"
+   ],
+   "note": "For on-airport vertiports the layout plan update comes before the Form 7460-1 filing."
+  },
+  {
+   "source": "airport-integration",
+   "target": "federal-environmental-review",
+   "relation": "triggers",
+   "basis": "documented",
+   "evidence": [
+    "FAAINF"
+   ],
+   "note": "On-airport vertiports need NEPA review."
+  },
+  {
+   "source": "charging-standards-permits",
+   "target": "faa-airspace-notice",
+   "relation": "requires_review",
+   "basis": "documented",
+   "evidence": [
+    "FAAINF"
+   ],
+   "note": "Charging stations need an OE/AAA airspace review, permanent or temporary."
+  },
+  {
+   "source": "faa-airspace-notice",
+   "target": "faa-airspace-notice",
+   "relation": "bottleneck",
+   "basis": "documented",
+   "evidence": [
+    "FAAINF"
+   ],
+   "note": "FAA says vertiport reviews are running longer than its goal of about 90 working days."
+  },
+  {
+   "source": "utility-interconnection",
+   "target": "utility-interconnection",
+   "relation": "bottleneck",
+   "basis": "documented",
+   "evidence": [
+    "GB p18"
+   ],
+   "note": "Adequate supply can take several years depending on the site."
+  },
+  {
+   "source": "utility-interconnection",
+   "target": "fdot-site-approval",
+   "relation": "start_early_guidance",
+   "basis": "documented",
+   "evidence": [
+    "GB p18",
+    "BP p12"
+   ],
+   "note": "Both FDOT documents urge early utility engagement; neither makes it a formal prerequisite of the site approval order."
+  },
+  {
+   "source": "battery-fire-response",
+   "target": "local-building-permits",
+   "relation": "start_early_guidance",
+   "basis": "documented",
+   "evidence": [
+    "GB p18"
+   ],
+   "note": "Guidebook urges early fire department coordination."
+  },
+  {
+   "source": "public-engagement",
+   "target": "fdot-site-approval",
+   "relation": "inside_step",
+   "basis": "documented",
+   "evidence": [
+    "GB p27"
+   ],
+   "note": "FDOT's order is advertised publicly for 21 days."
+  },
+  {
+   "source": "fdot-site-approval",
+   "target": "m:construction",
+   "relation": "must_precede",
+   "basis": "documented",
+   "evidence": [
+    "GB p27"
+   ],
+   "note": "Construction begins after FDOT grants the approval order (figure text)."
+  },
+  {
+   "source": "local-building-permits",
+   "target": "m:construction",
+   "relation": "must_precede",
+   "basis": "documented",
+   "evidence": [
+    "GB p29"
+   ],
+   "note": "A local building permit is needed before development."
+  },
+  {
+   "source": "wetlands-stormwater",
+   "target": "m:construction",
+   "relation": "must_precede",
+   "basis": "documented",
+   "evidence": [
+    "ERP"
+   ],
+   "note": "An Environmental Resource Permit is required before construction that alters surface-water flows or affects wetlands; whether this parcel needs one is not established."
+  },
+  {
+   "source": "m:construction",
+   "target": "m:operations",
+   "relation": "must_precede",
+   "basis": "documented",
+   "evidence": [
+    "GB p27"
+   ],
+   "note": "After construction a physical inspection leads to licensing (public use) or registration (private use)."
+  },
+  {
+   "source": "utility-interconnection",
+   "target": "zoning-land-use",
+   "relation": "no_dependency_found",
+   "basis": "absence_of_evidence",
+   "evidence": [],
+   "note": "No source we read makes one a prerequisite of the other (utility request and zoning application). That is not proof of independence; a planner or counsel decides."
+  },
+  {
+   "source": "utility-interconnection",
+   "target": "faa-airspace-notice",
+   "relation": "no_dependency_found",
+   "basis": "absence_of_evidence",
+   "evidence": [],
+   "note": "No source we read makes one a prerequisite of the other (utility request and FAA filing). That is not proof of independence; a planner or counsel decides."
+  },
+  {
+   "source": "wetlands-stormwater",
+   "target": "faa-airspace-notice",
+   "relation": "no_dependency_found",
+   "basis": "absence_of_evidence",
+   "evidence": [],
+   "note": "No source we read makes one a prerequisite of the other (environmental permit and FAA filing). That is not proof of independence; a planner or counsel decides."
+  },
+  {
+   "source": "insurance-liability",
+   "target": "fdot-site-approval",
+   "relation": "no_dependency_found",
+   "basis": "absence_of_evidence",
+   "evidence": [],
+   "note": "No source we read makes one a prerequisite of the other (insurance enquiry and FDOT application). That is not proof of independence; a planner or counsel decides."
+  }
+ ],
+ "milestones": {
+  "m:construction": "Construction start",
+  "m:operations": "Licensing or registration, then operations"
+ }
+}

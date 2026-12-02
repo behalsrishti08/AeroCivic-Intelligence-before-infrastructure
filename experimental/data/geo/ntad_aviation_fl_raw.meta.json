@@ -1,0 +1,10 @@
+{
+ "source_id": "NTAD_Aviation_Facilities",
+ "url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Aviation_Facilities/FeatureServer/0/query",
+ "retrieved_on": "2026-11-27",
+ "dataset_version": "NTAD Aviation Facilities FeatureServer layer 0 (updated every 28 days by FAA/BTS); retrieved 2026-11-27",
+ "licence": "CC0-1.0 as stated in data.gov catalog metadata",
+ "licence_status": "stated_in_catalog_unconfirmed",
+ "sha256": "88b0ee0446d3aa12767cc65a4cc72d3de1c2541d5f9e1dab066601170b4530fd",
+ "record_count": 994
+}

@@ -1,0 +1,1220 @@
+{
+ "system": "B",
+ "spec_version": "B-v0.2-bge-small",
+ "spec_hash": "7ad50ad507d1",
+ "k": 5,
+ "query_set": "original",
+ "query_set_hash": "c5f31fbc736c",
+ "embedder": "fastembed:BAAI/bge-small-en-v1.5 (ONNX)",
+ "rrf_k": 60,
+ "generated": "2026-11-24T02:16:02+00:00",
+ "timings": {
+  "index_build_s": {
+   "Palm Beach": 289.354
+  },
+  "query_ms_mean": 33.72,
+  "query_ms_max": 103.62,
+  "n_queries": 10
+ },
+ "inputs": {
+  "passages_sha256": "a13a147fed40ab6356337c92391c0179312e66d0aeb1cf5d6fbfa3c6c14b5414",
+  "juris_sha256": "b37314ca6020ff067484ae5a2d6ac9c231fd20837de6c787a1a48fe5422965ea",
+  "annotations_sha256_at_run": "99ab92b4df3bb523d2c45b635cb25d1279440a3b8e483e9387e7b1b887e4ff6a",
+  "question_set_hash": "aa8a512bb79f",
+  "corpus_manifest": {
+   "pbc_article4": {
+    "sha256": "3fc0558093bac76116300bdb84c07757b0404c5d77a118f5dc360b72feb2b951",
+    "extractor": "pdftotext-layout"
+   }
+  },
+  "coverage": {
+   "Palm Beach": {
+    "documents": [
+     "pbc_article4"
+    ],
+    "required": [
+     "Article 4 Use Regulations"
+    ],
+    "coverage_verified": false,
+    "covered": false
+   }
+  }
+ },
+ "results": [
+  {
+   "id": "LAK-01",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "definition of vertiport: a facility for vertical take-off and landing aircraft",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-02",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "definition of heliport or helipad: a facility for helicopter landing and take-off",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-03",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "zoning districts where aviation landing facilities such as heliports or vertiports are allowed",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-04",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "whether a heliport or vertiport is a permitted use, conditional use, or special exception",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-05",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "public hearing or special approval procedure required for a heliport or vertiport",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-06",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "airport overlay district or airport compatibility regulations and height limits near airports",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-07",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "noise limits or noise compatibility rules for airports, heliports or aircraft operations",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-08",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "FAA, FDOT or state approval required for a heliport, vertiport or aircraft landing area",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-09",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "setback, distance or location requirements for heliport or vertiport landing areas",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-10",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "requirements for a heliport or vertiport that refer to another section, article or chapter",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-01",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "definition of vertiport: a facility for vertical take-off and landing aircraft",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-02",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "definition of heliport or helipad: a facility for helicopter landing and take-off",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-03",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "zoning districts where aviation landing facilities such as heliports or vertiports are allowed",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-04",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "whether a heliport or vertiport is a permitted use, conditional use, or special exception",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-05",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "public hearing or special approval procedure required for a heliport or vertiport",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-06",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "airport overlay district or airport compatibility regulations and height limits near airports",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-07",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "noise limits or noise compatibility rules for airports, heliports or aircraft operations",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-08",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "FAA, FDOT or state approval required for a heliport, vertiport or aircraft landing area",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-09",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "setback, distance or location requirements for heliport or vertiport landing areas",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-10",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "requirements for a heliport or vertiport that refer to another section, article or chapter",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "PBC-01",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "bm25": 31.099,
+     "dense_sim": 0.675,
+     "evidence_type": "definition",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "vertiport"
+     ],
+     "related": [
+      "heliport",
+      "helipad",
+      "rotorcraft",
+      "helicopter",
+      "vertical take-off",
+      "landing area"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "entary Use Standards for Specific Uses 1. Airport a. Definition Any facility designed to accommodate landing or take-off operations of aircraft. 2. Heliport or Vertiport a. Definition A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures,"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.03226,
+     "bm25_rank": 2,
+     "dense_rank": 2,
+     "bm25": 25.082,
+     "dense_sim": 0.671,
+     "evidence_type": "related-term",
+     "counts_as_label_evidence": true,
+     "exact": [],
+     "related": [
+      "aircraft landing",
+      "landing area"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "l buildings, structures, and aircraft parked onshore shall be located a minimum distance from all property lines of at least 50 feet. g. Landing Operations All aircraft landings shall be performed under Visual Flying Rules (VFR) and shall not be conducted during the hours between sunset and sunrise. h. Parking Shore facilities shall pr"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03037,
+     "bm25_rank": 9,
+     "dense_rank": 3,
+     "bm25": 5.451,
+     "dense_sim": 0.671,
+     "evidence_type": "related-term",
+     "counts_as_label_evidence": true,
+     "exact": [],
+     "related": [
+      "heliport"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": true,
+     "snippet": "- - A - - - - - - - - - - - A A A Airport 1 - - - - - - - - - A A A - - A - A - - - - - - - - - - - - - - - - - - - - - - - - - A A A A - A - - - A - - D D P D Heliport 2 - - - - - - A - - A A A - - A A A - - - - - - - - A A A - - - - - - - - - - - - - - - A - - - - - - - - - - - A A A Landing Strip 3 - - - - - - - - - A A A -"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 122,
+     "score": 0.02914,
+     "bm25_rank": 4,
+     "dense_rank": 14,
+     "bm25": 9.025,
+     "dense_sim": 0.571,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "5. Electric Transmission Substation a. Definition A facility associated with the transfer of bulk electrical energy from Electric Power Plants to Electric Distribution Substations, including transmis"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 128,
+     "score": 0.02821,
+     "bm25_rank": 5,
+     "dense_rank": 18,
+     "bm25": 7.856,
+     "dense_sim": 0.565,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "j. Aircraft Hazard To ensure the safety of low-flying aircraft, any application shall demonstrate compliance with 14 CFR \u00a7 77.9 and notification requirements to the Administrator of the FAA. In the e"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false,
+   "query": "definition of vertiport: a facility for vertical take-off and landing aircraft"
+  },
+  {
+   "id": "PBC-02",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03252,
+     "bm25_rank": 1,
+     "dense_rank": 2,
+     "bm25": 41.837,
+     "dense_sim": 0.744,
+     "evidence_type": "definition",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "heliport"
+     ],
+     "related": [
+      "rotorcraft",
+      "helicopter",
+      "helipad"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall comply with the following standards: 1. Setba"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03202,
+     "bm25_rank": 4,
+     "dense_rank": 1,
+     "bm25": 9.596,
+     "dense_sim": 0.747,
+     "evidence_type": "mention only (no definition cue)",
+     "counts_as_label_evidence": true,
+     "exact": [],
+     "related": [
+      "heliport"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": true,
+     "snippet": "- - A - - - - - - - - - - - A A A Airport 1 - - - - - - - - - A A A - - A - A - - - - - - - - - - - - - - - - - - - - - - - - - A A A A - A - - - A - - D D P D Heliport 2 - - - - - - A - - A A A - - A A A - - - - - - - - A A A - - - - - - - - - - - - - - - A - - - - - - - - - - - A A A Landing Strip 3 - - - - - - - - - A A A -"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.032,
+     "bm25_rank": 2,
+     "dense_rank": 3,
+     "bm25": 18.317,
+     "dense_sim": 0.686,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "3. Landing Strip a. Definition A ground facility designed to accommodate landing and take-off operations of aircraft, including facilities or structures, needed for landing strip functions. b. Access"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 123,
+     "score": 0.03033,
+     "bm25_rank": 8,
+     "dense_rank": 4,
+     "bm25": 3.008,
+     "dense_sim": 0.592,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "7. Minor Utility a. Definition An above-ground facility associated with utility distribution, collection, or transmission networks, required by their nature to be relatively dispersed throughout thei"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 94,
+     "score": 0.02967,
+     "bm25_rank": 5,
+     "dense_rank": 10,
+     "bm25": 3.308,
+     "dense_sim": 0.578,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "2. Data and Information Processing a. Definition An establishment for business offices of an industrial nature, including corporate centers, associated with uses such as: Manufacturing and Processing"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false,
+   "query": "definition of heliport or helipad: a facility for helicopter landing and take-off"
+  },
+  {
+   "id": "PBC-03",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "bm25": 25.741,
+     "dense_sim": 0.762,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "vertiport",
+      "heliport",
+      "helipad"
+     ],
+     "related": [
+      "rotorcraft",
+      "helicopter",
+      "vertical take-off",
+      "landing area"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "entary Use Standards for Specific Uses 1. Airport a. Definition Any facility designed to accommodate landing or take-off operations of aircraft. 2. Heliport or Vertiport a. Definition A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures,"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.032,
+     "bm25_rank": 3,
+     "dense_rank": 2,
+     "bm25": 14.566,
+     "dense_sim": 0.758,
+     "evidence_type": "related-term",
+     "counts_as_label_evidence": true,
+     "exact": [],
+     "related": [
+      "aircraft landing",
+      "landing area"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "l buildings, structures, and aircraft parked onshore shall be located a minimum distance from all property lines of at least 50 feet. g. Landing Operations All aircraft landings shall be performed under Visual Flying Rules (VFR) and shall not be conducted during the hours between sunset and sunrise. h. Parking Shore facilities shall pr"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03033,
+     "bm25_rank": 4,
+     "dense_rank": 8,
+     "bm25": 9.142,
+     "dense_sim": 0.714,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "heliport"
+     ],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": true,
+     "snippet": "- - A - - - - - - - - - - - A A A Airport 1 - - - - - - - - - A A A - - A - A - - - - - - - - - - - - - - - - - - - - - - - - - A A A A - A - - - A - - D D P D Heliport 2 - - - - - - A - - A A A - - A A A - - - - - - - - A A A - - - - - - - - - - - - - - - A - - - - - - - - - - - A A A Landing Strip 3 - - - - - - - - - A A A -"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 63,
+     "score": 0.02927,
+     "bm25_rank": 12,
+     "dense_rank": 5,
+     "bm25": 5.453,
+     "dense_sim": 0.723,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "b) In-Line Includes Unmanned Retail Structures that are adjacent to, attached to, or located within 15 feet of a principal structure, and not separated by vehicular access drives. 2) Accessory Use \u2013"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 88,
+     "score": 0.02775,
+     "bm25_rank": 7,
+     "dense_rank": 18,
+     "bm25": 6.144,
+     "dense_sim": 0.698,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "e. Public Schools 1) Applicability Public Schools are subject to site requirements contained in Florida Building Code, Building Section 423 per F.S. \u00a7 1013.37. Public Schools are not subject to the a"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false,
+   "query": "zoning districts where aviation landing facilities such as heliports or vertiports are allowed"
+  },
+  {
+   "id": "PBC-04",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "bm25": 15.665,
+     "dense_sim": 0.805,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "vertiport",
+      "heliport",
+      "helipad"
+     ],
+     "related": [
+      "rotorcraft",
+      "helicopter",
+      "vertical take-off",
+      "landing area"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "entary Use Standards for Specific Uses 1. Airport a. Definition Any facility designed to accommodate landing or take-off operations of aircraft. 2. Heliport or Vertiport a. Definition A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures,"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 60,
+     "score": 0.03058,
+     "bm25_rank": 8,
+     "dense_rank": 3,
+     "bm25": 6.866,
+     "dense_sim": 0.705,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "(3) If located in Standard Zoning Districts and required by the Zoning Director, cross- access shall be provided to all abutting parcels that have commercial FLU designation. If required, the cross-a"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03021,
+     "bm25_rank": 11,
+     "dense_rank": 2,
+     "bm25": 6.137,
+     "dense_sim": 0.722,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "heliport"
+     ],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": true,
+     "snippet": "- - A - - - - - - - - - - - A A A Airport 1 - - - - - - - - - A A A - - A - A - - - - - - - - - - - - - - - - - - - - - - - - - A A A A - A - - - A - - D D P D Heliport 2 - - - - - - A - - A A A - - A A A - - - - - - - - A A A - - - - - - - - - - - - - - - A - - - - - - - - - - - A A A Landing Strip 3 - - - - - - - - - A A A -"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 75,
+     "score": 0.03016,
+     "bm25_rank": 3,
+     "dense_rank": 10,
+     "bm25": 7.79,
+     "dense_sim": 0.675,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "3. Entertainment, Indoor a. Definition An establishment offering recreational opportunities or games of skill to the general public for a fee in a wholly enclosed building. b. Typical Uses Indoor Ent"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 154,
+     "score": 0.02944,
+     "bm25_rank": 10,
+     "dense_rank": 6,
+     "bm25": 6.277,
+     "dense_sim": 0.687,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "e. Approval Process Exceptions to the approval processes for modification to Electrical Transmission Poles or Utility Structures specified in Table 4.B.9.A, Commercial Communication Towers Matrix, St"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false,
+   "query": "whether a heliport or vertiport is a permitted use, conditional use, or special exception"
+  },
+  {
+   "id": "PBC-05",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "bm25": 15.164,
+     "dense_sim": 0.713,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "vertiport",
+      "heliport",
+      "helipad"
+     ],
+     "related": [
+      "rotorcraft",
+      "helicopter",
+      "vertical take-off",
+      "landing area"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "entary Use Standards for Specific Uses 1. Airport a. Definition Any facility designed to accommodate landing or take-off operations of aircraft. 2. Heliport or Vertiport a. Definition A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures,"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 75,
+     "score": 0.032,
+     "bm25_rank": 2,
+     "dense_rank": 3,
+     "bm25": 10.145,
+     "dense_sim": 0.668,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "3. Entertainment, Indoor a. Definition An establishment offering recreational opportunities or games of skill to the general public for a fee in a wholly enclosed building. b. Typical Uses Indoor Ent"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 172,
+     "score": 0.03128,
+     "bm25_rank": 6,
+     "dense_rank": 2,
+     "bm25": 7.808,
+     "dense_sim": 0.684,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "(4) In order to be exempt under this provision, the PBC Department or applicable district shall: (a) schedule and conduct a public hearing; the notice of the public hearing shall be published at leas"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 190,
+     "score": 0.03009,
+     "bm25_rank": 5,
+     "dense_rank": 8,
+     "bm25": 7.912,
+     "dense_sim": 0.662,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "3) Art. 4.B.10.B.7.d, Performance Guarantee Requirements. 4) Art. 4.B.10.B.7.e, Maintenance and Monitoring. d. Location A Type 3 Excavation may be allowed in accordance with this Section. Mining may"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 5,
+     "score": 0.02853,
+     "bm25_rank": 3,
+     "dense_rank": 19,
+     "bm25": 9.719,
+     "dense_sim": 0.641,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "5. Electric Transmission Substation ................................................................................................... 122 6. Landfill or Incinerator ................................"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false,
+   "query": "public hearing or special approval procedure required for a heliport or vertiport"
+  },
+  {
+   "id": "PBC-06",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03227,
+     "bm25_rank": 3,
+     "dense_rank": 1,
+     "bm25": 9.648,
+     "dense_sim": 0.764,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "airport"
+     ],
+     "related": [
+      "aviation"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall comply with the following standard"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 9,
+     "score": 0.03175,
+     "bm25_rank": 4,
+     "dense_rank": 2,
+     "bm25": 9.449,
+     "dense_sim": 0.762,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "airport"
+     ],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "an Overlay, then additional requirements and limitations may apply to those uses additional to the regulations under the Supplementary Use Standards. Section 5 Airport Zones Uses in Airport Zones may be further restricted or subject to special regulations as specified in Art. 16, Airport Regulations. Section 6 Specific Regula"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 63,
+     "score": 0.02996,
+     "bm25_rank": 11,
+     "dense_rank": 3,
+     "bm25": 5.381,
+     "dense_sim": 0.752,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "b) In-Line Includes Unmanned Retail Structures that are adjacent to, attached to, or located within 15 feet of a principal structure, and not separated by vehicular access drives. 2) Accessory Use \u2013"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 88,
+     "score": 0.02946,
+     "bm25_rank": 2,
+     "dense_rank": 15,
+     "bm25": 9.77,
+     "dense_sim": 0.713,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "airport"
+     ],
+     "related": [
+      "aviation"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "ch anchor base, and each tower accessory building to limit access. (5) Sign-Off The School Board shall provide a written sign-off from the County Department of Airports stating the tower will not encroach into any public or private airport approach space as established by the Federal Aviation Administration. (6) Removal Obsole"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 149,
+     "score": 0.02899,
+     "bm25_rank": 8,
+     "dense_rank": 10,
+     "bm25": 6.44,
+     "dense_sim": 0.723,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "airport"
+     ],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "e certified by a Professional Engineer, licensed in the State of Florida, and submitted to the Building Division at the time of Building Permit application. c. Airport Regulations Prior to the issuance of a Building Permit for a tower, proof of compliance with applicable requirements of Art. 16, Airport Regulations of the Cod"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false,
+   "query": "airport overlay district or airport compatibility regulations and height limits near airports"
+  },
+  {
+   "id": "PBC-07",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "bm25": 21.59,
+     "dense_sim": 0.72,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 193,
+     "score": 0.03175,
+     "bm25_rank": 4,
+     "dense_rank": 2,
+     "bm25": 13.157,
+     "dense_sim": 0.699,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "b) Separation from Other Land Uses Minimum separations from protected land uses are defined in Art. 4.B.10.C.5.i, Compatibility Standards. Unless otherwise specified, separation shall be measured fro"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.03102,
+     "bm25_rank": 3,
+     "dense_rank": 6,
+     "bm25": 16.44,
+     "dense_sim": 0.677,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "3. Landing Strip a. Definition A ground facility designed to accommodate landing and take-off operations of aircraft, including facilities or structures, needed for landing strip functions. b. Access"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 128,
+     "score": 0.02991,
+     "bm25_rank": 10,
+     "dense_rank": 4,
+     "bm25": 7.131,
+     "dense_sim": 0.684,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "j. Aircraft Hazard To ensure the safety of low-flying aircraft, any application shall demonstrate compliance with 14 CFR \u00a7 77.9 and notification requirements to the Administrator of the FAA. In the e"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 195,
+     "score": 0.02988,
+     "bm25_rank": 5,
+     "dense_rank": 9,
+     "bm25": 10.588,
+     "dense_sim": 0.674,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "3) Type 3B Excavation a) Restrictions in the RR and SA FLU Designation (1) Lot Size A minimum of 100 acres. (2) Maximum Surface Area The maximum excavated surface area shall be determined by the BCC."
+    }
+   ],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "query": "noise limits or noise compatibility rules for airports, heliports or aircraft operations",
+   "note": "no label evidence among retrieved pages; corpus coverage not verified, or evidence only in superseded documents"
+  },
+  {
+   "id": "PBC-08",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "bm25": 39.581,
+     "dense_sim": 0.82,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "faa",
+      "fdot"
+     ],
+     "related": [
+      "federal",
+      "florida statutes"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "ctures. Hangars accessory to an Agriculturally Classified Use as established by State Statutes shall be located on parcels containing a minimum of 20 acres. 4. FAA and FDOT Requirements DRO and Class A Conditional Use approvals as related to FAA and FDOT requirements shall be in accordance with F.S. \u00a7 125.022(4), Developm"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.032,
+     "bm25_rank": 3,
+     "dense_rank": 2,
+     "bm25": 18.949,
+     "dense_sim": 0.72,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "3. Landing Strip a. Definition A ground facility designed to accommodate landing and take-off operations of aircraft, including facilities or structures, needed for landing strip functions. b. Access"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03126,
+     "bm25_rank": 5,
+     "dense_rank": 3,
+     "bm25": 8.775,
+     "dense_sim": 0.713,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": true,
+     "snippet": "Section 8 Transportation Uses A. Transportation Use Matrix Table 4.B.8.A \u2013 Transportation Use Matrix Standard Zoning Districts Planned Development Districts (PDDs) Traditional Development Districts (T"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 128,
+     "score": 0.02951,
+     "bm25_rank": 4,
+     "dense_rank": 12,
+     "bm25": 13.96,
+     "dense_sim": 0.678,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "faa"
+     ],
+     "related": [
+      "federal"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "re the safety of low-flying aircraft, any application shall demonstrate compliance with 14 CFR \u00a7 77.9 and notification requirements to the Administrator of the FAA. In the event there are no applicable FAA requirements for safety markings of Wind Turbines or MET Towers the following safety marking requirements shall be ap"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 155,
+     "score": 0.02951,
+     "bm25_rank": 12,
+     "dense_rank": 4,
+     "bm25": 5.262,
+     "dense_sim": 0.709,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "c) Adjacent Properties with Bona Fide Agriculture Uses Parcels with an agricultural FLU designation and zoning district, supporting Bona Fide Agriculture, provided that separation distances from occu"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false,
+   "query": "FAA, FDOT or state approval required for a heliport, vertiport or aircraft landing area"
+  },
+  {
+   "id": "PBC-09",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03227,
+     "bm25_rank": 1,
+     "dense_rank": 3,
+     "bm25": 22.665,
+     "dense_sim": 0.735,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "vertiport",
+      "heliport",
+      "helipad"
+     ],
+     "related": [
+      "rotorcraft",
+      "helicopter",
+      "vertical take-off",
+      "landing area"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "entary Use Standards for Specific Uses 1. Airport a. Definition Any facility designed to accommodate landing or take-off operations of aircraft. 2. Heliport or Vertiport a. Definition A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures,"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03202,
+     "bm25_rank": 4,
+     "dense_rank": 1,
+     "bm25": 8.034,
+     "dense_sim": 0.782,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": true,
+     "snippet": "Section 8 Transportation Uses A. Transportation Use Matrix Table 4.B.8.A \u2013 Transportation Use Matrix Standard Zoning Districts Planned Development Districts (PDDs) Traditional Development Districts (T"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.032,
+     "bm25_rank": 3,
+     "dense_rank": 2,
+     "bm25": 13.867,
+     "dense_sim": 0.763,
+     "evidence_type": "related-term",
+     "counts_as_label_evidence": true,
+     "exact": [],
+     "related": [
+      "aircraft landing",
+      "landing area"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "l buildings, structures, and aircraft parked onshore shall be located a minimum distance from all property lines of at least 50 feet. g. Landing Operations All aircraft landings shall be performed under Visual Flying Rules (VFR) and shall not be conducted during the hours between sunset and sunrise. h. Parking Shore facilities shall pr"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 161,
+     "score": 0.03009,
+     "bm25_rank": 5,
+     "dense_rank": 8,
+     "bm25": 7.095,
+     "dense_sim": 0.68,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "c. Setbacks If it is determined that the proposed tower cannot meet setback requirements due to increases in tower height to accommodate the collocation of at least one additional service provider, m"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 59,
+     "score": 0.02858,
+     "bm25_rank": 9,
+     "dense_rank": 11,
+     "bm25": 5.611,
+     "dense_sim": 0.672,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "31. Restaurant, Type 1 a. Definition An establishment equipped to sell food and beverages in one of the following methods: drive- through sales to patrons in automobiles for take-out who place orders"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false,
+   "query": "setback, distance or location requirements for heliport or vertiport landing areas"
+  },
+  {
+   "id": "PBC-10",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "bm25": 13.297,
+     "dense_sim": 0.76,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "vertiport",
+      "heliport",
+      "helipad"
+     ],
+     "related": [
+      "rotorcraft",
+      "helicopter",
+      "vertical take-off",
+      "landing area"
+     ],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "entary Use Standards for Specific Uses 1. Airport a. Definition Any facility designed to accommodate landing or take-off operations of aircraft. 2. Heliport or Vertiport a. Definition A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures,"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.032,
+     "bm25_rank": 3,
+     "dense_rank": 2,
+     "bm25": 7.655,
+     "dense_sim": 0.724,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "heliport"
+     ],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": true,
+     "snippet": "- - A - - - - - - - - - - - A A A Airport 1 - - - - - - - - - A A A - - A - A - - - - - - - - - - - - - - - - - - - - - - - - - A A A A - A - - - A - - D D P D Heliport 2 - - - - - - A - - A A A - - A A A - - - - - - - - A A A - - - - - - - - - - - - - - - A - - - - - - - - - - - A A A Landing Strip 3 - - - - - - - - - A A A -"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 1,
+     "score": 0.03054,
+     "bm25_rank": 6,
+     "dense_rank": 5,
+     "bm25": 6.546,
+     "dense_sim": 0.673,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "ARTICLE 4 USE REGULATIONS Page CHAPTER A USER GUIDE AND GENERAL PROVISIONS ................................................................................ 9 Section 1 Overview ......................"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 141,
+     "score": 0.02804,
+     "bm25_rank": 8,
+     "dense_rank": 15,
+     "bm25": 5.48,
+     "dense_sim": 0.661,
+     "evidence_type": "no spec term (retrieved only)",
+     "counts_as_label_evidence": false,
+     "exact": [],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Standards Commercial Communication Towers include provisions for any tower, pole, or structure that supports a device whose principal use is to facilitate transmissions for AM/FM radio, te"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 5,
+     "score": 0.02677,
+     "bm25_rank": 2,
+     "dense_rank": 34,
+     "bm25": 12.052,
+     "dense_sim": 0.646,
+     "evidence_type": "exact-term",
+     "counts_as_label_evidence": true,
+     "exact": [
+      "vertiport",
+      "heliport"
+     ],
+     "related": [],
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "snippet": "............................................................................................................................................ 135 2. Heliport or Vertiport .......................................................................................................................... 135 3. Landing Strip ..............."
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false,
+   "query": "requirements for a heliport or vertiport that refer to another section, article or chapter"
+  }
+ ]
+}

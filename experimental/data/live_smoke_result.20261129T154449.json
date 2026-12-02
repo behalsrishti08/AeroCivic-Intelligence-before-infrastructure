@@ -1,0 +1,278 @@
+{
+ "kind": "live_smoke",
+ "stage": "S",
+ "question": "For a 4-pad vertiport with 8 chargers near the SunTrax test facility, what could delay the project, are any FAA-recorded obstacles nearby, and who should the developer coordinate with first?",
+ "jurisdiction": "Polk County",
+ "context": {
+  "location": {
+   "lat": 28.10376,
+   "lon": -81.88522
+  },
+  "assumptions": {
+   "pads": 4,
+   "charging_units": 8,
+   "terminal": true
+  }
+ },
+ "status": "planner_invalid",
+ "stop_reason": "planner_invalid",
+ "engine": {
+  "engine": "langgraph",
+  "python": "3.14.7",
+  "executable": "~/Desktop/AAM-Planning-Evidence/.venv/bin/python",
+  "langgraph_version": "1.2.24"
+ },
+ "model": "gemini-3.5-flash-lite",
+ "llm_calls": 3,
+ "cost_usd_settled": 0.002623,
+ "wall_seconds": 3.5,
+ "model_events": [
+  {
+   "kind": "call",
+   "ms": 1013,
+   "input_tokens": 1081,
+   "output_tokens": 77,
+   "finish": "stop",
+   "cost_usd": 0.000739,
+   "usage_reported": true
+  },
+  {
+   "kind": "call",
+   "ms": 932,
+   "input_tokens": 1299,
+   "output_tokens": 107,
+   "finish": "stop",
+   "cost_usd": 0.00094,
+   "usage_reported": true
+  },
+  {
+   "kind": "call",
+   "ms": 961,
+   "input_tokens": 1385,
+   "output_tokens": 98,
+   "finish": "stop",
+   "cost_usd": 0.000945,
+   "usage_reported": true
+  },
+  {
+   "kind": "http_error",
+   "status": 403,
+   "ms": 218,
+   "provider": {
+    "code": 403,
+    "status": "PERMISSION_DENIED",
+    "message": "Access requires an eligible paid billing account in a supported region, subject to our terms and policies.",
+    "reasons": [],
+    "domain": null,
+    "metadata": {},
+    "body_parsed": true
+   },
+   "billed_usd": 0.0
+  }
+ ],
+ "evidence_pages": [],
+ "gaps": [],
+ "trace": [
+  {
+   "seq": 1,
+   "node": "plan",
+   "tool": "planner",
+   "ms": 1013,
+   "error": null,
+   "llm_call": true,
+   "cost_usd": 0.000739024
+  },
+  {
+   "seq": 2,
+   "node": "act",
+   "tool": "obstacles_near",
+   "ms": 119,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 3,
+   "node": "assess",
+   "tool": "rules",
+   "ms": 0,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 4,
+   "node": "plan",
+   "tool": "planner",
+   "ms": 932,
+   "error": null,
+   "llm_call": true,
+   "cost_usd": 0.0009397960000000001
+  },
+  {
+   "seq": 5,
+   "node": "act",
+   "tool": "development_findings",
+   "ms": 0,
+   "error": "rejected_args: args must be an object",
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 6,
+   "node": "assess",
+   "tool": "rules",
+   "ms": 0,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 7,
+   "node": "plan",
+   "tool": "planner",
+   "ms": 961,
+   "error": null,
+   "llm_call": true,
+   "cost_usd": 0.0009445149999999999
+  },
+  {
+   "seq": 8,
+   "node": "act",
+   "tool": "development_findings",
+   "ms": 238,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 9,
+   "node": "assess",
+   "tool": "rules",
+   "ms": 0,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 10,
+   "node": "plan",
+   "tool": "planner",
+   "ms": 218,
+   "error": "invalid_decision: HTTP 403 PERMISSION_DENIED: Access requires an eligible paid billing account in a supported region, subject to our terms and policies.",
+   "llm_call": true,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 11,
+   "node": "assess",
+   "tool": "rules",
+   "ms": 0,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  },
+  {
+   "seq": 12,
+   "node": "finish",
+   "tool": "assemble",
+   "ms": 0,
+   "error": null,
+   "llm_call": false,
+   "cost_usd": 0.0
+  }
+ ],
+ "accounting": {
+  "planner_events": 4,
+  "requests_attempted": 4,
+  "requests_succeeded": 3,
+  "requests_rejected": 1,
+  "planner_events_not_sent": 0,
+  "billable_input_tokens": 3765,
+  "billable_output_tokens": 282,
+  "per_request": [
+   {
+    "n": 1,
+    "kind": "call",
+    "ms": 1013,
+    "http_status": null,
+    "input_tokens": 1081,
+    "output_tokens": 77,
+    "cost_usd": 0.000739,
+    "provider_error": null
+   },
+   {
+    "n": 2,
+    "kind": "call",
+    "ms": 932,
+    "http_status": null,
+    "input_tokens": 1299,
+    "output_tokens": 107,
+    "cost_usd": 0.00094,
+    "provider_error": null
+   },
+   {
+    "n": 3,
+    "kind": "call",
+    "ms": 961,
+    "http_status": null,
+    "input_tokens": 1385,
+    "output_tokens": 98,
+    "cost_usd": 0.000945,
+    "provider_error": null
+   },
+   {
+    "n": 4,
+    "kind": "http_error",
+    "ms": 218,
+    "http_status": 403,
+    "input_tokens": null,
+    "output_tokens": null,
+    "cost_usd": 0.0,
+    "provider_error": {
+     "code": 403,
+     "status": "PERMISSION_DENIED",
+     "message": "Access requires an eligible paid billing account in a supported region, subject to our terms and policies.",
+     "reasons": [],
+     "domain": null,
+     "metadata": {},
+     "body_parsed": true
+    }
+   }
+  ],
+  "cumulative_settled_usd": 0.002623,
+  "ledger": [
+   {
+    "t": 1795985090.978693,
+    "outcome": "ok",
+    "cost_usd": 0.000739024,
+    "cumulative_usd": 0.000739
+   },
+   {
+    "t": 1795985092.034473,
+    "outcome": "ok",
+    "cost_usd": 0.0009397960000000001,
+    "cumulative_usd": 0.001679
+   },
+   {
+    "t": 1795985092.998407,
+    "outcome": "ok",
+    "cost_usd": 0.0009445149999999999,
+    "cumulative_usd": 0.002623
+   },
+   {
+    "t": 1795985093.458091,
+    "outcome": "rejected",
+    "cost_usd": 0.0,
+    "cumulative_usd": 0.002623,
+    "http_status": 403,
+    "error_class": "provider_error"
+   }
+  ],
+  "error_classes": [
+   "provider_error"
+  ]
+ },
+ "determination": "none",
+ "note": "Execution events are the real tool trace. No private reasoning is requested or stored. Not an evaluation result."
+}

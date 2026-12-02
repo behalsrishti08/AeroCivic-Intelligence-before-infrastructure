@@ -1,0 +1,86 @@
+/* AeroCivic Timeless Intelligence: tokens from the selected DESIGN.md (system font stack; no external fonts). */
+body.ux2{--surface:#faf9f7;--surface-low:#f4f3f1;--surface-high:#e9e8e6;--on-surface:#1a1c1b;--on-variant:#45464d;--ink:#1a1c1b;--mute:#5b6070;--navy:#0B132B;--blue:#2563EB;--blue2:#1D4ED8;--sky:#EAF0FD;--line:#E2E0D8;--line2:#D8D6CE;--bg:#F9F8F6;--ok:#059669;--warn:#D97706;--bad:#DC2626;
+ --r-sm:2px;--r:4px;--r-md:6px;--r-lg:8px;--r-xl:12px;--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+ font-family:Geist,Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.005em;background:var(--bg);color:var(--ink)}
+body.ux2 #ux-head{background:#F9F8F6;border-bottom:1px solid var(--line2)}
+body.ux2 .ux-cta,body.ux2 .ux-btn.primary,body.ux2 #qi-card .qi-go{background:var(--navy);border-color:var(--navy);color:#fff;border-radius:var(--r-md);box-shadow:none}
+body.ux2 .ux-cta:hover:not(:disabled),body.ux2 #qi-card .qi-go:hover:not(:disabled){background:#131a33}
+body.ux2 .ux-card,body.ux2 #qi-card,body.ux2 .ux-cmp{border-radius:var(--r-lg);border-color:var(--line);background:#fff;box-shadow:none}
+body.ux2 .ux-eyebrow,body.ux2 #qi-card h3{font:500 11.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+body.ux2 #qi-card h3.qi-verdict{font:600 22px/1.25 Geist,Inter,system-ui,sans-serif;letter-spacing:-.02em;text-transform:none;color:var(--ink)}
+body.ux2 .ux-h{letter-spacing:-.025em;font-weight:600}
+body.ux2 #qi-card .qi-tile{border-radius:var(--r-lg);background:var(--surface-low);border-color:var(--line)}body.ux2 #qi-card .qi-v{font:600 28px/1.1 var(--mono);letter-spacing:-.03em}body.ux2 #qi-card .qi-k{font:500 11px/1.2 var(--mono);letter-spacing:.05em;text-transform:uppercase}
+body.ux2 #qi-card .qi-tab[aria-selected=true]{border-bottom-color:var(--navy)}body.ux2 #qi-card .qi-btn{color:var(--blue2);border-color:var(--line2);border-radius:var(--r-md);background:#fff}body.ux2 #qi-card .qi-btn:hover{border-color:var(--blue)}
+body.ux2 #qi-card input,body.ux2 #qi-card select{border-radius:var(--r-md);border-color:var(--line2);font-family:var(--mono);font-size:13px}
+body.ux2 #qi-card table th{font:500 11px/1.2 var(--mono);letter-spacing:.05em;text-transform:uppercase}body.ux2 #qi-card table td{font-variant-numeric:tabular-nums}
+body.ux2 .coord,body.ux2 .ux-coord{font-family:var(--mono)}
+/* journey bar */
+#ux-journey{display:flex;align-items:center;gap:8px;padding:6px 20px;background:#F3F1EC;border-bottom:1px solid var(--line2);flex:none;overflow-x:auto}
+#ux-journey ol{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+#ux-journey .jv{display:flex;align-items:center;gap:7px;border:0;background:none;padding:6px 12px;border-radius:var(--r-md);font:600 13px system-ui;color:var(--mute);cursor:pointer;white-space:nowrap}
+#ux-journey .jv i{font:500 11px var(--mono);font-style:normal;border:1px solid var(--line2);border-radius:50%;width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center;background:#fff}
+#ux-journey .jv[aria-current=step]{background:var(--navy);color:#fff}#ux-journey .jv[aria-current=step] i{background:var(--blue);border-color:var(--blue);color:#fff}
+#ux-journey .jv.done i{background:var(--ok);border-color:var(--ok);color:#fff}#ux-journey .jv:disabled{opacity:.45;cursor:default}
+#ux-journey .jv:focus-visible,#ux-journey .jn:focus-visible{outline:3px solid #134074;outline-offset:2px}
+#ux-journey .jx{margin-left:auto;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--on-variant);white-space:nowrap}
+#ux-journey .jn{background:#fff;border:1px solid var(--navy);color:var(--navy);border-radius:var(--r-md);padding:6px 12px;font:600 13px system-ui;cursor:pointer}
+@media(max-width:820px){#ux-journey{padding:4px 8px}#ux-journey .jv{padding:6px 8px}#ux-journey .jv span{display:none}#ux-journey .jv[aria-current=step] span{display:inline}#ux-journey .jx .jt{display:none}}
+body.ux2 .ux-steps{display:none}body.ux2 #ux-head{gap:16px}body.ux2 #ux-head .hs{margin-left:auto}
+body.ux2 aside,body.ux2 #body,body.ux2 #qi-card,body.ux2 .qi-result,body.ux2 .qi-panel{min-width:0;max-width:100%}body.ux2 #body{overflow-x:hidden}body.ux2 #qi-card .qi-scroll{max-width:100%;overflow-x:auto}
+@media(max-width:820px){#ux-journey{flex-wrap:wrap;overflow-x:visible}#ux-journey ol{flex:1 1 auto;overflow-x:auto}#ux-journey .jx{margin-left:0;width:100%;justify-content:space-between}#ux-journey .jn{flex:1;max-width:100%}body.ux2 #qi-card{padding:12px}body.ux2 #qi-card .qi-tab{padding:9px 9px}}
+.ask-nudge{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:#EAF0FD;border-bottom:1px solid #C8D6F5;padding:8px 12px;font-size:12.5px;color:#1e293b}.ask-nudge .jn{background:#0B132B;color:#fff;border:0;border-radius:6px;padding:6px 12px;font:600 12.5px system-ui;cursor:pointer}.ask-nudge .jn:focus-visible{outline:3px solid #134074;outline-offset:2px}
+
+/* ---- welcome (Timeless Intelligence, from Stitch Welcome v2) ---- */
+#ux-welcome{background:#F7F7F4}
+.wl{width:min(1120px,94vw);margin:0 auto;padding:36px 0 48px;text-align:left;min-width:0}
+.wl-code{font:500 11px/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.wl-hero{background:#fff;border:1px solid var(--line);border-radius:20px;padding:44px min(6vw,56px) 30px;text-align:center;box-shadow:0 1px 2px rgba(15,23,42,.04),0 18px 40px rgba(15,23,42,.05)}
+.wl-mark{width:52px;height:52px;border-radius:14px;border:1px solid var(--line);margin:0 auto 18px;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--navy);background:#F7F7F4;letter-spacing:.02em}
+.wl-eyebrow{font:500 11px/1.4 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:12px}
+.wl-hero h1{font-size:clamp(30px,5vw,46px);line-height:1.08;letter-spacing:-.03em;color:var(--navy);margin:0 0 12px;font-weight:700}
+.wl-hero .lead{max-width:600px;margin:0 auto 24px;color:#475569;font-size:16px}
+.wl-hero .ux-ask{max-width:680px;margin:0 auto;border-radius:14px;box-shadow:none;background:#FAFAF8}
+.wl-hero .ux-ask input{background:transparent;min-width:0}
+.wl-hero .ux-cta{background:var(--navy);color:#fff;border-radius:10px;white-space:nowrap}.wl-hero .ux-cta:hover{background:#13306b}
+.wl-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin-top:16px}
+.wl-chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px;font:inherit;font-size:13px;color:#334155;cursor:pointer}.wl-chip:hover{border-color:var(--blue);color:var(--blue2)}
+.wl-sec{margin-top:40px}.wl-sec h2{font-size:20px;letter-spacing:-.01em;color:var(--navy);margin:0 0 4px}.wl-sub{margin:0 0 16px;color:var(--mute);font-size:13.5px}
+.wl-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.wl-card{display:flex;flex-direction:column;gap:8px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;font:inherit;cursor:pointer;min-width:0}
+.wl-card:hover,.wl-card:focus-visible{border-color:var(--blue);box-shadow:0 6px 18px rgba(21,96,189,.10)}
+.wl-card b{font-size:16px;color:var(--navy);margin-top:6px}.wl-card .wl-d{color:#475569;font-size:13px;flex:1}.wl-card .wl-go{color:var(--blue2);font-weight:600;font-size:13px;border-top:1px solid var(--line);padding-top:10px;margin-top:6px}
+.wl-journey{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.wl-journey li{display:flex;flex-direction:column;gap:6px;padding:16px;border-right:1px solid var(--line);min-width:0}.wl-journey li:last-child{border-right:0}
+.wl-journey b{color:var(--navy);font-size:15px}.wl-journey span:last-child{font-size:12.5px;color:#475569}
+.wl-trusts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.wl-trust{border-left:2px solid var(--blue);padding:2px 0 2px 12px}.wl-trust b{display:block;color:var(--navy);font-size:14px;margin-bottom:2px}.wl-trust span{font-size:12.5px;color:#475569}
+.wl-saved{margin-top:32px}.wl-saved:empty{display:none}.wl-more{margin-top:4px}
+.wl-foot{margin-top:28px;text-align:center}
+@media(max-width:1000px){.wl-cards,.wl-trusts{grid-template-columns:repeat(2,minmax(0,1fr))}.wl-journey{grid-template-columns:repeat(3,minmax(0,1fr))}.wl-journey li{border-bottom:1px solid var(--line)}.wl-journey li:nth-child(3n){border-right:0}}
+@media(max-width:600px){.wl{padding-top:20px}.wl-hero{padding:28px 16px 22px}.wl-cards,.wl-trusts{grid-template-columns:1fr}.wl-journey{grid-template-columns:repeat(2,minmax(0,1fr))}.wl-journey li:nth-child(3n){border-right:1px solid var(--line)}.wl-journey li:nth-child(2n){border-right:0}.wl-hero .ux-ask{flex-wrap:wrap}.wl-hero .ux-ask input{flex-basis:100%}.wl-hero .ux-cta{flex:1}}
+
+#ux-purpose{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;padding:7px 14px;background:#F2F5FA;border-bottom:1px solid var(--line);font-size:12.5px}
+#ux-purpose .pl{font:500 11px/1 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-right:4px}
+#ux-purpose .pq{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 11px;font:inherit;font-size:12.5px;color:#334155;cursor:pointer;max-width:100%;text-align:left}#ux-purpose .pq:hover{border-color:var(--blue);color:var(--blue2)}
+#ux-purpose .pa{background:var(--navy);color:#fff;border-color:var(--navy)}#ux-purpose .px{margin-left:auto;border:0;background:none;font-size:18px;line-height:1;color:var(--mute);cursor:pointer}
+#ux-purpose[hidden]{display:none!important}
+#ux-stale{position:relative;z-index:60;background:#FFF4D6;border-bottom:1px solid #E8C770;color:#5B4100;padding:8px 14px;font-size:13px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+
+/* one primary action per stage: the journey bar's next action; the legacy bottom button stays only where it exports */
+body.ux2[data-stage="explore"] #ux-cta,body.ux2[data-stage="plan"] #ux-cta{display:none!important}
+
+/* Ask lives in the journey bar (no floating button over controls); the panel still opens from the same control */
+body.ux2 #ask-open{position:absolute!important;width:1px;height:1px;opacity:0;overflow:hidden;pointer-events:none;right:0;bottom:0}
+body[data-stage="welcome"] #ux-journey .ja{display:none}
+#ux-journey .ja{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;font-weight:600;color:var(--navy);cursor:pointer}#ux-journey .ja:hover{border-color:var(--blue)}
+.wl-privacy{max-width:760px;margin:8px auto 0;font-size:12px;color:var(--mute)}
+.ux-exec{border-left:3px solid var(--blue)}.ux-exec ul{margin:4px 0 6px 18px;padding:0}.ux-exec li{margin:3px 0}
+body.ux2[data-stage="understand"] #ux-cta .ux-cta{display:none!important}
+.qi-pareto{margin:10px 0 14px;padding:10px 12px;border:1px solid var(--ti-line,#d8e0ea);border-radius:12px;background:#fff}.qi-pareto svg{width:100%;height:auto;display:block}.qi-pdetail{margin:8px 0;padding:8px 10px;border-radius:8px;background:#f4f7fb;font-size:13px}.qi-pleg{margin:6px 0}.qi-trade tr.qi-sel{outline:2px solid #1b5fa6;outline-offset:-2px}.qi-pareto g:focus-visible{outline:3px solid #134074}
+.ask-tt{border-collapse:collapse;width:100%;font-size:12px}.ask-tt td,.ask-tt th{border-bottom:1px solid #e4eaf1;padding:3px 6px;text-align:left}.ask-trace{margin:6px 0}
+
+#layers{max-height:calc(100vh - 330px);overflow:auto}
+#obs-panel .card{margin-top:6px}
+
+.qi-suff{border:1px solid #d8e0ea;border-radius:10px;padding:10px 14px;margin:0 0 12px;background:#f8fafc}.qi-suff p{margin:4px 0}.qi-pol{margin:12px 0}
+.wl-tagline{margin:4px 0 0;font-size:15px;letter-spacing:.02em;color:#556275}

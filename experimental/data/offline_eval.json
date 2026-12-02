@@ -1,0 +1,1807 @@
+{
+ "kind": "offline_behavioural_comparison",
+ "accuracy": "not measured: gold labels pending",
+ "human_evaluation": "none",
+ "models_called": 0,
+ "cost_usd": 0.0,
+ "summary": {
+  "questions": 30,
+  "captured": 10,
+  "uncaptured": 20,
+  "uncaptured_reported_as_gap": {
+   "lab_single_search": 20,
+   "lab_heuristic_agent": 20
+  },
+  "captured_with_pages": {
+   "lab_single_search": 10,
+   "lab_heuristic_agent": 10
+  },
+  "mean_steps": {
+   "lab_single_search": 1.0,
+   "lab_heuristic_agent": 2.0
+  }
+ },
+ "rows": [
+  {
+   "id": "LAK-01",
+   "jurisdiction": "Lakeland",
+   "question": "Explicit definition of vertiport",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "LAK-02",
+   "jurisdiction": "Lakeland",
+   "question": "Definition of heliport or helipad",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "LAK-03",
+   "jurisdiction": "Lakeland",
+   "question": "Zoning districts mentioning aviation landing facilities",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "LAK-04",
+   "jurisdiction": "Lakeland",
+   "question": "Permitted versus conditional use classification",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "LAK-05",
+   "jurisdiction": "Lakeland",
+   "question": "Special approval or hearing procedure",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "LAK-06",
+   "jurisdiction": "Lakeland",
+   "question": "Airport overlay or airport compatibility provisions",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "LAK-07",
+   "jurisdiction": "Lakeland",
+   "question": "Noise provisions explicitly relevant to aviation facilities",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "LAK-08",
+   "jurisdiction": "Lakeland",
+   "question": "References to state or federal aviation approvals",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "LAK-09",
+   "jurisdiction": "Lakeland",
+   "question": "Dimensional, setback, or location requirements",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "LAK-10",
+   "jurisdiction": "Lakeland",
+   "question": "Cross-references requiring another code section",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "ORL-01",
+   "jurisdiction": "Orlando",
+   "question": "Explicit definition of vertiport",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "ORL-02",
+   "jurisdiction": "Orlando",
+   "question": "Definition of heliport or helipad",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "ORL-03",
+   "jurisdiction": "Orlando",
+   "question": "Zoning districts mentioning aviation landing facilities",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "ORL-04",
+   "jurisdiction": "Orlando",
+   "question": "Permitted versus conditional use classification",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "ORL-05",
+   "jurisdiction": "Orlando",
+   "question": "Special approval or hearing procedure",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "ORL-06",
+   "jurisdiction": "Orlando",
+   "question": "Airport overlay or airport compatibility provisions",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "ORL-07",
+   "jurisdiction": "Orlando",
+   "question": "Noise provisions explicitly relevant to aviation facilities",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "ORL-08",
+   "jurisdiction": "Orlando",
+   "question": "References to state or federal aviation approvals",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "ORL-09",
+   "jurisdiction": "Orlando",
+   "question": "Dimensional, setback, or location requirements",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "ORL-10",
+   "jurisdiction": "Orlando",
+   "question": "Cross-references requiring another code section",
+   "captured": false,
+   "saved": {
+    "A": [],
+    "B2": []
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_gap",
+     "steps": 1,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured"
+     ]
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_gap",
+     "steps": 2,
+     "pages": [],
+     "gaps": [
+      "no_documents_captured",
+      "coverage_not_captured"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": null,
+    "single_vs_B2": null,
+    "A_vs_B2": null
+   }
+  },
+  {
+   "id": "PBC-01",
+   "jurisdiction": "Palm Beach",
+   "question": "Explicit definition of vertiport",
+   "captured": true,
+   "saved": {
+    "A": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      130
+     ],
+     [
+      "pbc_article4",
+      133
+     ]
+    ],
+    "B2": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      122
+     ],
+     [
+      "pbc_article4",
+      128
+     ]
+    ]
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_found",
+     "steps": 1,
+     "pages": [
+      [
+       "pbc_article4",
+       135
+      ],
+      [
+       "pbc_article4",
+       5
+      ],
+      [
+       "pbc_article4",
+       177
+      ],
+      [
+       "pbc_article4",
+       29
+      ],
+      [
+       "pbc_article4",
+       152
+      ]
+     ],
+     "gaps": []
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_found",
+     "steps": 2,
+     "pages": [
+      [
+       "pbc_article4",
+       135
+      ],
+      [
+       "pbc_article4",
+       5
+      ],
+      [
+       "pbc_article4",
+       177
+      ],
+      [
+       "pbc_article4",
+       29
+      ],
+      [
+       "pbc_article4",
+       152
+      ]
+     ],
+     "gaps": [
+      "unresolved_cross_reference"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": 0.111,
+    "single_vs_B2": 0.111,
+    "A_vs_B2": 0.429
+   }
+  },
+  {
+   "id": "PBC-02",
+   "jurisdiction": "Palm Beach",
+   "question": "Definition of heliport or helipad",
+   "captured": true,
+   "saved": {
+    "A": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      133
+     ]
+    ],
+    "B2": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      123
+     ],
+     [
+      "pbc_article4",
+      94
+     ]
+    ]
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_found",
+     "steps": 1,
+     "pages": [
+      [
+       "pbc_article4",
+       135
+      ],
+      [
+       "pbc_article4",
+       133
+      ],
+      [
+       "pbc_article4",
+       5
+      ],
+      [
+       "pbc_article4",
+       29
+      ],
+      [
+       "pbc_article4",
+       152
+      ]
+     ],
+     "gaps": []
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_found",
+     "steps": 2,
+     "pages": [
+      [
+       "pbc_article4",
+       135
+      ],
+      [
+       "pbc_article4",
+       133
+      ],
+      [
+       "pbc_article4",
+       5
+      ],
+      [
+       "pbc_article4",
+       29
+      ],
+      [
+       "pbc_article4",
+       152
+      ]
+     ],
+     "gaps": [
+      "unresolved_cross_reference"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": 0.25,
+    "single_vs_B2": 0.25,
+    "A_vs_B2": 0.333
+   }
+  },
+  {
+   "id": "PBC-03",
+   "jurisdiction": "Palm Beach",
+   "question": "Zoning districts mentioning aviation landing facilities",
+   "captured": true,
+   "saved": {
+    "A": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      130
+     ]
+    ],
+    "B2": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      63
+     ],
+     [
+      "pbc_article4",
+      88
+     ]
+    ]
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_found",
+     "steps": 1,
+     "pages": [
+      [
+       "pbc_article4",
+       135
+      ],
+      [
+       "pbc_article4",
+       136
+      ],
+      [
+       "pbc_article4",
+       5
+      ],
+      [
+       "pbc_article4",
+       133
+      ],
+      [
+       "pbc_article4",
+       130
+      ]
+     ],
+     "gaps": []
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_found",
+     "steps": 2,
+     "pages": [
+      [
+       "pbc_article4",
+       135
+      ],
+      [
+       "pbc_article4",
+       136
+      ],
+      [
+       "pbc_article4",
+       5
+      ],
+      [
+       "pbc_article4",
+       133
+      ],
+      [
+       "pbc_article4",
+       130
+      ]
+     ],
+     "gaps": [
+      "unresolved_cross_reference"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": 0.429,
+    "single_vs_B2": 0.429,
+    "A_vs_B2": 0.429
+   }
+  },
+  {
+   "id": "PBC-04",
+   "jurisdiction": "Palm Beach",
+   "question": "Permitted versus conditional use classification",
+   "captured": true,
+   "saved": {
+    "A": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      130
+     ]
+    ],
+    "B2": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      60
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      75
+     ],
+     [
+      "pbc_article4",
+      154
+     ]
+    ]
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_found",
+     "steps": 1,
+     "pages": [
+      [
+       "pbc_article4",
+       1
+      ],
+      [
+       "pbc_article4",
+       10
+      ],
+      [
+       "pbc_article4",
+       13
+      ],
+      [
+       "pbc_article4",
+       104
+      ],
+      [
+       "pbc_article4",
+       11
+      ]
+     ],
+     "gaps": []
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_found",
+     "steps": 2,
+     "pages": [
+      [
+       "pbc_article4",
+       1
+      ],
+      [
+       "pbc_article4",
+       10
+      ],
+      [
+       "pbc_article4",
+       13
+      ],
+      [
+       "pbc_article4",
+       104
+      ],
+      [
+       "pbc_article4",
+       11
+      ]
+     ],
+     "gaps": []
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": 0.0,
+    "single_vs_B2": 0.0,
+    "A_vs_B2": 0.286
+   }
+  },
+  {
+   "id": "PBC-05",
+   "jurisdiction": "Palm Beach",
+   "question": "Special approval or hearing procedure",
+   "captured": true,
+   "saved": {
+    "A": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      133
+     ]
+    ],
+    "B2": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      75
+     ],
+     [
+      "pbc_article4",
+      172
+     ],
+     [
+      "pbc_article4",
+      190
+     ],
+     [
+      "pbc_article4",
+      5
+     ]
+    ]
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_found",
+     "steps": 1,
+     "pages": [
+      [
+       "pbc_article4",
+       75
+      ],
+      [
+       "pbc_article4",
+       190
+      ],
+      [
+       "pbc_article4",
+       172
+      ],
+      [
+       "pbc_article4",
+       10
+      ],
+      [
+       "pbc_article4",
+       159
+      ]
+     ],
+     "gaps": []
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_found",
+     "steps": 2,
+     "pages": [
+      [
+       "pbc_article4",
+       75
+      ],
+      [
+       "pbc_article4",
+       190
+      ],
+      [
+       "pbc_article4",
+       172
+      ],
+      [
+       "pbc_article4",
+       10
+      ],
+      [
+       "pbc_article4",
+       159
+      ]
+     ],
+     "gaps": []
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": 0.429,
+    "single_vs_B2": 0.429,
+    "A_vs_B2": 0.143
+   }
+  },
+  {
+   "id": "PBC-06",
+   "jurisdiction": "Palm Beach",
+   "question": "Airport overlay or airport compatibility provisions",
+   "captured": true,
+   "saved": {
+    "A": [
+     [
+      "pbc_article4",
+      122
+     ],
+     [
+      "pbc_article4",
+      88
+     ],
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      9
+     ]
+    ],
+    "B2": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      9
+     ],
+     [
+      "pbc_article4",
+      63
+     ],
+     [
+      "pbc_article4",
+      88
+     ],
+     [
+      "pbc_article4",
+      149
+     ]
+    ]
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_found",
+     "steps": 1,
+     "pages": [
+      [
+       "pbc_article4",
+       9
+      ],
+      [
+       "pbc_article4",
+       122
+      ],
+      [
+       "pbc_article4",
+       84
+      ],
+      [
+       "pbc_article4",
+       1
+      ],
+      [
+       "pbc_article4",
+       149
+      ]
+     ],
+     "gaps": []
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_found",
+     "steps": 2,
+     "pages": [
+      [
+       "pbc_article4",
+       9
+      ],
+      [
+       "pbc_article4",
+       122
+      ],
+      [
+       "pbc_article4",
+       84
+      ],
+      [
+       "pbc_article4",
+       1
+      ],
+      [
+       "pbc_article4",
+       149
+      ]
+     ],
+     "gaps": [
+      "unresolved_cross_reference"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": 0.25,
+    "single_vs_B2": 0.25,
+    "A_vs_B2": 0.429
+   }
+  },
+  {
+   "id": "PBC-07",
+   "jurisdiction": "Palm Beach",
+   "question": "Noise provisions explicitly relevant to aviation facilities",
+   "captured": true,
+   "saved": {
+    "A": [],
+    "B2": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      193
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      128
+     ],
+     [
+      "pbc_article4",
+      195
+     ]
+    ]
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_found",
+     "steps": 1,
+     "pages": [
+      [
+       "pbc_article4",
+       156
+      ],
+      [
+       "pbc_article4",
+       193
+      ],
+      [
+       "pbc_article4",
+       32
+      ],
+      [
+       "pbc_article4",
+       174
+      ],
+      [
+       "pbc_article4",
+       195
+      ]
+     ],
+     "gaps": []
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_found",
+     "steps": 2,
+     "pages": [
+      [
+       "pbc_article4",
+       156
+      ],
+      [
+       "pbc_article4",
+       193
+      ],
+      [
+       "pbc_article4",
+       32
+      ],
+      [
+       "pbc_article4",
+       174
+      ],
+      [
+       "pbc_article4",
+       195
+      ]
+     ],
+     "gaps": []
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": 0.25,
+    "single_vs_B2": 0.25,
+    "A_vs_B2": 0.0
+   }
+  },
+  {
+   "id": "PBC-08",
+   "jurisdiction": "Palm Beach",
+   "question": "References to state or federal aviation approvals",
+   "captured": true,
+   "saved": {
+    "A": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      128
+     ],
+     [
+      "pbc_article4",
+      88
+     ],
+     [
+      "pbc_article4",
+      149
+     ]
+    ],
+    "B2": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      128
+     ],
+     [
+      "pbc_article4",
+      155
+     ]
+    ]
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_found",
+     "steps": 1,
+     "pages": [
+      [
+       "pbc_article4",
+       135
+      ],
+      [
+       "pbc_article4",
+       125
+      ],
+      [
+       "pbc_article4",
+       88
+      ],
+      [
+       "pbc_article4",
+       130
+      ],
+      [
+       "pbc_article4",
+       171
+      ]
+     ],
+     "gaps": []
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_found",
+     "steps": 2,
+     "pages": [
+      [
+       "pbc_article4",
+       135
+      ],
+      [
+       "pbc_article4",
+       125
+      ],
+      [
+       "pbc_article4",
+       88
+      ],
+      [
+       "pbc_article4",
+       130
+      ],
+      [
+       "pbc_article4",
+       171
+      ]
+     ],
+     "gaps": [
+      "unresolved_cross_reference"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": 0.111,
+    "single_vs_B2": 0.111,
+    "A_vs_B2": 0.25
+   }
+  },
+  {
+   "id": "PBC-09",
+   "jurisdiction": "Palm Beach",
+   "question": "Dimensional, setback, or location requirements",
+   "captured": true,
+   "saved": {
+    "A": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      130
+     ]
+    ],
+    "B2": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      161
+     ],
+     [
+      "pbc_article4",
+      59
+     ]
+    ]
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_found",
+     "steps": 1,
+     "pages": [
+      [
+       "pbc_article4",
+       162
+      ],
+      [
+       "pbc_article4",
+       163
+      ],
+      [
+       "pbc_article4",
+       6
+      ],
+      [
+       "pbc_article4",
+       59
+      ],
+      [
+       "pbc_article4",
+       166
+      ]
+     ],
+     "gaps": []
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_found",
+     "steps": 2,
+     "pages": [
+      [
+       "pbc_article4",
+       162
+      ],
+      [
+       "pbc_article4",
+       163
+      ],
+      [
+       "pbc_article4",
+       6
+      ],
+      [
+       "pbc_article4",
+       59
+      ],
+      [
+       "pbc_article4",
+       166
+      ]
+     ],
+     "gaps": []
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": 0.111,
+    "single_vs_B2": 0.111,
+    "A_vs_B2": 0.286
+   }
+  },
+  {
+   "id": "PBC-10",
+   "jurisdiction": "Palm Beach",
+   "question": "Cross-references requiring another code section",
+   "captured": true,
+   "saved": {
+    "A": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      5
+     ],
+     [
+      "pbc_article4",
+      136
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      130
+     ]
+    ],
+    "B2": [
+     [
+      "pbc_article4",
+      135
+     ],
+     [
+      "pbc_article4",
+      133
+     ],
+     [
+      "pbc_article4",
+      1
+     ],
+     [
+      "pbc_article4",
+      141
+     ],
+     [
+      "pbc_article4",
+      5
+     ]
+    ]
+   },
+   "systems": {
+    "lab_single_search": {
+     "status": "evidence_found",
+     "steps": 1,
+     "pages": [
+      [
+       "pbc_article4",
+       184
+      ],
+      [
+       "pbc_article4",
+       60
+      ],
+      [
+       "pbc_article4",
+       133
+      ],
+      [
+       "pbc_article4",
+       98
+      ],
+      [
+       "pbc_article4",
+       167
+      ]
+     ],
+     "gaps": []
+    },
+    "lab_heuristic_agent": {
+     "status": "evidence_found",
+     "steps": 2,
+     "pages": [
+      [
+       "pbc_article4",
+       184
+      ],
+      [
+       "pbc_article4",
+       60
+      ],
+      [
+       "pbc_article4",
+       133
+      ],
+      [
+       "pbc_article4",
+       98
+      ],
+      [
+       "pbc_article4",
+       167
+      ]
+     ],
+     "gaps": [
+      "unresolved_cross_reference"
+     ]
+    }
+   },
+   "overlap": {
+    "heuristic_vs_B2": 0.111,
+    "single_vs_B2": 0.111,
+    "A_vs_B2": 0.429
+   }
+  }
+ ],
+ "notes": [
+  "Overlap with saved retrieval is descriptive. A higher overlap is not higher accuracy.",
+  "Model-only, conventional RAG with a model, C-v0.2 and the model-driven agent are not run here; see EVALUATION_PLAN.md."
+ ]
+}

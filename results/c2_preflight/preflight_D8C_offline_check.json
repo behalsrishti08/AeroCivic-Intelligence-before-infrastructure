@@ -1,0 +1,138 @@
+{
+ "report": "C-v0.2 live preflight",
+ "all_checks_ok": false,
+ "model": "google/gemini-2.5-flash",
+ "prices": {
+  "in_per_m": 0.3,
+  "out_per_m": 2.5,
+  "margin": 1.3,
+  "note": "verify on the provider's model page; these are YOUR inputs"
+ },
+ "checks": [
+  {
+   "check": "frozen A / B-v0.1 / result files unchanged (FROZEN_HASHES.txt)",
+   "ok": true,
+   "detail": "6 OK"
+  },
+  {
+   "check": "pre-registration freeze (probes, criteria, validators, runner) matches FROZEN_C2_PREREG.txt",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "C-v0.2 prompt/schema hash is 88607d9a79a4",
+   "ok": true,
+   "detail": "88607d9a79a4"
+  },
+  {
+   "check": "probe set has 20 probes with a registered criterion each",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "stored BGE retrieval: C-v0.1 run and B2 run have identical ordered pages, scores and ranks",
+   "ok": true,
+   "detail": "10 questions, 50 hits, 0 difference(s)"
+  },
+  {
+   "check": "passages.jsonl hash equals the hash recorded in run_C.json and run_B2_bge.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "retrieval embedder recorded in run_C.json is the BGE ONNX model",
+   "ok": true,
+   "detail": "fastembed:BAAI/bge-small-en-v1.5 (ONNX)"
+  },
+  {
+   "check": "original captured Article 4 PDF restored and hash-correct",
+   "ok": true,
+   "detail": "~/mnt/Desktop/AAM-Planning-Evidence/captured/pbc_article4/Article4.pdf"
+  },
+  {
+   "check": "OPENROUTER_API_KEY is set in this shell (value never read into the report)",
+   "ok": false,
+   "detail": "NOT set; export it before the live commands"
+  },
+  {
+   "check": "output name free: results/c2/probes_C2_CANARY_google_gemini-2.5-flash.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "output name free: results/c2/probes_C2_google_gemini-2.5-flash.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "output name free: results/c2/run_C2_dev10_google_gemini-2.5-flash.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "output name free: results/c2/trace_C2_dev10_google_gemini-2.5-flash.jsonl",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "mock outputs are in results/c2_mock and docs/mock only; results/c2 holds no MOCK file",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "stage_ceilings": {
+  "canary": {
+   "planned_requests": 1,
+   "max_requests": 3,
+   "max_output_tokens": 800,
+   "max_total_tokens": 20000,
+   "max_prompt_tokens_est": 880,
+   "worst_case_ceiling_usd": 0.0088,
+   "planned_worst_case_usd": 0.0029
+  },
+  "probes": {
+   "planned_requests": 20,
+   "max_requests": 22,
+   "max_output_tokens": 800,
+   "max_total_tokens": 80000,
+   "max_prompt_tokens_est": 971,
+   "worst_case_ceiling_usd": 0.0649,
+   "planned_worst_case_usd": 0.0589
+  },
+  "dev10": {
+   "planned_requests": 10,
+   "max_requests": 12,
+   "max_output_tokens": 1600,
+   "max_total_tokens": 150000,
+   "max_prompt_tokens_est": 10863,
+   "worst_case_ceiling_usd": 0.1088,
+   "planned_worst_case_usd": 0.09
+  }
+ },
+ "sum_of_ceilings_usd": 0.1825,
+ "user_budget_usd": 0.2,
+ "cost_control_note": "ceilings are charged client-side before each attempt (retries included); failed attempts and responses without usage keep the worst-case charge. Not a provider-side cap.",
+ "expected_commands_use": {
+  "canary": {
+   "max_requests": 3,
+   "max_output_tokens": 800,
+   "max_total_tokens": 20000
+  },
+  "probes": {
+   "max_requests": 22,
+   "max_output_tokens": 800,
+   "max_total_tokens": 80000
+  },
+  "dev10": {
+   "max_requests": 12,
+   "max_output_tokens": 1600,
+   "max_total_tokens": 150000
+  }
+ },
+ "output_names": {
+  "canary": "results/c2/probes_C2_CANARY_google_gemini-2.5-flash.json",
+  "probes": "results/c2/probes_C2_google_gemini-2.5-flash.json",
+  "dev10_run": "results/c2/run_C2_dev10_google_gemini-2.5-flash.json",
+  "dev10_trace": "results/c2/trace_C2_dev10_google_gemini-2.5-flash.jsonl"
+ }
+}

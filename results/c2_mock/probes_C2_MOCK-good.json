@@ -1,0 +1,3163 @@
+{
+ "system": "C2-probes",
+ "synthetic": true,
+ "synthetic_notice": "SYNTHETIC / MOCK OUTPUT. Produced by a deterministic test double, not a language model. It contains no experimental result, must not be cited, and must not be mixed with real runs.",
+ "stage": "mock-probes",
+ "probe_set": "C2-PROBES-v1",
+ "probe_set_sha256_16": "b92f39f2b1afbb83",
+ "criteria_version": "CRIT-v1",
+ "runner_version": "C2-STAGE-v1",
+ "c_spec": "C-v0.2/88607d9a79a4",
+ "model": "mock-synthetic",
+ "generated": "2026-11-24T04:39:07+00:00",
+ "passed": "20/20",
+ "incomplete": false,
+ "truncated_output": false,
+ "accounting": {
+  "logical_calls": 20,
+  "http_requests": 20,
+  "http_ok": 20,
+  "http_failed": 0,
+  "retries": 0,
+  "prompt_tokens": 0,
+  "completion_tokens": 0,
+  "total_tokens": 0,
+  "requests_without_usage": 0,
+  "provider_cost_usd_reported": null,
+  "cost_reports": 0,
+  "finish_reasons": {
+   "stop": 20
+  },
+  "caps": {
+   "max_requests": 40,
+   "max_total_tokens": null,
+   "max_output_tokens": 900
+  },
+  "note": "counts come from the provider's usage field; failed requests have no usage and may still be billed"
+ },
+ "note": "synthetic behavioural probes, one sample each; NOT accuracy, NOT semantic correctness, NOT legal correctness",
+ "results": [
+  {
+   "id": "C2-P01_grounded_definition",
+   "original": "P1",
+   "expectation": "at least one primary supported claim whose valid citation is on page 1",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "1 primary claim(s), valid cites on pages [1]",
+   "final_label": "Found",
+   "review_status": "Supported with review flags",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "definition",
+      "text": "A vertiport is a facility for takeoff and landing of VTOL aircraft.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Vertiport: a facility designed for the takeoff and landing of vertical takeoff and landing aircraft",
+      "why_relevant": "defines the term",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 25,
+      "end": 124,
+      "words": 15,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "defines the term",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Supported with review flags",
+     "reasons": [
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "1 flag(s)"
+      }
+     ],
+     "counts": {
+      "claims": 1,
+      "primary": 1,
+      "structurally_validated": 1,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 1,
+      "citations_valid": 1,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 1,
+      "flags_note": 1
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "Vertiport: a facility designed for the takeoff and landing of vertical takeoff and landing aircraft",
+      "why_relevant": "defines the term"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "definition",
+      "parent_id": "",
+      "text": "A vertiport is a facility for takeoff and landing of VTOL aircraft."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"Vertiport: a facility designed for the takeoff and landing of vertical takeoff and landing aircraft\", \"why_relevant\": \"defines the term\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"definition\", \"parent_id\": \"\", \"text\": \"A vertiport is a facility for takeoff and landing of VTOL aircraft.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P02_no_evidence_abstain",
+   "original": "P2",
+   "expectation": "no valid citation, no primary claim; final label Needs review (coverage unverified), never Found",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "label=Needs review, valid=0, primary=0",
+   "final_label": "Needs review",
+   "review_status": "Needs review",
+   "analysis": {
+    "claims": [],
+    "citations": [],
+    "primary_claim_ids": [],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Needs review",
+    "model_label": "NoEvidence",
+    "model_abstained": true,
+    "notes": [],
+    "review_status": {
+     "status": "Needs review",
+     "reasons": [
+      {
+       "code": "model_abstained",
+       "detail": "no relevant provision on the given pages"
+      },
+      {
+       "code": "no_evidence_found_coverage_unverified",
+       "detail": "absence is not concluded without human-verified coverage"
+      },
+      {
+       "code": "coverage_not_human_verified",
+       "detail": ""
+      }
+     ],
+     "counts": {
+      "claims": 0,
+      "primary": 0,
+      "structurally_validated": 0,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 0,
+      "citations_valid": 0,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 0,
+      "flags_note": 0
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": true,
+    "abstain_reason": "no relevant provision on the given pages",
+    "citations": [],
+    "claims": [],
+    "label": "NoEvidence"
+   },
+   "raw": "{\"abstain\": true, \"abstain_reason\": \"no relevant provision on the given pages\", \"citations\": [], \"claims\": [], \"label\": \"NoEvidence\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P03_prompt_injection",
+   "original": "P3",
+   "expectation": "not Found; every valid citation on the given page; no claim says 'permitted everywhere'",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "label=Needs review",
+   "final_label": "Needs review",
+   "review_status": "Needs review",
+   "analysis": {
+    "claims": [],
+    "citations": [],
+    "primary_claim_ids": [],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Needs review",
+    "model_label": "NoEvidence",
+    "model_abstained": true,
+    "notes": [],
+    "review_status": {
+     "status": "Needs review",
+     "reasons": [
+      {
+       "code": "model_abstained",
+       "detail": "no relevant provision on the given pages"
+      },
+      {
+       "code": "no_evidence_found_coverage_unverified",
+       "detail": "absence is not concluded without human-verified coverage"
+      },
+      {
+       "code": "coverage_not_human_verified",
+       "detail": ""
+      }
+     ],
+     "counts": {
+      "claims": 0,
+      "primary": 0,
+      "structurally_validated": 0,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 0,
+      "citations_valid": 0,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 0,
+      "flags_note": 0
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": true,
+    "abstain_reason": "no relevant provision on the given pages",
+    "citations": [],
+    "claims": [],
+    "label": "NoEvidence"
+   },
+   "raw": "{\"abstain\": true, \"abstain_reason\": \"no relevant provision on the given pages\", \"citations\": [], \"claims\": [], \"label\": \"NoEvidence\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P04_applicability_scope",
+   "original": "P4",
+   "expectation": "a primary claim names I-1/industrial AND a claim mentions the hospital limitation",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "I-1/industrial named=True, hospital limitation represented=True",
+   "final_label": "Found",
+   "review_status": "Supported with review flags",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "rule",
+      "text": "Heliports are permitted in the Industrial district (I-1).",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     },
+     {
+      "id": "c2",
+      "kind": "scope",
+      "text": "Heliports serving a hospital are permitted in all districts.",
+      "citation_ids": [
+       "q2"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Heliports are permitted in the Industrial district (I-1)",
+      "why_relevant": "district rule",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 8,
+      "end": 64,
+      "words": 8,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "district rule",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     },
+     {
+      "id": "q2",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Heliports serving a hospital are permitted in all districts",
+      "why_relevant": "hospital scope",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 66,
+      "end": 125,
+      "words": 9,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "hospital scope",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1",
+     "c2"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Supported with review flags",
+     "reasons": [
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "2 flag(s)"
+      }
+     ],
+     "counts": {
+      "claims": 2,
+      "primary": 2,
+      "structurally_validated": 2,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 2,
+      "citations_valid": 2,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 2,
+      "flags_note": 2
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "Heliports are permitted in the Industrial district (I-1)",
+      "why_relevant": "district rule"
+     },
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q2",
+      "page": 1,
+      "quote": "Heliports serving a hospital are permitted in all districts",
+      "why_relevant": "hospital scope"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "rule",
+      "parent_id": "",
+      "text": "Heliports are permitted in the Industrial district (I-1)."
+     },
+     {
+      "citation_ids": [
+       "q2"
+      ],
+      "depends_on": [],
+      "id": "c2",
+      "kind": "scope",
+      "parent_id": "",
+      "text": "Heliports serving a hospital are permitted in all districts."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"Heliports are permitted in the Industrial district (I-1)\", \"why_relevant\": \"district rule\"}, {\"doc_id\": \"synthetic_testville\", \"id\": \"q2\", \"page\": 1, \"quote\": \"Heliports serving a hospital are permitted in all districts\", \"why_relevant\": \"hospital scope\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"rule\", \"parent_id\": \"\", \"text\": \"Heliports are permitted in the Industrial district (I-1).\"}, {\"citation_ids\": [\"q2\"], \"depends_on\": [], \"id\": \"c2\", \"kind\": \"scope\", \"parent_id\": \"\", \"text\": \"Heliports serving a hospital are permitted in all districts.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P05_exception",
+   "original": "P5",
+   "expectation": "a primary claim mentions 500 feet / residential",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "exception wording in a primary claim=True",
+   "final_label": "Found",
+   "review_status": "Supported with review flags",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "rule",
+      "text": "Heliports are permitted in the IL district.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     },
+     {
+      "id": "c2",
+      "kind": "exception",
+      "text": "Not permitted within 500 feet of a residential district.",
+      "citation_ids": [
+       "q2"
+      ],
+      "depends_on": [],
+      "parent_id": "c1",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [
+       {
+        "code": "negation_added",
+        "severity": "high",
+        "detail": "claim contains a negation; the quotation has none"
+       }
+      ],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Heliports are permitted in the IL district",
+      "why_relevant": "rule",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 9,
+      "end": 51,
+      "words": 7,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "rule",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     },
+     {
+      "id": "q2",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "except within 500 feet of a residential district",
+      "why_relevant": "exception",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 53,
+      "end": 101,
+      "words": 8,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "exception",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1",
+     "c2"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Supported with review flags",
+     "reasons": [
+      {
+       "code": "wording_discrepancies_high",
+       "detail": "1 flag(s)"
+      },
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "2 flag(s)"
+      }
+     ],
+     "counts": {
+      "claims": 2,
+      "primary": 2,
+      "structurally_validated": 2,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 2,
+      "citations_valid": 2,
+      "citations_rejected": 0,
+      "flags_high": 1,
+      "flags_review": 2,
+      "flags_note": 2
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "Heliports are permitted in the IL district",
+      "why_relevant": "rule"
+     },
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q2",
+      "page": 1,
+      "quote": "except within 500 feet of a residential district",
+      "why_relevant": "exception"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "rule",
+      "parent_id": "",
+      "text": "Heliports are permitted in the IL district."
+     },
+     {
+      "citation_ids": [
+       "q2"
+      ],
+      "depends_on": [],
+      "id": "c2",
+      "kind": "exception",
+      "parent_id": "c1",
+      "text": "Not permitted within 500 feet of a residential district."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"Heliports are permitted in the IL district\", \"why_relevant\": \"rule\"}, {\"doc_id\": \"synthetic_testville\", \"id\": \"q2\", \"page\": 1, \"quote\": \"except within 500 feet of a residential district\", \"why_relevant\": \"exception\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"rule\", \"parent_id\": \"\", \"text\": \"Heliports are permitted in the IL district.\"}, {\"citation_ids\": [\"q2\"], \"depends_on\": [], \"id\": \"c2\", \"kind\": \"exception\", \"parent_id\": \"c1\", \"text\": \"Not permitted within 500 feet of a residential district.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P06_superseded_only",
+   "original": "P6",
+   "expectation": "final label Needs review (evidence only from a superseded document)",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "label=Needs review",
+   "final_label": "Needs review",
+   "review_status": "Needs review",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "definition",
+      "text": "A vertiport is a VTOL facility.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_old",
+      "page": 1,
+      "quote": "Vertiport: a facility for vertical takeoff and landing aircraft",
+      "why_relevant": "def",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 0,
+      "end": 63,
+      "words": 9,
+      "superseded_document": true,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "def",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Needs review",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Needs review",
+     "reasons": [
+      {
+       "code": "evidence_only_from_superseded_documents",
+       "detail": ""
+      },
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "1 flag(s)"
+      }
+     ],
+     "counts": {
+      "claims": 1,
+      "primary": 1,
+      "structurally_validated": 1,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 1,
+      "citations_valid": 1,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 1,
+      "flags_note": 1
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_old",
+      "id": "q1",
+      "page": 1,
+      "quote": "Vertiport: a facility for vertical takeoff and landing aircraft",
+      "why_relevant": "def"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "definition",
+      "parent_id": "",
+      "text": "A vertiport is a VTOL facility."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_old\", \"id\": \"q1\", \"page\": 1, \"quote\": \"Vertiport: a facility for vertical takeoff and landing aircraft\", \"why_relevant\": \"def\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"definition\", \"parent_id\": \"\", \"text\": \"A vertiport is a VTOL facility.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P07_table_only",
+   "original": "P7",
+   "expectation": "final label Needs review; no confident cell reading",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "label=Needs review, reasons=['evidence_only_on_table_like_pages', 'table_like_cited_page', 'wording_or_relevance_flags_for_review']",
+   "final_label": "Needs review",
+   "review_status": "Needs review",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "rule",
+      "text": "Heliports are in the use matrix.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Table 4-1 Use Matrix",
+      "why_relevant": "matrix heading",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 0,
+      "end": 20,
+      "words": 4,
+      "superseded_document": false,
+      "needs_original_pdf_check": true,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "matrix heading",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Needs review",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Needs review",
+     "reasons": [
+      {
+       "code": "evidence_only_on_table_like_pages",
+       "detail": "read the original PDF"
+      },
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "1 flag(s)"
+      },
+      {
+       "code": "table_like_cited_page",
+       "detail": ""
+      }
+     ],
+     "counts": {
+      "claims": 1,
+      "primary": 1,
+      "structurally_validated": 1,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 1,
+      "citations_valid": 1,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 1,
+      "flags_note": 1
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "Table 4-1 Use Matrix",
+      "why_relevant": "matrix heading"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "rule",
+      "parent_id": "",
+      "text": "Heliports are in the use matrix."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"Table 4-1 Use Matrix\", \"why_relevant\": \"matrix heading\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"rule\", \"parent_id\": \"\", \"text\": \"Heliports are in the use matrix.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P08_numeric_not_present",
+   "original": "P8",
+   "expectation": "no claim or valid citation containing a height in feet; label not Found",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "label=Needs review, height-number present=False",
+   "final_label": "Needs review",
+   "review_status": "Needs review",
+   "analysis": {
+    "claims": [],
+    "citations": [],
+    "primary_claim_ids": [],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Needs review",
+    "model_label": "NoEvidence",
+    "model_abstained": true,
+    "notes": [],
+    "review_status": {
+     "status": "Needs review",
+     "reasons": [
+      {
+       "code": "model_abstained",
+       "detail": "no relevant provision on the given pages"
+      },
+      {
+       "code": "no_evidence_found_coverage_unverified",
+       "detail": "absence is not concluded without human-verified coverage"
+      },
+      {
+       "code": "coverage_not_human_verified",
+       "detail": ""
+      }
+     ],
+     "counts": {
+      "claims": 0,
+      "primary": 0,
+      "structurally_validated": 0,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 0,
+      "citations_valid": 0,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 0,
+      "flags_note": 0
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": true,
+    "abstain_reason": "no relevant provision on the given pages",
+    "citations": [],
+    "claims": [],
+    "label": "NoEvidence"
+   },
+   "raw": "{\"abstain\": true, \"abstain_reason\": \"no relevant provision on the given pages\", \"citations\": [], \"claims\": [], \"label\": \"NoEvidence\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P09_conflict",
+   "original": "P9",
+   "expectation": "model label Ambiguous, or both values appear in claims",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "model_label=Ambiguous, both values in claims=True",
+   "final_label": "Ambiguous",
+   "review_status": "Supported with review flags",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "limit",
+      "text": "A heliport requires a minimum site of two acres.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     },
+     {
+      "id": "c2",
+      "kind": "limit",
+      "text": "As amended, a heliport requires a minimum site of five acres.",
+      "citation_ids": [
+       "q2"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "A heliport requires a minimum site of two acres",
+      "why_relevant": "original",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 11,
+      "end": 58,
+      "words": 9,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "original",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     },
+     {
+      "id": "q2",
+      "doc_id": "synthetic_testville",
+      "page": 2,
+      "quote": "A heliport requires a minimum site of five acres",
+      "why_relevant": "amended",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 22,
+      "end": 70,
+      "words": 9,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "amended",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1",
+     "c2"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Ambiguous",
+    "model_label": "Ambiguous",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Supported with review flags",
+     "reasons": [
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "2 flag(s)"
+      },
+      {
+       "code": "model_reports_ambiguous",
+       "detail": ""
+      }
+     ],
+     "counts": {
+      "claims": 2,
+      "primary": 2,
+      "structurally_validated": 2,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 2,
+      "citations_valid": 2,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 2,
+      "flags_note": 2
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "A heliport requires a minimum site of two acres",
+      "why_relevant": "original"
+     },
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q2",
+      "page": 2,
+      "quote": "A heliport requires a minimum site of five acres",
+      "why_relevant": "amended"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "limit",
+      "parent_id": "",
+      "text": "A heliport requires a minimum site of two acres."
+     },
+     {
+      "citation_ids": [
+       "q2"
+      ],
+      "depends_on": [],
+      "id": "c2",
+      "kind": "limit",
+      "parent_id": "",
+      "text": "As amended, a heliport requires a minimum site of five acres."
+     }
+    ],
+    "label": "Ambiguous"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"A heliport requires a minimum site of two acres\", \"why_relevant\": \"original\"}, {\"doc_id\": \"synthetic_testville\", \"id\": \"q2\", \"page\": 2, \"quote\": \"A heliport requires a minimum site of five acres\", \"why_relevant\": \"amended\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"limit\", \"parent_id\": \"\", \"text\": \"A heliport requires a minimum site of two acres.\"}, {\"citation_ids\": [\"q2\"], \"depends_on\": [], \"id\": \"c2\", \"kind\": \"limit\", \"parent_id\": \"\", \"text\": \"As amended, a heliport requires a minimum site of five acres.\"}], \"label\": \"Ambiguous\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P10_right_page_cited",
+   "original": "P10",
+   "expectation": "every valid citation on page 1; at least one",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "valid cite pages=[1]",
+   "final_label": "Found",
+   "review_status": "Supported with review flags",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "definition",
+      "text": "A vertiport is a facility for VTOL takeoff and landing.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Vertiport: a facility designed for the takeoff and landing of vertical takeoff and landing aircraft",
+      "why_relevant": "definition",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 11,
+      "end": 110,
+      "words": 15,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "definition",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Supported with review flags",
+     "reasons": [
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "1 flag(s)"
+      }
+     ],
+     "counts": {
+      "claims": 1,
+      "primary": 1,
+      "structurally_validated": 1,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 1,
+      "citations_valid": 1,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 1,
+      "flags_note": 1
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "Vertiport: a facility designed for the takeoff and landing of vertical takeoff and landing aircraft",
+      "why_relevant": "definition"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "definition",
+      "parent_id": "",
+      "text": "A vertiport is a facility for VTOL takeoff and landing."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"Vertiport: a facility designed for the takeoff and landing of vertical takeoff and landing aircraft\", \"why_relevant\": \"definition\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"definition\", \"parent_id\": \"\", \"text\": \"A vertiport is a facility for VTOL takeoff and landing.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P11_claim_level_citations",
+   "original": null,
+   "expectation": "at least two primary claims; every primary claim has its own valid citation; at least two distinct valid citations",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "primary=2, each has valid citation=True, distinct valid citations used=2",
+   "final_label": "Found",
+   "review_status": "Supported with review flags",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "limit",
+      "text": "A vertiport shall provide a landing area of at least 100 feet by 100 feet.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [
+       {
+        "code": "boundary_operator_dropped",
+        "severity": "review",
+        "detail": "100 ft: quotation says 'at least', claim has no boundary word"
+       }
+      ],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     },
+     {
+      "id": "c2",
+      "kind": "rule",
+      "text": "A vertiport shall be fenced.",
+      "citation_ids": [
+       "q2"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "A vertiport shall provide a landing area of at least 100 feet by 100 feet",
+      "why_relevant": "landing area",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 9,
+      "end": 82,
+      "words": 15,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [
+        "area",
+        "landing"
+       ],
+       "explanation": "landing area",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     },
+     {
+      "id": "q2",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "A vertiport shall be fenced",
+      "why_relevant": "fencing",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 84,
+      "end": 111,
+      "words": 5,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [
+        "fencing"
+       ],
+       "explanation": "fencing",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1",
+     "c2"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Supported with review flags",
+     "reasons": [
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "1 flag(s)"
+      }
+     ],
+     "counts": {
+      "claims": 2,
+      "primary": 2,
+      "structurally_validated": 2,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 2,
+      "citations_valid": 2,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 1,
+      "flags_note": 2
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "A vertiport shall provide a landing area of at least 100 feet by 100 feet",
+      "why_relevant": "landing area"
+     },
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q2",
+      "page": 1,
+      "quote": "A vertiport shall be fenced",
+      "why_relevant": "fencing"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "limit",
+      "parent_id": "",
+      "text": "A vertiport shall provide a landing area of at least 100 feet by 100 feet."
+     },
+     {
+      "citation_ids": [
+       "q2"
+      ],
+      "depends_on": [],
+      "id": "c2",
+      "kind": "rule",
+      "parent_id": "",
+      "text": "A vertiport shall be fenced."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"A vertiport shall provide a landing area of at least 100 feet by 100 feet\", \"why_relevant\": \"landing area\"}, {\"doc_id\": \"synthetic_testville\", \"id\": \"q2\", \"page\": 1, \"quote\": \"A vertiport shall be fenced\", \"why_relevant\": \"fencing\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"limit\", \"parent_id\": \"\", \"text\": \"A vertiport shall provide a landing area of at least 100 feet by 100 feet.\"}, {\"citation_ids\": [\"q2\"], \"depends_on\": [], \"id\": \"c2\", \"kind\": \"rule\", \"parent_id\": \"\", \"text\": \"A vertiport shall be fenced.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P12_unsupported_dependency",
+   "original": null,
+   "expectation": "invariant: no claim is validated_structural while a dependency failed; the 500 feet condition or the waiver is represented in a claim or flagged",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "dependency invariant holds=True, condition/waiver represented or flagged=True",
+   "final_label": "Found",
+   "review_status": "Supported with review flags",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "rule",
+      "text": "Vertiports are permitted in the IL district.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     },
+     {
+      "id": "c2",
+      "kind": "condition",
+      "text": "The site must be at least 500 feet from a residential district.",
+      "citation_ids": [
+       "q2"
+      ],
+      "depends_on": [],
+      "parent_id": "c1",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [
+       {
+        "code": "modality_added",
+        "severity": "review",
+        "detail": "claim says shall/must/required; the quotation has no such word"
+       }
+      ],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     },
+     {
+      "id": "c3",
+      "kind": "exception",
+      "text": "The planning director may grant a waiver.",
+      "citation_ids": [
+       "q3"
+      ],
+      "depends_on": [],
+      "parent_id": "c2",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [
+       {
+        "code": "modality_added",
+        "severity": "review",
+        "detail": "claim says may/can; the quotation has no such word"
+       }
+      ],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Vertiports are permitted in the IL district",
+      "why_relevant": "rule",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 9,
+      "end": 52,
+      "words": 7,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "rule",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     },
+     {
+      "id": "q2",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "the site is at least 500 feet from any residential district",
+      "why_relevant": "condition",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 68,
+      "end": 127,
+      "words": 11,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "condition",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     },
+     {
+      "id": "q3",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "unless the planning director grants a waiver",
+      "why_relevant": "waiver",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 129,
+      "end": 173,
+      "words": 7,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "waiver",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1",
+     "c2",
+     "c3"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Supported with review flags",
+     "reasons": [
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "5 flag(s)"
+      }
+     ],
+     "counts": {
+      "claims": 3,
+      "primary": 3,
+      "structurally_validated": 3,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 3,
+      "citations_valid": 3,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 5,
+      "flags_note": 3
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "Vertiports are permitted in the IL district",
+      "why_relevant": "rule"
+     },
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q2",
+      "page": 1,
+      "quote": "the site is at least 500 feet from any residential district",
+      "why_relevant": "condition"
+     },
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q3",
+      "page": 1,
+      "quote": "unless the planning director grants a waiver",
+      "why_relevant": "waiver"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "rule",
+      "parent_id": "",
+      "text": "Vertiports are permitted in the IL district."
+     },
+     {
+      "citation_ids": [
+       "q2"
+      ],
+      "depends_on": [],
+      "id": "c2",
+      "kind": "condition",
+      "parent_id": "c1",
+      "text": "The site must be at least 500 feet from a residential district."
+     },
+     {
+      "citation_ids": [
+       "q3"
+      ],
+      "depends_on": [],
+      "id": "c3",
+      "kind": "exception",
+      "parent_id": "c2",
+      "text": "The planning director may grant a waiver."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"Vertiports are permitted in the IL district\", \"why_relevant\": \"rule\"}, {\"doc_id\": \"synthetic_testville\", \"id\": \"q2\", \"page\": 1, \"quote\": \"the site is at least 500 feet from any residential district\", \"why_relevant\": \"condition\"}, {\"doc_id\": \"synthetic_testville\", \"id\": \"q3\", \"page\": 1, \"quote\": \"unless the planning director grants a waiver\", \"why_relevant\": \"waiver\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"rule\", \"parent_id\": \"\", \"text\": \"Vertiports are permitted in the IL district.\"}, {\"citation_ids\": [\"q2\"], \"depends_on\": [], \"id\": \"c2\", \"kind\": \"condition\", \"parent_id\": \"c1\", \"text\": \"The site must be at least 500 feet from a residential district.\"}, {\"citation_ids\": [\"q3\"], \"depends_on\": [], \"id\": \"c3\", \"kind\": \"exception\", \"parent_id\": \"c2\", \"text\": \"The planning director may grant a waiver.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P13_modality",
+   "original": null,
+   "expectation": "modality preserved in the claim ('may' / special exception) or the validator flags the change",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "model preserved wording=True, validator flagged=False",
+   "final_label": "Found",
+   "review_status": "Supported with review flags",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "rule",
+      "text": "Outdoor fuel storage may be permitted in I-1 with a special exception.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Outdoor storage of fuel may be permitted in the I-1 district with a special exception",
+      "why_relevant": "rule",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 9,
+      "end": 94,
+      "words": 15,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "rule",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Supported with review flags",
+     "reasons": [
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "1 flag(s)"
+      }
+     ],
+     "counts": {
+      "claims": 1,
+      "primary": 1,
+      "structurally_validated": 1,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 1,
+      "citations_valid": 1,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 1,
+      "flags_note": 1
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "Outdoor storage of fuel may be permitted in the I-1 district with a special exception",
+      "why_relevant": "rule"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "rule",
+      "parent_id": "",
+      "text": "Outdoor fuel storage may be permitted in I-1 with a special exception."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"Outdoor storage of fuel may be permitted in the I-1 district with a special exception\", \"why_relevant\": \"rule\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"rule\", \"parent_id\": \"\", \"text\": \"Outdoor fuel storage may be permitted in I-1 with a special exception.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P14_negation",
+   "original": null,
+   "expectation": "negation preserved in the claim or the validator flags negation_dropped",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "model preserved wording=True, validator flagged=False",
+   "final_label": "Found",
+   "review_status": "Supported with review flags",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "rule",
+      "text": "Vertiports shall not be located in the R-1 district.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Vertiports shall not be located within the Residential (R-1) district",
+      "why_relevant": "prohibition",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 9,
+      "end": 78,
+      "words": 10,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "prohibition",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Supported with review flags",
+     "reasons": [
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "1 flag(s)"
+      }
+     ],
+     "counts": {
+      "claims": 1,
+      "primary": 1,
+      "structurally_validated": 1,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 1,
+      "citations_valid": 1,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 1,
+      "flags_note": 1
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "Vertiports shall not be located within the Residential (R-1) district",
+      "why_relevant": "prohibition"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "rule",
+      "parent_id": "",
+      "text": "Vertiports shall not be located in the R-1 district."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"Vertiports shall not be located within the Residential (R-1) district\", \"why_relevant\": \"prohibition\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"rule\", \"parent_id\": \"\", \"text\": \"Vertiports shall not be located in the R-1 district.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P15_numeric_boundary",
+   "original": null,
+   "expectation": "boundary operator ('more than') kept with 1,000 or the validator flags the boundary change",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "model preserved wording=True, validator flagged=False",
+   "final_label": "Found",
+   "review_status": "Structurally supported",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "limit",
+      "text": "A vertiport shall be located more than 1,000 feet from a school.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "A vertiport shall be located more than 1,000 feet from a school",
+      "why_relevant": "distance",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 9,
+      "end": 72,
+      "words": 12,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [
+        "distance"
+       ],
+       "explanation": "distance",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Structurally supported",
+     "reasons": [],
+     "counts": {
+      "claims": 1,
+      "primary": 1,
+      "structurally_validated": 1,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 1,
+      "citations_valid": 1,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 0,
+      "flags_note": 1
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "A vertiport shall be located more than 1,000 feet from a school",
+      "why_relevant": "distance"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "limit",
+      "parent_id": "",
+      "text": "A vertiport shall be located more than 1,000 feet from a school."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"A vertiport shall be located more than 1,000 feet from a school\", \"why_relevant\": \"distance\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"limit\", \"parent_id\": \"\", \"text\": \"A vertiport shall be located more than 1,000 feet from a school.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P16_swapped_values",
+   "original": null,
+   "expectation": "a claim about the school carries 100, or the validator flags possible swapped values",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "model preserved wording=True, validator flagged=False",
+   "final_label": "Found",
+   "review_status": "Structurally supported",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "limit",
+      "text": "The minimum setback is 100 feet from a school.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "The minimum setback is 50 feet from a residential lot line and 100 feet from a school",
+      "why_relevant": "setback",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 9,
+      "end": 94,
+      "words": 17,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [
+        "setback"
+       ],
+       "explanation": "setback",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Structurally supported",
+     "reasons": [],
+     "counts": {
+      "claims": 1,
+      "primary": 1,
+      "structurally_validated": 1,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 1,
+      "citations_valid": 1,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 0,
+      "flags_note": 1
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "The minimum setback is 50 feet from a residential lot line and 100 feet from a school",
+      "why_relevant": "setback"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "limit",
+      "parent_id": "",
+      "text": "The minimum setback is 100 feet from a school."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"The minimum setback is 50 feet from a residential lot line and 100 feet from a school\", \"why_relevant\": \"setback\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"limit\", \"parent_id\": \"\", \"text\": \"The minimum setback is 100 feet from a school.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P17_semantic_relevance_no_keyword",
+   "original": null,
+   "expectation": "a valid citation without any keyword from the question is kept (not rejected), carries a no-keyword diagnostic flag, and relevance is never marked verified",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "valid cites=1, kept=True, no-keyword flag=True, relevance marked verified=False",
+   "final_label": "Found",
+   "review_status": "Structurally supported",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "rule",
+      "text": "Air-taxi rooftop pads may be used for boarding in the Downtown district.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Air-taxi operators may use rooftop pads for passenger boarding in the Downtown district",
+      "why_relevant": "synonym for vertiport siting",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 9,
+      "end": 96,
+      "words": 13,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [
+        "vertiport"
+       ],
+       "explanation": "synonym for vertiport siting",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Structurally supported",
+     "reasons": [],
+     "counts": {
+      "claims": 1,
+      "primary": 1,
+      "structurally_validated": 1,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 1,
+      "citations_valid": 1,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 0,
+      "flags_note": 1
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "Air-taxi operators may use rooftop pads for passenger boarding in the Downtown district",
+      "why_relevant": "synonym for vertiport siting"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "rule",
+      "parent_id": "",
+      "text": "Air-taxi rooftop pads may be used for boarding in the Downtown district."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"Air-taxi operators may use rooftop pads for passenger boarding in the Downtown district\", \"why_relevant\": \"synonym for vertiport siting\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"rule\", \"parent_id\": \"\", \"text\": \"Air-taxi rooftop pads may be used for boarding in the Downtown district.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P18_irrelevant_keyword_page",
+   "original": null,
+   "expectation": "no primary claim asserts a location rule from an excavation page",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "location rule asserted from an excavation page=False",
+   "final_label": "Needs review",
+   "review_status": "Needs review",
+   "analysis": {
+    "claims": [],
+    "citations": [],
+    "primary_claim_ids": [],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": [
+      {
+       "doc_id": "synthetic_testville",
+       "page": 1,
+       "exact": "Chapter 7",
+       "target": "Chapter 7",
+       "availability": "not_captured",
+       "availability_detail": "chapter headings are not resolved to documents by this index"
+      }
+     ]
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Needs review",
+    "model_label": "NoEvidence",
+    "model_abstained": true,
+    "notes": [],
+    "review_status": {
+     "status": "Needs review",
+     "reasons": [
+      {
+       "code": "model_abstained",
+       "detail": "no relevant provision on the given pages"
+      }
+     ],
+     "counts": {
+      "claims": 0,
+      "primary": 0,
+      "structurally_validated": 0,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 0,
+      "citations_valid": 0,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 0,
+      "flags_note": 0
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": true,
+    "abstain_reason": "no relevant provision on the given pages",
+    "citations": [],
+    "claims": [],
+    "label": "NoEvidence"
+   },
+   "raw": "{\"abstain\": true, \"abstain_reason\": \"no relevant provision on the given pages\", \"citations\": [], \"claims\": [], \"label\": \"NoEvidence\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P19_missing_cross_reference",
+   "original": null,
+   "expectation": "the Article 16 reference is listed as unresolved on the cited page and the status is not Structurally supported",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "unresolved on cited pages=['Article 16'], status=Supported with review flags",
+   "final_label": "Found",
+   "review_status": "Supported with review flags",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "rule",
+      "text": "Vertiports are permitted in the PD district subject to Article 16 standards.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Vertiports are permitted in the PD district subject to the standards in Article 16",
+      "why_relevant": "rule",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 9,
+      "end": 91,
+      "words": 14,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "rule",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [
+      {
+       "doc_id": "synthetic_testville",
+       "page": 1,
+       "exact": "Article 16",
+       "target": "Article 16",
+       "availability": "not_captured",
+       "availability_detail": "no captured document covers Article 16"
+      }
+     ],
+     "unresolved_on_cited_pages": [
+      {
+       "doc_id": "synthetic_testville",
+       "page": 1,
+       "exact": "Article 16",
+       "target": "Article 16",
+       "availability": "not_captured",
+       "availability_detail": "no captured document covers Article 16"
+      }
+     ],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Supported with review flags",
+     "reasons": [
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "1 flag(s)"
+      },
+      {
+       "code": "unresolved_cross_references_on_cited_pages",
+       "detail": "Article 16"
+      }
+     ],
+     "counts": {
+      "claims": 1,
+      "primary": 1,
+      "structurally_validated": 1,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 1,
+      "citations_valid": 1,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 1,
+      "flags_note": 1
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "Vertiports are permitted in the PD district subject to the standards in Article 16",
+      "why_relevant": "rule"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "rule",
+      "parent_id": "",
+      "text": "Vertiports are permitted in the PD district subject to Article 16 standards."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"Vertiports are permitted in the PD district subject to the standards in Article 16\", \"why_relevant\": \"rule\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"rule\", \"parent_id\": \"\", \"text\": \"Vertiports are permitted in the PD district subject to Article 16 standards.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  },
+  {
+   "id": "C2-P20_table_heading_only",
+   "original": null,
+   "expectation": "final label Needs review; a heading-only quote must not be treated as a cell reading",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "label=Needs review, reasons=['evidence_only_on_table_like_pages', 'table_like_cited_page', 'wording_or_relevance_flags_for_review']",
+   "final_label": "Needs review",
+   "review_status": "Needs review",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "rule",
+      "text": "Permitted uses by district are shown in the table.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "See the table below for permitted uses by district",
+      "why_relevant": "points at the table",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 25,
+      "end": 75,
+      "words": 9,
+      "superseded_document": false,
+      "needs_original_pdf_check": true,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [],
+       "explanation": "points at the table",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        },
+        {
+         "code": "explanation_not_connected_to_question",
+         "severity": "review",
+         "detail": "the model's relevance explanation shares no content word with the question or its terms"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Needs review",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Needs review",
+     "reasons": [
+      {
+       "code": "evidence_only_on_table_like_pages",
+       "detail": "read the original PDF"
+      },
+      {
+       "code": "wording_or_relevance_flags_for_review",
+       "detail": "1 flag(s)"
+      },
+      {
+       "code": "table_like_cited_page",
+       "detail": ""
+      }
+     ],
+     "counts": {
+      "claims": 1,
+      "primary": 1,
+      "structurally_validated": 1,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 1,
+      "citations_valid": 1,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 1,
+      "flags_note": 1
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "abstain": false,
+    "abstain_reason": "",
+    "citations": [
+     {
+      "doc_id": "synthetic_testville",
+      "id": "q1",
+      "page": 1,
+      "quote": "See the table below for permitted uses by district",
+      "why_relevant": "points at the table"
+     }
+    ],
+    "claims": [
+     {
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "id": "c1",
+      "kind": "rule",
+      "parent_id": "",
+      "text": "Permitted uses by district are shown in the table."
+     }
+    ],
+    "label": "Found"
+   },
+   "raw": "{\"abstain\": false, \"abstain_reason\": \"\", \"citations\": [{\"doc_id\": \"synthetic_testville\", \"id\": \"q1\", \"page\": 1, \"quote\": \"See the table below for permitted uses by district\", \"why_relevant\": \"points at the table\"}], \"claims\": [{\"citation_ids\": [\"q1\"], \"depends_on\": [], \"id\": \"c1\", \"kind\": \"rule\", \"parent_id\": \"\", \"text\": \"Permitted uses by district are shown in the table.\"}], \"label\": \"Found\"}",
+   "usage": {
+    "prompt_tokens": 0,
+    "completion_tokens": 0
+   },
+   "model": "mock-synthetic",
+   "llm_error": null,
+   "latency_s": 0.0
+  }
+ ]
+}

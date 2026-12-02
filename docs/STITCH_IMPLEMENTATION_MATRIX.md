@@ -1,0 +1,18 @@
+# Stitch implementation matrix
+Source: `stitch_aerocivic_aviation_planning_workspace` (owner package). Approved look: the "Calm & Human" screens (Newsreader + Plus Jakarta Sans, warm ivory surfaces, #0051d5 accent, 1rem/2rem radii). Note: these screens use Newsreader / Plus Jakarta Sans, while `timeless_intelligence/DESIGN.md` names Geist / JetBrains Mono; the screens are followed and the conflict is flagged for the owner.
+Status: HF = high-fidelity implemented with real data · SH = shared shell applied, screen body not yet re-laid-out · NB = not built · BL = blocked. "Real data" means every figure comes from a server calculation, simulation, retrieved evidence or execution event; fictional Stitch metrics are replaced or shown as unavailable.
+
+| Stitch screen | Production route (stage) | Component | Backend | Visual status | Evidence |
+|---|---|---|---|---|---|
+| Shell: sidebar, wordmark, header pills, Companion (all screens) | all | `web/stitch_shell.js`, `web/stitch.css` | `/api/lab/status` (real server and live-AI state) | HF (fonts fall back until files are bundled; legacy journey strip and Export/Advanced buttons still in the header) | `docs/evidence/compare_shell_explore.png` |
+| Decision Insights — Calm & Human (1, 2) | Understand | `AeroInsights.page` in `stitch_shell.js` | stress summary: sufficiency, decision (MVI, fragility, robustness), policy comparison, reproducibility; Passport download | HF with real data. Differences: no aerial photo; no savings chart (no USD economics computed: shown nowhere rather than invented); SunTrax card shows "not built yet" | `docs/evidence/compare_decision_insights.png`; browser log in debug log 58 |
+| Simulation & Companion (interactive pacing; calm & human) | Investigate | existing `invest_ui.js` + `playback_ui.js` + `decision_ui.js` (what-if) | `/answer`, `/stress`, `/playback`, `/whatif_ops` | SH (next batch: re-lay-out tabs into the Stitch timeline + companion column) | — |
+| Vertiport Design — interactive pacing, pad drawer (1, 2); calm & human; facility design | Design | existing shell `plan()` + 3D workbench | `/energy`, layout, `/stress` (pacing from policy comparison) | SH (next batch) | — |
+| Spatial Map — calm & human; interactive 3D airspace; 3D flight path | Explore | existing Cesium map + `mobility_ui.js` + obstacles layer | `/resolve`, layers, `/obstacles`, `/mobility` | SH. Flight paths: NB (no trajectory model; would be illustrative) | — |
+| Explore — Regional Mobility Intelligence | Explore | `mobility_ui.js` | `/mobility` | SH (panel uses tokens; layout not yet the Stitch grid) | `docs/evidence/b2_mobility*.png` |
+| Welcome Experience | Welcome | existing welcome (`shell.js`) | — | SH (re-lay-out pending) | `/tmp` welcome capture, not yet compared |
+| Flight-to-Pad Handoff (telemetry) | Investigate (replay) | `playback_ui.js` | `/playback` (simulated events) | NB: no aircraft telemetry exists; only simulated charging events can drive it | — |
+| Evidence Passport (cryptographic audit ledger); Investigate Decision Passport | Understand / Export | `answer.passport`, export menu | passport JSON/Markdown with claim-level computation refs | SH; "cryptographic" ledger: hashes exist (scenario/engine/result digests), no signature chain: label accordingly | — |
+| Council Briefing — executive export | Coordinate / Export | brief exports | `/brief`, `/coordination` | SH | — |
+| Companion — interactive states | all (Ask) | `ask_ui.js`, `synth_state.js` | `/answer` (offline engine; live owner-gated) | SH; live states verified with fakes only | — |
+| three.js references (1, 2) | — | — | — | reference only; Cesium 3D already in use, no second 3D engine added | — |

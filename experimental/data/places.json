@@ -1,0 +1,369 @@
+{
+ "kind": "derived_city_labels",
+ "feature_status": "derived_measurement",
+ "cities_total": 336,
+ "labels": [
+  {
+   "name": "Orlando",
+   "lon": -81.3685,
+   "lat": 28.4711,
+   "facilities": 35
+  },
+  {
+   "name": "Miami",
+   "lon": -80.3306,
+   "lat": 25.7681,
+   "facilities": 26
+  },
+  {
+   "name": "Jacksonville",
+   "lon": -81.6498,
+   "lat": 30.3082,
+   "facilities": 23
+  },
+  {
+   "name": "Okeechobee",
+   "lon": -80.8438,
+   "lat": 27.3188,
+   "facilities": 19
+  },
+  {
+   "name": "Tampa",
+   "lon": -82.4454,
+   "lat": 27.9864,
+   "facilities": 19
+  },
+  {
+   "name": "Fort Myers",
+   "lon": -81.9296,
+   "lat": 26.6115,
+   "facilities": 14
+  },
+  {
+   "name": "Kissimmee",
+   "lon": -81.441,
+   "lat": 28.3004,
+   "facilities": 14
+  },
+  {
+   "name": "Ocala",
+   "lon": -82.1843,
+   "lat": 29.1856,
+   "facilities": 12
+  },
+  {
+   "name": "West Palm Beach",
+   "lon": -80.1266,
+   "lat": 26.7083,
+   "facilities": 11
+  },
+  {
+   "name": "Fort Pierce",
+   "lon": -80.4637,
+   "lat": 27.3946,
+   "facilities": 10
+  },
+  {
+   "name": "Homestead",
+   "lon": -80.4539,
+   "lat": 25.5141,
+   "facilities": 10
+  },
+  {
+   "name": "Live Oak",
+   "lon": -83.0256,
+   "lat": 30.2903,
+   "facilities": 10
+  },
+  {
+   "name": "Panama City",
+   "lon": -85.6589,
+   "lat": 30.2189,
+   "facilities": 10
+  },
+  {
+   "name": "La Belle",
+   "lon": -81.4225,
+   "lat": 26.684,
+   "facilities": 9
+  },
+  {
+   "name": "Lakeland",
+   "lon": -81.9631,
+   "lat": 28.0908,
+   "facilities": 9
+  },
+  {
+   "name": "Milton",
+   "lon": -87.0513,
+   "lat": 30.6422,
+   "facilities": 9
+  },
+  {
+   "name": "Arcadia",
+   "lon": -81.8257,
+   "lat": 27.1833,
+   "facilities": 8
+  },
+  {
+   "name": "Brooksville",
+   "lon": -82.4187,
+   "lat": 28.517,
+   "facilities": 8
+  },
+  {
+   "name": "Gainesville",
+   "lon": -82.3758,
+   "lat": 29.6509,
+   "facilities": 8
+  },
+  {
+   "name": "Lake Placid",
+   "lon": -81.3923,
+   "lat": 27.2107,
+   "facilities": 8
+  },
+  {
+   "name": "Lake Wales",
+   "lon": -81.5307,
+   "lat": 27.9158,
+   "facilities": 8
+  },
+  {
+   "name": "Belleview",
+   "lon": -82.0257,
+   "lat": 29.0185,
+   "facilities": 7
+  },
+  {
+   "name": "Clermont",
+   "lon": -81.765,
+   "lat": 28.4921,
+   "facilities": 7
+  },
+  {
+   "name": "Lake City",
+   "lon": -82.5976,
+   "lat": 30.1597,
+   "facilities": 7
+  },
+  {
+   "name": "Pensacola",
+   "lon": -87.2495,
+   "lat": 30.4449,
+   "facilities": 7
+  },
+  {
+   "name": "St Cloud",
+   "lon": -81.2416,
+   "lat": 28.2264,
+   "facilities": 7
+  },
+  {
+   "name": "Tallahassee",
+   "lon": -84.1841,
+   "lat": 30.4928,
+   "facilities": 7
+  },
+  {
+   "name": "Vero Beach",
+   "lon": -80.481,
+   "lat": 27.6194,
+   "facilities": 7
+  },
+  {
+   "name": "Bushnell",
+   "lon": -82.1448,
+   "lat": 28.6528,
+   "facilities": 6
+  },
+  {
+   "name": "Jay",
+   "lon": -87.1585,
+   "lat": 30.8805,
+   "facilities": 6
+  },
+  {
+   "name": "Leesburg",
+   "lon": -81.8647,
+   "lat": 28.7683,
+   "facilities": 6
+  },
+  {
+   "name": "Naples",
+   "lon": -81.7468,
+   "lat": 26.1691,
+   "facilities": 6
+  },
+  {
+   "name": "Stuart",
+   "lon": -80.2633,
+   "lat": 27.1703,
+   "facilities": 6
+  },
+  {
+   "name": "Auburndale",
+   "lon": -81.8212,
+   "lat": 28.0943,
+   "facilities": 5
+  },
+  {
+   "name": "Brandon",
+   "lon": -82.2802,
+   "lat": 27.9328,
+   "facilities": 5
+  },
+  {
+   "name": "Branford",
+   "lon": -82.8976,
+   "lat": 29.9709,
+   "facilities": 5
+  },
+  {
+   "name": "Chiefland",
+   "lon": -82.8681,
+   "lat": 29.5079,
+   "facilities": 5
+  },
+  {
+   "name": "Crescent City",
+   "lon": -81.5412,
+   "lat": 29.4368,
+   "facilities": 5
+  },
+  {
+   "name": "Crestview",
+   "lon": -86.502,
+   "lat": 30.7494,
+   "facilities": 5
+  },
+  {
+   "name": "Groveland",
+   "lon": -81.8614,
+   "lat": 28.5907,
+   "facilities": 5
+  },
+  {
+   "name": "Key West",
+   "lon": -81.69,
+   "lat": 24.5914,
+   "facilities": 5
+  },
+  {
+   "name": "New Port Richey",
+   "lon": -82.6771,
+   "lat": 28.2659,
+   "facilities": 5
+  },
+  {
+   "name": "North Port",
+   "lon": -82.2208,
+   "lat": 27.0585,
+   "facilities": 5
+  },
+  {
+   "name": "Palm Coast",
+   "lon": -81.221,
+   "lat": 29.4846,
+   "facilities": 5
+  },
+  {
+   "name": "Sarasota",
+   "lon": -82.4091,
+   "lat": 27.3273,
+   "facilities": 5
+  },
+  {
+   "name": "Titusville",
+   "lon": -80.7873,
+   "lat": 28.5816,
+   "facilities": 5
+  },
+  {
+   "name": "Winter Haven",
+   "lon": -81.7162,
+   "lat": 28.0293,
+   "facilities": 5
+  },
+  {
+   "name": "Baker",
+   "lon": -86.6699,
+   "lat": 30.8557,
+   "facilities": 4
+  },
+  {
+   "name": "Bell",
+   "lon": -82.8845,
+   "lat": 29.7468,
+   "facilities": 4
+  },
+  {
+   "name": "Cape Coral",
+   "lon": -82.0533,
+   "lat": 26.6313,
+   "facilities": 4
+  },
+  {
+   "name": "Clewiston",
+   "lon": -81.0477,
+   "lat": 26.6472,
+   "facilities": 4
+  },
+  {
+   "name": "Crystal River",
+   "lon": -82.5935,
+   "lat": 28.9215,
+   "facilities": 4
+  },
+  {
+   "name": "Dade City",
+   "lon": -82.2218,
+   "lat": 28.4473,
+   "facilities": 4
+  },
+  {
+   "name": "Daytona Beach",
+   "lon": -81.0664,
+   "lat": 29.1763,
+   "facilities": 4
+  },
+  {
+   "name": "Defuniak Springs",
+   "lon": -86.2222,
+   "lat": 30.762,
+   "facilities": 4
+  },
+  {
+   "name": "Deland",
+   "lon": -81.3554,
+   "lat": 29.0352,
+   "facilities": 4
+  },
+  {
+   "name": "Destin",
+   "lon": -86.4204,
+   "lat": 30.3903,
+   "facilities": 4
+  },
+  {
+   "name": "Fort Lauderdale",
+   "lon": -80.1507,
+   "lat": 26.1232,
+   "facilities": 4
+  },
+  {
+   "name": "Frostproof",
+   "lon": -81.5512,
+   "lat": 27.7498,
+   "facilities": 4
+  },
+  {
+   "name": "Havana",
+   "lon": -84.4277,
+   "lat": 30.6348,
+   "facilities": 4
+  }
+ ],
+ "method": "Mean of the locations of facilities that the cited dataset assigns to the city. Not a boundary or an official city centre.",
+ "label": "DERIVED: label position is an average of facility locations, not an official city centre."
+}

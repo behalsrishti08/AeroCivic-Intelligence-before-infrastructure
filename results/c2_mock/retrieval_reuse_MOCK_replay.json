@@ -1,0 +1,32 @@
+{
+ "report": "retrieval-reuse verification",
+ "synthetic": true,
+ "synthetic_notice": "SYNTHETIC / MOCK OUTPUT. Produced by a deterministic test double, not a language model. It contains no experimental result, must not be cited, and must not be mixed with real runs.",
+ "files": {
+  "c2": {
+   "path": "results/c2_mock/run_C2_MOCK_replay.json",
+   "sha256": "a92c87b5ce6d369195dac9e33e5e2d9cf0451ab2b3e04a215e24689d532c7669"
+  },
+  "source": {
+   "path": "results/run_C.json",
+   "sha256": "cc784f80ace00d63fcab60b4842fda6692efdffb04935baa4e9adaf2ca18878a"
+  },
+  "b2": {
+   "path": "results/run_B2_bge.json",
+   "sha256": "bbc42cedfd6e2ef3a796987922fc48940bd29c37f011fbf0268f127d0c5b9300"
+  },
+  "passages": {
+   "path": "results/passages.jsonl",
+   "sha256": "a13a147fed40ab6356337c92391c0179312e66d0aeb1cf5d6fbfa3c6c14b5414"
+  }
+ },
+ "questions_with_hits_compared": 10,
+ "hits_compared": 50,
+ "differences": [],
+ "notes": [
+  "B2 snippets are evidence-centred windows and C snippets are page starts by design; snippets are compared with the source C run only",
+  "source C run and B2 run share the same juris hash"
+ ],
+ "identical": true,
+ "scope": "retrieval inputs only (ordered pages, scores/ranks, snippet, page-text hash); says nothing about answer quality"
+}

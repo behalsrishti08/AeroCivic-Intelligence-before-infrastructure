@@ -1,0 +1,30 @@
+{
+  "id": "fdot-guidebook-planning-questions",
+  "source": {"title": "FDOT Advanced Air Mobility Land Use Compatibility and Site Approval Guidebook", "publisher": "Florida Department of Transportation, Aviation Office", "date": "September 2024",
+    "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/aviation/fdot-aam-land-use-compatibility-and-site-approval-guidebook---sept-2024-final.pdf",
+    "sections": ["Appendix B (Local Government Checklist)", "Section 2 Planning Steps (Figure 2-1)"]},
+  "verification": "Topics were read from a model-written extract of the PDF on 2026-11-28, not from the PDF page images. Question wording below is OURS (paraphrased topics, not the guidebook's text). The extract described about 19 discussion questions; 18 topics were listed. Page numbers were not obtained. Check wording and count against the PDF before citing.",
+  "reuse": "Government publication; no reuse statement was read. Only topic names are paraphrased; no passages are copied.",
+  "status": "paraphrased_unverified_against_pdf",
+  "questions": [
+    {"id": "q01", "topic": "public or private use", "q": "Will the facility be open to the public or restricted to private use?"},
+    {"id": "q02", "topic": "operations forecast", "q": "What operations are expected over the next 1 to 20 years?"},
+    {"id": "q03", "topic": "flight for hire", "q": "Will flights be offered for hire?"},
+    {"id": "q04", "topic": "comprehensive plan consistency", "q": "Is the proposal consistent with the comprehensive plan?"},
+    {"id": "q05", "topic": "zoning change", "q": "Do the zoning and future land use allow it, or is a rezoning, plan amendment or ordinance needed?"},
+    {"id": "q06", "topic": "noise", "q": "Has a noise analysis been done for the neighbouring uses?"},
+    {"id": "q07", "topic": "intergovernmental coordination", "q": "Which neighbouring jurisdictions, agencies and airport owners need to be consulted?"},
+    {"id": "q08", "topic": "community meetings", "q": "How and when will the community be informed and heard?"},
+    {"id": "q09", "topic": "environmental impacts", "q": "What environmental impacts could arise, including wildlife attractants?"},
+    {"id": "q10", "topic": "nearby airspace", "q": "How does the site relate to nearby airports, heliports and airspace?"},
+    {"id": "q11", "topic": "wind alignment", "q": "Do approach and departure paths align with prevailing winds?"},
+    {"id": "q12", "topic": "traffic", "q": "What traffic would the facility add or change?"},
+    {"id": "q13", "topic": "intermodal access", "q": "How will passengers and goods reach and leave the site?"},
+    {"id": "q14", "topic": "fire response", "q": "Can fire and rescue respond, including to battery incidents?"},
+    {"id": "q15", "topic": "emergency alternates", "q": "What are the emergency and alternate-landing procedures?"},
+    {"id": "q16", "topic": "adjacent height limits", "q": "Do height restrictions on adjacent land, including across jurisdictions, matter?"},
+    {"id": "q17", "topic": "special districts", "q": "Are special districts or other authorities affected?"},
+    {"id": "q18", "topic": "power upgrades", "q": "What power is needed, and when can the utility deliver it?"}
+  ],
+  "planning_steps": ["Designate a lead staff member", "Educate stakeholders", "Review and update the comprehensive plan and zoning ordinances"]
+}

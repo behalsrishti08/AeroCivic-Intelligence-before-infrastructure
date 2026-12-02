@@ -1,0 +1,197 @@
+{
+ "id": "aircraft-charging-kb",
+ "read_on": "2026-11-28",
+ "rule": "Only values printed by the manufacturer (primary) are recorded as values. Aggregator sites (evtol.news, motorwatt) were seen but are NOT used. Every unstated field is null with a reason. No proprietary specification is assumed; charging standards are not assumed identical.",
+ "aircraft": [
+  {
+   "id": "joby",
+   "manufacturer": "Joby Aviation",
+   "model": "Joby aircraft (production design)",
+   "status": "development; certification status not verified here",
+   "fields": {
+    "seating": {
+     "value": "1 pilot + 4 passengers",
+     "unit": null,
+     "source": "https://www.jobyaviation.com/aircraft/",
+     "date": "undated",
+     "primary": true,
+     "note": ""
+    },
+    "propulsion": {
+     "value": "6 electric tilt-propeller units; 4 battery packs",
+     "unit": null,
+     "source": "https://www.jobyaviation.com/aircraft/",
+     "date": "undated",
+     "primary": true,
+     "note": ""
+    },
+    "range": {
+     "value": "150 miles on a single charge, prototype flight",
+     "unit": null,
+     "source": "https://www.jobyaviation.com/news/joby-completes-flight-of-more-than-150-miles-with-electric-vertical-take-off-air-taxi",
+     "date": "2022 (date not in extract)",
+     "primary": true,
+     "note": "Prototype demonstration, not a certified operating range."
+    },
+    "charging_interface": {
+     "value": "Joby said it would make its universal charging interface specification freely available",
+     "unit": null,
+     "source": "https://www.jobyaviation.com/blog/sharing-decade-progress-charging",
+     "date": "2023-11-07",
+     "primary": true,
+     "note": "Specification itself not read."
+    },
+    "battery_capacity_kwh": null,
+    "max_charging_power_kw": null,
+    "charging_duration": null,
+    "connector": null,
+    "dimensions": null
+   },
+   "missing_reason": "Battery capacity, charging power and duration were not on the pages read."
+  },
+  {
+   "id": "archer",
+   "manufacturer": "Archer Aviation",
+   "model": "Midnight",
+   "status": "development; certification status not verified here",
+   "fields": {
+    "payload": {
+     "value": "over 1,000 lb expected",
+     "unit": null,
+     "source": "https://www.businesswire.com/news/home/20221116006108/en",
+     "date": "2022-11-17",
+     "primary": true,
+     "note": "Release is from 2022; figures are design targets then."
+    },
+    "mission": {
+     "value": "optimized for back-to-back trips of about 20 miles with about 10 minutes of charging between",
+     "unit": null,
+     "source": "https://www.businesswire.com/news/home/20221116006108/en",
+     "date": "2022-11-17",
+     "primary": true,
+     "note": ""
+    },
+    "range": {
+     "value": "up to 100 miles on a single charge",
+     "unit": null,
+     "source": "https://backend.ainonline.com/news-article/2022-11-18/archer-details-motor-and-battery-design-midnight-evtol-air-taxi",
+     "date": "2022-11-18",
+     "primary": false,
+     "note": "Trade press reporting Archer's statement."
+    },
+    "battery_capacity_kwh": null,
+    "max_charging_power_kw": null,
+    "connector": null,
+    "dimensions": null
+   },
+   "missing_reason": "Charging power and connector standard not found on primary pages; the 10-minute figure is a 2022 design target."
+  },
+  {
+   "id": "beta",
+   "manufacturer": "BETA Technologies",
+   "model": "ALIA CX300 and Charge Cube",
+   "status": "aircraft in development; Charge Cube sites reported in service",
+   "fields": {
+    "charger_continuous_power_kw": {
+     "value": 320,
+     "unit": "kW",
+     "source": "https://beta.team/?p=12278",
+     "date": "undated",
+     "primary": true,
+     "note": "Resolved 2026-11-28 to the rated spec: 320 kW. BETA's own spec table (beta.team/charge-cube), its Charge Cube PDF (320 kW CCS1 charger on a 320 kW inverter; 350 A continuous; up to 1,000 V) and its glossary (UL-certified 320-kW Charge Cube) all say 320 kW. The 350 kW wording appears in BETA marketing prose (beta.team/?p=4673 and prose on ?p=12278) and in some trade press (AIN, 2023 and 2024); other press (Charged EVs, AIN Jan 2025) says 320 kW. Both refer to the same Charge Cube, not a different model; no version history was found. A possible origin of 350 is the 350 A current rating (our inference; BETA does not say so). Use 320 kW for planning and keep 350 kW as a user option.",
+     "sources_checked": [
+      "https://beta.team/charge-cube",
+      "https://beta.team/wp-content/uploads/2024/08/Charge-Cube-.pdf",
+      "https://beta.team/glossary",
+      "https://www.beta.team/?p=4673",
+      "https://beta.team/?p=12278"
+     ],
+     "resolution": "spec_table_320kw; marketing_and_press_350kw_unexplained_by_vendor"
+    },
+    "charger_protocol": {
+     "value": "CCS (CCS1)",
+     "unit": null,
+     "source": "https://beta.team/?p=12278",
+     "date": "undated",
+     "primary": true,
+     "note": ""
+    },
+    "charger_current": {
+     "value": "350 A continuous; battery charge range up to 1,000 Vdc",
+     "unit": null,
+     "source": "https://beta.team/?p=12278",
+     "date": "undated",
+     "primary": true,
+     "note": ""
+    },
+    "charger_grid_connection": {
+     "value": "480 Vac, 3 phase, 60 Hz, 420 A",
+     "unit": null,
+     "source": "https://beta.team/?p=12278",
+     "date": "undated",
+     "primary": true,
+     "note": ""
+    },
+    "charge_time": {
+     "value": "about 50 minutes to charge an ALIA aircraft (BETA charge page); 'under an hour' (BETA story)",
+     "unit": null,
+     "source": "https://www.beta.team/?p=4673",
+     "date": "undated",
+     "primary": true,
+     "note": ""
+    },
+    "mini_cube_power_kw": {
+     "value": "40 kW and 65 kW variants",
+     "unit": "kW",
+     "source": "https://beta.team/wp-content/uploads/2024/08/BETA_productsheet_charge_mini-us-1.pdf",
+     "date": "2024-08 (file upload path)",
+     "primary": true,
+     "note": "Mini Cube is a separate portable product; the Charge Cube is the permanent installation."
+    },
+    "aircraft_battery_capacity_kwh": null,
+    "dimensions": null
+   },
+   "missing_reason": "Aircraft battery capacity not found on pages read. 320 vs 350 kW conflict resolved to the spec table, vendor has not explained the 350 kW wording."
+  },
+  {
+   "id": "eve",
+   "manufacturer": "Eve Air Mobility",
+   "model": "Eve eVTOL",
+   "status": "development; certification status not verified here",
+   "fields": {
+    "seating": {
+     "value": "4 passengers + a pilot at entry into service",
+     "unit": null,
+     "source": "https://eveairmobility.com/evtol",
+     "date": "undated",
+     "primary": true,
+     "note": ""
+    },
+    "range": {
+     "value": "60 miles (100 km)",
+     "unit": "mi",
+     "source": "https://eveairmobility.com/evtol",
+     "date": "undated",
+     "primary": true,
+     "note": "Page also said a first full-scale prototype was being built; may be out of date."
+    },
+    "battery_capacity_kwh": null,
+    "max_charging_power_kw": null,
+    "connector": null
+   },
+   "missing_reason": "Battery and charging data not on pages read; third-party 120 kWh figure deliberately not used."
+  },
+  {
+   "id": "wisk",
+   "manufacturer": "Wisk Aero",
+   "model": "Generation 6",
+   "status": "not researched this session",
+   "fields": {},
+   "missing_reason": "Official page not fetched (fetch blocked). Nothing recorded."
+  }
+ ],
+ "cross_checks": [
+  "No value above is a verified site-design input. Chargers must be matched to a specific aircraft by the manufacturer.",
+  "The planner's default 350 kW per charger is an illustrative assumption (the FDOT table does not state a rating). BETA's published permanent charger is 320 kW continuous per its spec table; other pages say 350 kW."
+ ]
+}

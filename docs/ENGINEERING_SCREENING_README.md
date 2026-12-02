@@ -1,0 +1,4 @@
+> Preserved from the repository root README as it stood on 2026-12-02 (engineering screening module). The public README is now `README.md`.
+
+# AeroCivic engineering screening v0.1
+Standard library only. Run `python3 -m unittest -v` from this directory. All geometry examples are synthetic; no FAA numeric criterion is encoded. The caller must verify current applicable rules, measurement definitions, source references and evidence. FDOT September 2024 guidebook printed pp. 2, 6–10 supports planning categories, not a certification determination. Parking is a high-throughput screening consideration, not a universal legal requirement. Readiness summarizes supplied findings only, not completeness of an approval application. No obstacle clearance, zoning adjudication, grid adequacy, flood safety or flight authorization is established. Integrate read-only with existing simulator after schema audit. Never treat a supplied citation as verified evidence.

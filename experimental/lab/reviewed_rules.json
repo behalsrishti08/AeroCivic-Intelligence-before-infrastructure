@@ -1,0 +1,8 @@
+{
+ "version": "rules-1",
+ "note": "Regulatory or guidance criteria that a PERSON has reviewed against the captured document. A rule is used only if every field is present, the document version and text fingerprint match the captured corpus, the passage is found on the stated PDF page by the frozen quote matcher, and the printed page matches. Otherwise every screen that needs it returns 'unknown'. Empty on purpose: no criterion has been reviewed yet, and none may be invented.",
+ "required_fields": ["id", "doc_id", "document_version", "text_sha256", "pdf_page", "printed_page", "passage", "criterion", "units", "applicability", "reviewed_by", "reviewed_on"],
+ "criterion_schema": {"kind": "dimension_factor", "value": "positive number: required dimension = value x aircraft dimension"},
+ "allowed_units": ["multiple_of_aircraft_dimension"],
+ "rules": []
+}

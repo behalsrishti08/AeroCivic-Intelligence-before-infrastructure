@@ -1,0 +1,120 @@
+{
+ "dataset": "aerocivic-judge-demo",
+ "version": "1.0.0",
+ "cases": [
+  {
+   "id": "ADV01",
+   "title": "Impossible operational demand",
+   "runner": "sx",
+   "params_override": {
+    "arrival_interval_min": 2
+   },
+   "expect": {
+    "keeps_up": false,
+    "reports": "infeasibility; needed resources exceed search range",
+    "passes_acceptance_by": "correctly reporting infeasibility"
+   }
+  },
+  {
+   "id": "ADV02",
+   "title": "Zero available electrical power",
+   "runner": "sx",
+   "params_override": {
+    "grid_mw": 0
+   },
+   "expect": {
+    "rejected": true,
+    "reason_contains": "grid"
+   }
+  },
+  {
+   "id": "ADV03",
+   "title": "Invalid negative input",
+   "runner": "sx",
+   "params_override": {
+    "kwh_per_charge": -5
+   },
+   "expect": {
+    "rejected": true
+   }
+  },
+  {
+   "id": "ADV04",
+   "title": "Missing required parameter",
+   "runner": "sx",
+   "params_remove": [
+    "grid_mw"
+   ],
+   "expect": {
+    "rejected": true,
+    "missing": [
+     "grid_mw"
+    ]
+   }
+  },
+  {
+   "id": "ADV05",
+   "title": "Infeasible infrastructure constraint (pads beyond supported range)",
+   "runner": "sx",
+   "params_override": {
+    "pads": 30
+   },
+   "expect": {
+    "rejected": true
+   }
+  },
+  {
+   "id": "ADV06",
+   "title": "Insufficient regulatory evidence",
+   "runner": "ask",
+   "expect": {
+    "not_stated_nonempty": true,
+    "no_capacity_claim": true
+   }
+  },
+  {
+   "id": "ADV07",
+   "title": "Unaffordable alternatives",
+   "runner": "fp_best",
+   "params_override": {
+    "budget_usd": 5
+   },
+   "expect": {
+    "best_eligible": null
+   }
+  },
+  {
+   "id": "ADV08",
+   "title": "Missing fare information",
+   "runner": "fp_best",
+   "params_remove": [
+    "shuttle_fare"
+   ],
+   "expect": {
+    "status_unknown": true,
+    "never_zero": true
+   }
+  },
+  {
+   "id": "ADV09",
+   "title": "Conflicting assumptions (storage power without storage energy)",
+   "runner": "sx",
+   "extra_energy": {
+    "bess_kw": 500
+   },
+   "expect": {
+    "rejected": true
+   }
+  },
+  {
+   "id": "ADV10",
+   "title": "Language model unavailable",
+   "runner": "ask",
+   "expect": {
+    "offline_label": true,
+    "no_synthesis_claim": true
+   }
+  }
+ ],
+ "note": "A case passes by the system correctly reporting infeasibility, rejection or insufficient evidence. It says nothing about whether any real infrastructure is feasible."
+}

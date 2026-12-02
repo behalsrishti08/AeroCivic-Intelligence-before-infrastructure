@@ -1,0 +1,7 @@
+# Cloud Build config: builds aerocivic/Dockerfile from the repository root. Used by deploy/cloudrun_deploy.sh.
+steps:
+  - name: gcr.io/cloud-builders/docker
+    args: ["build", "-f", "aerocivic/Dockerfile", "-t", "${_IMAGE}", "."]
+images: ["${_IMAGE}"]
+options:
+  logging: CLOUD_LOGGING_ONLY

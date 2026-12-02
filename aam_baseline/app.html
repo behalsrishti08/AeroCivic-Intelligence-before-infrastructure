@@ -1,0 +1,93 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>AAM Planning Evidence Assistant</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+body{font:15px/1.45 system-ui,sans-serif;margin:0;color:#1d2330;background:#f6f7f9}
+header{background:#fff;border-bottom:1px solid #dde1e8;padding:12px 20px}
+h1{font-size:18px;margin:0}main{max-width:1100px;margin:0 auto;padding:16px 20px}
+.banner{background:#fff4d6;border:1px solid #e6c766;padding:8px 12px;border-radius:6px;margin:8px 0}
+.warn{background:#fde8e8;border-color:#e39a9a}
+.card{background:#fff;border:1px solid #dde1e8;border-radius:8px;padding:12px 14px;margin:12px 0}
+textarea{width:100%;box-sizing:border-box;min-height:64px;font:inherit;padding:8px}
+select,button{font:inherit;padding:6px 10px}button.primary{background:#1f4fd8;color:#fff;border:0;border-radius:6px;cursor:pointer}
+button:disabled{opacity:.5;cursor:default}
+.label{display:inline-block;padding:2px 10px;border-radius:12px;font-weight:600;background:#e8ebf2}
+.l-Found{background:#d9f2df}.l-Ambiguous{background:#fff0c2}.l-NR{background:#fde0e0}
+.hit{border-top:1px solid #eceff4;padding:8px 0}.pg{color:#1f4fd8;cursor:pointer;text-decoration:underline;background:none;border:0;padding:0;font:inherit}
+.small{font-size:13px;color:#566} .tag{font-size:12px;border:1px solid #ccd;border-radius:10px;padding:0 7px;margin-left:4px;background:#f1f3f8}
+.cite{border-left:3px solid #1f4fd8;padding:4px 10px;margin:6px 0;background:#f3f6ff}
+.rej{border-left:3px solid #c33;padding:4px 10px;margin:6px 0;background:#fff5f5}
+pre{white-space:pre-wrap;background:#fafafa;border:1px solid #e3e6ec;padding:10px;max-height:420px;overflow:auto;font-size:13px}
+mark{background:#ffe27a} table{border-collapse:collapse;font-size:13px}td,th{border:1px solid #dde1e8;padding:3px 8px;text-align:left}
+</style></head><body>
+<header><h1>AAM Planning Evidence Assistant <span class="small">local prototype</span></h1>
+<div class="small">Locates and cites zoning text. It does not decide legal compliance. A human planner decides.</div></header>
+<main>
+<div id="flags"></div>
+<div class="card"><label for="j"><b>Jurisdiction</b></label> <select id="j"></select>
+<div id="jinfo" class="small"></div>
+<p><label for="q"><b>Your question</b></label><textarea id="q" maxlength="500" placeholder="e.g. Is a vertiport defined as its own use, and in which districts is it listed?"></textarea></p>
+<label><input type="checkbox" id="llm"> Also run LLM analysis (validated citations)</label>
+<span id="llmnote" class="small"></span><br><br>
+<button id="go" class="primary">Search</button> <span id="status" class="small"></span></div>
+<div id="out"></div>
+<div class="card"><b>Document versions</b><div id="docs"></div></div>
+</main>
+<script>
+"use strict";
+var META=null, $=function(i){return document.getElementById(i)};
+function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!==undefined)e.textContent=txt;return e}
+function add(p){for(var i=1;i<arguments.length;i++)if(arguments[i])p.appendChild(arguments[i]);return p}
+function get(u){return fetch(u,{cache:"no-store"}).then(function(r){return r.json()})}
+function post(u,b){return fetch(u,{method:"POST",headers:{"Content-Type":"application/json","X-AAM":"1"},body:JSON.stringify(b)}).then(function(r){return r.json()})}
+function labelCls(l){return /^Found/.test(l)?"l-Found":/^Ambig/.test(l)?"l-Ambiguous":/Needs review|Not found/.test(l)?"l-NR":""}
+function hl(text,words){ // safe highlight: build text nodes + <mark>
+  var f=document.createDocumentFragment(); if(!words.length){f.appendChild(document.createTextNode(text));return f}
+  var re=new RegExp("("+words.map(function(w){return w.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}).join("|")+")","gi");
+  text.split(re).forEach(function(part,i){if(i%2){var m=el("mark",null,part);f.appendChild(m)}else f.appendChild(document.createTextNode(part))});return f}
+function init(){get("/api/meta").then(function(m){META=m;var s=$("j");
+  Object.keys(m.juris).forEach(function(j){var o=el("option",null,j+(m.juris[j].captured.length?"":" (no captured text)"));o.value=j;s.appendChild(o)});
+  if(m.flags.length){var b=el("div","banner warn","TEST MODE: "+m.flags.join("; ")+". Outputs are not results.");$("flags").appendChild(b)}
+  $("llm").disabled=!m.llm;$("llmnote").textContent=m.llm?(" model: "+m.model+"; questions "+m.llm_calls+"/"+m.max_llm):" (LLM not enabled on this server)";
+  s.onchange=function(){jinfo();docs()};jinfo();docs()})}
+function jinfo(){var c=META.juris[$("j").value],t=$("jinfo");t.textContent="";
+  t.textContent=c.pages+" captured pages; corpus coverage verified: "+(c.coverage_verified?"yes":"NO")+(c.missing.length?"; missing documents: "+c.missing.join(", "):"")+(c.superseded.length?"; superseded: "+c.superseded.join(", "):"")}
+function docs(){var d=$("docs");d.textContent="";var j=$("j").value,c=META.juris[j],m=c.document_meta||{},keys=Object.keys(c.documents.length?c.documents:[]);
+  add(d,el("div","small","Documents for "+j+" only."));
+  if(!keys.length){add(d,el("div","small","No documents captured for this jurisdiction."));return}
+  var t=el("table");var h=el("tr");["Document","Stated version","Retrieved","Source","Captured"].forEach(function(x){add(h,el("th",null,x))});add(t,h);
+  c.documents.forEach(function(k){var x=m[k]||{},r=el("tr");[k,x.stated_version||"not recorded",x.retrieved||"not recorded",x.source_url||"",c.captured.indexOf(k)>=0?"yes":"NO"].forEach(function(y){add(r,el("td",null,y))});add(t,r)});
+  add(d,t)}
+function showPage(doc,pg,words,holder){holder.textContent="";holder.appendChild(el("div","small","Loading page "+pg+"..."));
+  get("/api/page?doc="+encodeURIComponent(doc)+"&page="+pg).then(function(p){holder.textContent="";
+  if(p.error){holder.appendChild(el("div","small",p.error));return}
+  if(p.table_like)holder.appendChild(el("div","banner","This page looks like a flattened table. Column alignment can be lost: read the original PDF before relying on it."));
+  var pre=el("pre");pre.appendChild(hl(p.text,words));holder.appendChild(pre)})}
+function render(r){var o=$("out");o.textContent="";
+  if(r.error){o.appendChild(el("div","banner warn",r.error));return}
+  var c=el("div","card");add(c,el("b",null,"Result "),el("span","label "+labelCls(r.label),r.label||""));
+  add(c,el("div","small",r.system_a));
+  r.notes.forEach(function(n){add(c,el("div","small","• "+n))});
+  if(r.summary){add(c,el("p",null,"Model summary (unchecked text): "+r.summary))}
+  if(r.uncertainty){add(c,el("div",null,"Uncertainty: "+r.uncertainty.level+" — "+r.uncertainty.reasons))}
+  if(r.applicability){var a=r.applicability;add(c,el("div",null,"Applies to: "+a.applies_to),el("div",null,"Conditions / exceptions: "+a.conditions),el("div",null,"Limits: "+a.limits))}
+  if(r.model_abstained)add(c,el("div","banner","The model abstained."));
+  (r.citations||[]).forEach(function(x){var d=el("div","cite");add(d,el("b",null,x.doc_id+" p."+x.page),
+    x.superseded_document?el("span","tag","superseded document"):null,x.needs_original_pdf_check?el("span","tag","table-like: check PDF"):null,x.evidence_without_keyword?el("span","tag","no query-term match"):null,
+    el("div",null,"“"+x.quote+"”"));add(c,d)});
+  (r.rejected_citations||[]).forEach(function(x){add(c,el("div","rej","Rejected citation "+(x.doc_id||"")+" p."+(x.page||"")+": "+x.why))});
+  o.appendChild(c);
+  var h=el("div","card");add(h,el("b",null,"Retrieved pages (top "+r.hits.length+") "),el("span","small","hybrid BM25 + dense, RRF. Matched terms are from your question only."));
+  r.hits.forEach(function(x){var d=el("div","hit"),b=el("button","pg","p."+x.page);var holder=el("div");
+    b.onclick=function(){holder.firstChild?(holder.textContent=""):showPage(x.doc_id,x.page,x.matched_terms,holder)};
+    add(d,b,el("span","small"," "+x.doc_id+"  rrf "+x.rrf+"  bm25 rank "+x.bm25_rank+"  dense rank "+x.dense_rank),
+      x.cited?el("span","tag","cited"):null,x.table_like?el("span","tag","table-like"):null,x.superseded?el("span","tag","superseded"):null,
+      x.matched_terms.length?el("span","tag","matches: "+x.matched_terms.join(", ")):el("span","tag","no query-word match"),
+      el("div","small",x.snippet),holder);add(h,d)});
+  o.appendChild(h)}
+$("go").onclick=function(){var q=$("q").value.trim();if(!q){$("status").textContent="Type a question.";return}
+  $("go").disabled=true;$("status").textContent="Searching...";
+  post("/api/ask",{jurisdiction:$("j").value,question:q,use_llm:$("llm").checked}).then(function(r){render(r);$("status").textContent="";
+    return get("/api/meta")}).then(function(m){META=m;if(m.llm){var ac=m.accounting||{};$("llmnote").textContent=" model: "+m.model+"; questions "+m.llm_calls+"/"+m.max_llm+"; HTTP requests "+ac.http_requests+"/"+(ac.caps||{}).max_requests+"; tokens "+ac.total_tokens}})
+  .catch(function(e){$("status").textContent="Request failed.";}).then(function(){$("go").disabled=false})};
+init();
+</script></body></html>

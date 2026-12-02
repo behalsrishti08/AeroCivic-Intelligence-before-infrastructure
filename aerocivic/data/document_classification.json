@@ -1,0 +1,9 @@
+{
+  "_help": "One entry per ingested document, added by a person after capture. authority_type must be binding_regulation, technical_guidance or research_literature. Nothing here is inferred by the software.",
+  "pbc_article4": {
+    "title": "Palm Beach County Unified Land Development Code, Article 4 Use Regulations",
+    "authority_type": "binding_regulation",
+    "authority_note": "Classification assigned by the team: county land development code. Not legal advice.",
+    "coverage_statement": "Article 4 only. Coverage of everything a planner would need is NOT verified."
+  }
+}

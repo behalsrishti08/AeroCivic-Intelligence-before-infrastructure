@@ -1,0 +1,2028 @@
+{
+ "system": "C",
+ "synthetic": false,
+ "synthetic_notice": null,
+ "spec_version": "C-v0.2",
+ "spec_hash": "88607d9a79a4",
+ "quote_matcher": "Q-v1",
+ "checks_version": "K-v2",
+ "xref_version": "X-v1",
+ "k": 5,
+ "llm_model": "google/gemini-2.5-flash",
+ "mock": false,
+ "retrieval": {
+  "spec": "B-v0.1/7ad50ad507d1",
+  "embedder": "fastembed:BAAI/bge-small-en-v1.5 (ONNX)",
+  "rrf_k": 60,
+  "source": "replayed ordered pages from run_C.json (sha256 cc784f80ace00d63)",
+  "cache": {
+   "key": "b66f152f3d50",
+   "model_id_sha256": "b66f152f3d50509b",
+   "hits": 815,
+   "misses": 0,
+   "embed_s": 0.0
+  }
+ },
+ "generated": "2026-11-24T05:22:36+00:00",
+ "accounting": {
+  "logical_calls": 13,
+  "http_requests": 12,
+  "http_ok": 11,
+  "http_failed": 1,
+  "retries": 0,
+  "prompt_tokens": 59938,
+  "completion_tokens": 13160,
+  "total_tokens": 73098,
+  "requests_without_usage": 0,
+  "provider_cost_usd_reported": 0.044957,
+  "cost_reports": 11,
+  "finish_reasons": {
+   "stop": 3,
+   "length": 8
+  },
+  "caps": {
+   "max_requests": 12,
+   "max_total_tokens": 150000,
+   "max_output_tokens": 1600
+  },
+  "note": "counts come from the provider's usage field; failed requests have no usage and may still be billed",
+  "cost_control": {
+   "kind": "client-side conservative upper bound; NOT a provider-side hard cap",
+   "max_cost_usd": 0.11,
+   "upper_bound_spent_usd": 0.054,
+   "price_in_per_m": 0.3,
+   "price_out_per_m": 2.5,
+   "price_margin": 1.3,
+   "attempts_charged_worst_case": 1,
+   "token_estimate_exceeded": 0,
+   "est_scale": 1.0
+  },
+  "budget_exhausted": "HTTP request cap reached (12/12, retries included)"
+ },
+ "timing": {
+  "per_question_latency_s": [
+   1.876,
+   1.49,
+   13.506,
+   13.074,
+   12.808,
+   12.365,
+   0.797,
+   0.287,
+   0.0,
+   0.0
+  ],
+  "total_s": 56.227
+ },
+ "inputs": {
+  "passages_sha256": "a13a147fed40ab6356337c92391c0179312e66d0aeb1cf5d6fbfa3c6c14b5414",
+  "juris_sha256": "b37314ca6020ff067484ae5a2d6ac9c231fd20837de6c787a1a48fe5422965ea",
+  "annotations_sha256_at_run": "99ab92b4df3bb523d2c45b635cb25d1279440a3b8e483e9387e7b1b887e4ff6a",
+  "question_set_hash": "aa8a512bb79f",
+  "coverage": {
+   "Palm Beach": {
+    "documents": [
+     "pbc_article4"
+    ],
+    "required": [
+     "Article 4 Use Regulations"
+    ],
+    "coverage_verified": false,
+    "covered": false
+   }
+  },
+  "document_meta": {
+   "pbc_article4": {
+    "stated_version": "Supplement No. 32, printed 10/25 (per document)",
+    "retrieved": "file received 2026-11-23; original download date not recorded",
+    "source_url": "https://pbc.gov/uldc/pdf/Article4.pdf"
+   }
+  }
+ },
+ "cross_reference_index": {
+  "version": "X-v1",
+  "completeness": "not claimed",
+  "summary": {
+   "total": 821,
+   "by_availability": {
+    "captured_document": 424,
+    "not_captured": 223,
+    "captured_heading_found": 95,
+    "external_not_captured": 79
+   },
+   "by_kind": {
+    "article": 608,
+    "table": 117,
+    "statute": 77,
+    "chapter": 16,
+    "section": 1,
+    "cfr": 2
+   }
+  },
+  "limitations": [
+   "regex extraction; may miss or mis-parse references, especially in tables and across line breaks",
+   "a reference counted as captured_document only means a document for that article exists; the cited subsection was not checked",
+   "completeness is not claimed"
+  ]
+ },
+ "results": [
+  {
+   "id": "LAK-01",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Explicit definition of vertiport",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-02",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Definition of heliport or helipad",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-03",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Zoning districts mentioning aviation landing facilities",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-04",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Permitted versus conditional use classification",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-05",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Special approval or hearing procedure",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-06",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Airport overlay or airport compatibility provisions",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-07",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Noise provisions explicitly relevant to aviation facilities",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-08",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "References to state or federal aviation approvals",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-09",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Dimensional, setback, or location requirements",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "LAK-10",
+   "jurisdiction": "Lakeland",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Cross-references requiring another code section",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-01",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Explicit definition of vertiport",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-02",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Definition of heliport or helipad",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-03",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Zoning districts mentioning aviation landing facilities",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-04",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Permitted versus conditional use classification",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-05",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Special approval or hearing procedure",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-06",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Airport overlay or airport compatibility provisions",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-07",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Noise provisions explicitly relevant to aviation facilities",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-08",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "References to state or federal aviation approvals",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-09",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Dimensional, setback, or location requirements",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "ORL-10",
+   "jurisdiction": "Orlando",
+   "hits": [],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Cross-references requiring another code section",
+   "note": "no captured text for this jurisdiction"
+  },
+  {
+   "id": "PBC-01",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "cited": true,
+     "evidence_type": "definition",
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall",
+     "text_sha256": "2a62628ab1ec94582ce144393ca7cf13f290b7e01241e3d17f96d75f65dbbb64"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.03226,
+     "bm25_rank": 2,
+     "dense_rank": 2,
+     "cited": false,
+     "evidence_type": "related-term",
+     "needs_original_pdf_check": false,
+     "snippet": "3. Landing Strip a. Definition A ground facility designed to accommodate landing and take-off operations of aircraft, including facilities or structures, needed for landing strip functions. b. Access",
+     "text_sha256": "d4a7389d1c3346dd21c3c6857e7e6a5a04445a01b06e5999cdc8a833ecaf0fee"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03037,
+     "bm25_rank": 9,
+     "dense_rank": 3,
+     "cited": false,
+     "evidence_type": "related-term",
+     "needs_original_pdf_check": true,
+     "snippet": "Section 8 Transportation Uses A. Transportation Use Matrix Table 4.B.8.A \u2013 Transportation Use Matrix Standard Zoning Districts Planned Development Districts (PDDs) Traditional Development Districts (T",
+     "text_sha256": "7ea0f26c9be3f7b86bc7c0ad74ee3e9e53b13f7c4ec3ebcec5dba301ea6838a1"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 122,
+     "score": 0.02914,
+     "bm25_rank": 4,
+     "dense_rank": 14,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "5. Electric Transmission Substation a. Definition A facility associated with the transfer of bulk electrical energy from Electric Power Plants to Electric Distribution Substations, including transmis",
+     "text_sha256": "90c660b956111b496e05912b664d2eeb9c5ddb9123f2f5b4e2fcc248602462c4"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 128,
+     "score": 0.02821,
+     "bm25_rank": 5,
+     "dense_rank": 18,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "j. Aircraft Hazard To ensure the safety of low-flying aircraft, any application shall demonstrate compliance with 14 CFR \u00a7 77.9 and notification requirements to the Administrator of the FAA. In the e",
+     "text_sha256": "f67744633e3965b005c48cf200b3095cf580fe1c4af7355e5ba13b19591f5dca"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false,
+   "question": "Explicit definition of vertiport",
+   "claims": [
+    {
+     "id": "c1",
+     "kind": "definition",
+     "text": "A Heliport or Vertiport is a facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures, needed for heliport businesses to function.",
+     "citation_ids": [
+      "q1"
+     ],
+     "depends_on": [],
+     "parent_id": "",
+     "own_status": "supported",
+     "effective_status": "validated_structural",
+     "structurally_validated": true,
+     "failed_dependencies": [],
+     "unresolved_dependencies": [],
+     "flags": [],
+     "in_primary_view": true,
+     "semantic_entailment": "not_checked"
+    }
+   ],
+   "citations": [
+    {
+     "id": "q1",
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "quote": "A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures, needed for heliport businesses to function.",
+     "why_relevant": "This quote provides the explicit definition of a Heliport or Vertiport.",
+     "status": "valid",
+     "why": "",
+     "q_mode": "plain",
+     "start": 1536,
+     "end": 1740,
+     "words": 24,
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "relevance": {
+      "signal": "keyword_in_quote",
+      "quote_terms": [
+       "heliport",
+       "rotorcraft",
+       "helicopter",
+       "vertical take-off"
+      ],
+      "context_terms": [
+       "vertiport"
+      ],
+      "explanation_terms": [
+       "definition",
+       "explicit",
+       "heliport",
+       "vertiport"
+      ],
+      "explanation": "This quote provides the explicit definition of a Heliport or Vertiport.",
+      "flags": [],
+      "relevance_verified": false,
+      "note": "deterministic diagnostic only; topical relevance is not verified"
+     }
+    }
+   ],
+   "primary_claim_ids": [
+    "c1"
+   ],
+   "audit_claim_ids": [],
+   "cross_references": {
+    "on_cited_pages": [
+     {
+      "doc_id": "pbc_article4",
+      "page": 135,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 135,
+      "exact": "F.S. \u00a7 125.022(4)",
+      "target": "F.S. \u00a7 125.022(4)",
+      "availability": "external_not_captured",
+      "availability_detail": "statute text is not part of the corpus"
+     }
+    ],
+    "unresolved_on_cited_pages": [
+     {
+      "doc_id": "pbc_article4",
+      "page": 135,
+      "exact": "F.S. \u00a7 125.022(4)",
+      "target": "F.S. \u00a7 125.022(4)",
+      "availability": "external_not_captured",
+      "availability_detail": "statute text is not part of the corpus"
+     }
+    ],
+    "on_retrieved_pages_not_cited": [
+     {
+      "doc_id": "pbc_article4",
+      "page": 122,
+      "exact": "Art. 16.C",
+      "target": "Article 16.C",
+      "availability": "not_captured",
+      "availability_detail": "no captured document covers Article 16"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 122,
+      "exact": "Art. 4.B",
+      "target": "Article 4.B",
+      "availability": "captured_document",
+      "availability_detail": "Article 4 is captured but the specific subsection is not verified"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 122,
+      "exact": "Art. 4.B",
+      "target": "Article 4.B",
+      "availability": "captured_document",
+      "availability_detail": "Article 4 is captured but the specific subsection is not verified"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 122,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 122,
+      "exact": "Table 3.D.1.A",
+      "target": "Table 3.D.1.A",
+      "availability": "not_captured",
+      "availability_detail": "no heading with this number found in captured text"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 122,
+      "exact": "\u00a7 77.19",
+      "target": "F.S. \u00a7 77.19",
+      "availability": "external_not_captured",
+      "availability_detail": "statute text is not part of the corpus"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 122,
+      "exact": "14 CFR \u00a7 77.19",
+      "target": "14 CFR 77.19",
+      "availability": "external_not_captured",
+      "availability_detail": "federal regulation text is not part of the corpus"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 128,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 128,
+      "exact": "\u00a7 77.9",
+      "target": "F.S. \u00a7 77.9",
+      "availability": "external_not_captured",
+      "availability_detail": "statute text is not part of the corpus"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 128,
+      "exact": "14 CFR \u00a7 77.9",
+      "target": "14 CFR 77.9",
+      "availability": "external_not_captured",
+      "availability_detail": "federal regulation text is not part of the corpus"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 133,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 133,
+      "exact": "Table 4.B.8.A",
+      "target": "Table 4.B.8.A",
+      "availability": "captured_heading_found",
+      "availability_detail": "heading on page(s) 133"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 133,
+      "exact": "Table 4.A.9.A",
+      "target": "Table 4.A.9.A",
+      "availability": "captured_heading_found",
+      "availability_detail": "heading on page(s) 11"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 133,
+      "exact": "Table 4.A.9.B",
+      "target": "Table 4.A.9.B",
+      "availability": "captured_heading_found",
+      "availability_detail": "heading on page(s) 12"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 136,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 136,
+      "exact": "Table 4.B.8.C",
+      "target": "Table 4.B.8.C",
+      "availability": "captured_heading_found",
+      "availability_detail": "heading on page(s) 136"
+     }
+    ]
+   },
+   "semantic_entailment": "not_checked",
+   "checks_version": "K-v2",
+   "quote_matcher": "Q-v1",
+   "model_label": "Found",
+   "model_abstained": false,
+   "notes": [],
+   "review_status": {
+    "status": "Supported with review flags",
+    "reasons": [
+     {
+      "code": "unresolved_cross_references_on_cited_pages",
+      "detail": "F.S. \u00a7 125.022(4)"
+     },
+     {
+      "code": "coverage_not_human_verified",
+      "detail": ""
+     }
+    ],
+    "counts": {
+     "claims": 1,
+     "primary": 1,
+     "structurally_validated": 1,
+     "unsupported": 0,
+     "partial": 0,
+     "dependent_flagged": 0,
+     "citations": 1,
+     "citations_valid": 1,
+     "citations_rejected": 0,
+     "flags_high": 0,
+     "flags_review": 0,
+     "flags_note": 0
+    },
+    "semantic_entailment": "not_checked",
+    "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+   },
+   "llm_error": null,
+   "latency_s": 1.876,
+   "synthetic": false
+  },
+  {
+   "id": "PBC-02",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03252,
+     "bm25_rank": 1,
+     "dense_rank": 2,
+     "cited": true,
+     "evidence_type": "definition",
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall",
+     "text_sha256": "2a62628ab1ec94582ce144393ca7cf13f290b7e01241e3d17f96d75f65dbbb64"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03202,
+     "bm25_rank": 4,
+     "dense_rank": 1,
+     "cited": false,
+     "evidence_type": "mention only (no definition cue)",
+     "needs_original_pdf_check": true,
+     "snippet": "Section 8 Transportation Uses A. Transportation Use Matrix Table 4.B.8.A \u2013 Transportation Use Matrix Standard Zoning Districts Planned Development Districts (PDDs) Traditional Development Districts (T",
+     "text_sha256": "7ea0f26c9be3f7b86bc7c0ad74ee3e9e53b13f7c4ec3ebcec5dba301ea6838a1"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.032,
+     "bm25_rank": 2,
+     "dense_rank": 3,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "3. Landing Strip a. Definition A ground facility designed to accommodate landing and take-off operations of aircraft, including facilities or structures, needed for landing strip functions. b. Access",
+     "text_sha256": "d4a7389d1c3346dd21c3c6857e7e6a5a04445a01b06e5999cdc8a833ecaf0fee"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 123,
+     "score": 0.03033,
+     "bm25_rank": 8,
+     "dense_rank": 4,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "7. Minor Utility a. Definition An above-ground facility associated with utility distribution, collection, or transmission networks, required by their nature to be relatively dispersed throughout thei",
+     "text_sha256": "84c5dbf9954e109057bb7d68472ef6f3f2bb17b64b44a1df3dc2e85ff039053d"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 94,
+     "score": 0.02967,
+     "bm25_rank": 5,
+     "dense_rank": 10,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "2. Data and Information Processing a. Definition An establishment for business offices of an industrial nature, including corporate centers, associated with uses such as: Manufacturing and Processing",
+     "text_sha256": "ad15fcc458bf8ecab078a46c9468054c9aad75b6fde31a3fe16d3caba6af749d"
+    }
+   ],
+   "label": "Found",
+   "coverage_verified": false,
+   "question": "Definition of heliport or helipad",
+   "claims": [
+    {
+     "id": "c1",
+     "kind": "definition",
+     "text": "A Heliport or Vertiport is a facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures, needed for heliport businesses to function.",
+     "citation_ids": [
+      "q1"
+     ],
+     "depends_on": [],
+     "parent_id": "",
+     "own_status": "supported",
+     "effective_status": "validated_structural",
+     "structurally_validated": true,
+     "failed_dependencies": [],
+     "unresolved_dependencies": [],
+     "flags": [],
+     "in_primary_view": true,
+     "semantic_entailment": "not_checked"
+    }
+   ],
+   "citations": [
+    {
+     "id": "q1",
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "quote": "A facility designed to accommodate helicopter operations or other vertical take-off and landing rotorcraft, including facilities and structures, needed for heliport businesses to function.",
+     "why_relevant": "This quote provides the definition for a Heliport or Vertiport.",
+     "status": "valid",
+     "why": "",
+     "q_mode": "plain",
+     "start": 1536,
+     "end": 1740,
+     "words": 24,
+     "superseded_document": false,
+     "needs_original_pdf_check": false,
+     "relevance": {
+      "signal": "keyword_in_quote",
+      "quote_terms": [
+       "heliport",
+       "rotorcraft",
+       "helicopter"
+      ],
+      "context_terms": [],
+      "explanation_terms": [
+       "definition",
+       "heliport"
+      ],
+      "explanation": "This quote provides the definition for a Heliport or Vertiport.",
+      "flags": [],
+      "relevance_verified": false,
+      "note": "deterministic diagnostic only; topical relevance is not verified"
+     }
+    }
+   ],
+   "primary_claim_ids": [
+    "c1"
+   ],
+   "audit_claim_ids": [],
+   "cross_references": {
+    "on_cited_pages": [
+     {
+      "doc_id": "pbc_article4",
+      "page": 135,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 135,
+      "exact": "F.S. \u00a7 125.022(4)",
+      "target": "F.S. \u00a7 125.022(4)",
+      "availability": "external_not_captured",
+      "availability_detail": "statute text is not part of the corpus"
+     }
+    ],
+    "unresolved_on_cited_pages": [
+     {
+      "doc_id": "pbc_article4",
+      "page": 135,
+      "exact": "F.S. \u00a7 125.022(4)",
+      "target": "F.S. \u00a7 125.022(4)",
+      "availability": "external_not_captured",
+      "availability_detail": "statute text is not part of the corpus"
+     }
+    ],
+    "on_retrieved_pages_not_cited": [
+     {
+      "doc_id": "pbc_article4",
+      "page": 94,
+      "exact": "Art. 2.B",
+      "target": "Article 2.B",
+      "availability": "not_captured",
+      "availability_detail": "no captured document covers Article 2"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 94,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 123,
+      "exact": "Art. 5",
+      "target": "Article 5",
+      "availability": "not_captured",
+      "availability_detail": "no captured document covers Article 5"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 123,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 123,
+      "exact": "Table 3.D.1.A",
+      "target": "Table 3.D.1.A",
+      "availability": "not_captured",
+      "availability_detail": "no heading with this number found in captured text"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 133,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 133,
+      "exact": "Table 4.B.8.A",
+      "target": "Table 4.B.8.A",
+      "availability": "captured_heading_found",
+      "availability_detail": "heading on page(s) 133"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 133,
+      "exact": "Table 4.A.9.A",
+      "target": "Table 4.A.9.A",
+      "availability": "captured_heading_found",
+      "availability_detail": "heading on page(s) 11"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 133,
+      "exact": "Table 4.A.9.B",
+      "target": "Table 4.A.9.B",
+      "availability": "captured_heading_found",
+      "availability_detail": "heading on page(s) 12"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 136,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 136,
+      "exact": "Table 4.B.8.C",
+      "target": "Table 4.B.8.C",
+      "availability": "captured_heading_found",
+      "availability_detail": "heading on page(s) 136"
+     }
+    ]
+   },
+   "semantic_entailment": "not_checked",
+   "checks_version": "K-v2",
+   "quote_matcher": "Q-v1",
+   "model_label": "Found",
+   "model_abstained": false,
+   "notes": [],
+   "review_status": {
+    "status": "Supported with review flags",
+    "reasons": [
+     {
+      "code": "unresolved_cross_references_on_cited_pages",
+      "detail": "F.S. \u00a7 125.022(4)"
+     },
+     {
+      "code": "coverage_not_human_verified",
+      "detail": ""
+     }
+    ],
+    "counts": {
+     "claims": 1,
+     "primary": 1,
+     "structurally_validated": 1,
+     "unsupported": 0,
+     "partial": 0,
+     "dependent_flagged": 0,
+     "citations": 1,
+     "citations_valid": 1,
+     "citations_rejected": 0,
+     "flags_high": 0,
+     "flags_review": 0,
+     "flags_note": 0
+    },
+    "semantic_entailment": "not_checked",
+    "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+   },
+   "llm_error": null,
+   "latency_s": 1.49,
+   "synthetic": false
+  },
+  {
+   "id": "PBC-03",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall",
+     "text_sha256": "2a62628ab1ec94582ce144393ca7cf13f290b7e01241e3d17f96d75f65dbbb64"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.032,
+     "bm25_rank": 3,
+     "dense_rank": 2,
+     "cited": false,
+     "evidence_type": "related-term",
+     "needs_original_pdf_check": false,
+     "snippet": "3. Landing Strip a. Definition A ground facility designed to accommodate landing and take-off operations of aircraft, including facilities or structures, needed for landing strip functions. b. Access",
+     "text_sha256": "d4a7389d1c3346dd21c3c6857e7e6a5a04445a01b06e5999cdc8a833ecaf0fee"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03033,
+     "bm25_rank": 4,
+     "dense_rank": 8,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": true,
+     "snippet": "Section 8 Transportation Uses A. Transportation Use Matrix Table 4.B.8.A \u2013 Transportation Use Matrix Standard Zoning Districts Planned Development Districts (PDDs) Traditional Development Districts (T",
+     "text_sha256": "7ea0f26c9be3f7b86bc7c0ad74ee3e9e53b13f7c4ec3ebcec5dba301ea6838a1"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 63,
+     "score": 0.02927,
+     "bm25_rank": 12,
+     "dense_rank": 5,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "b) In-Line Includes Unmanned Retail Structures that are adjacent to, attached to, or located within 15 feet of a principal structure, and not separated by vehicular access drives. 2) Accessory Use \u2013",
+     "text_sha256": "04f9df6702d959aaf635d6a45bad6278484884ae8df8f2ead333b632aa20dd17"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 88,
+     "score": 0.02775,
+     "bm25_rank": 7,
+     "dense_rank": 18,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "e. Public Schools 1) Applicability Public Schools are subject to site requirements contained in Florida Building Code, Building Section 423 per F.S. \u00a7 1013.37. Public Schools are not subject to the a",
+     "text_sha256": "3b63ff0e1eb7c6f74bdc5d383b633d8854168c65f072fe9e57b3263d5e919bee"
+    }
+   ],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Zoning districts mentioning aviation landing facilities",
+   "claims": [],
+   "citations": [],
+   "primary_claim_ids": [],
+   "audit_claim_ids": [],
+   "cross_references": {
+    "on_cited_pages": [],
+    "on_retrieved_pages_not_cited": [],
+    "unresolved_on_cited_pages": []
+   },
+   "semantic_entailment": "not_checked",
+   "checks_version": "K-v2",
+   "quote_matcher": "Q-v1",
+   "model_label": null,
+   "model_abstained": false,
+   "notes": [
+    "invalid JSON from model"
+   ],
+   "review_status": {
+    "status": "Needs review",
+    "reasons": [
+     {
+      "code": "no_usable_model_output",
+      "detail": "output missing, unparseable or not in the C-v0.2 structure"
+     },
+     {
+      "code": "coverage_not_human_verified",
+      "detail": ""
+     }
+    ],
+    "counts": {
+     "claims": 0,
+     "primary": 0,
+     "structurally_validated": 0,
+     "unsupported": 0,
+     "partial": 0,
+     "dependent_flagged": 0,
+     "citations": 0,
+     "citations_valid": 0,
+     "citations_rejected": 0,
+     "flags_high": 0,
+     "flags_review": 0,
+     "flags_note": 0
+    },
+    "semantic_entailment": "not_checked",
+    "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+   },
+   "llm_error": "invalid JSON from model",
+   "latency_s": 13.506,
+   "synthetic": false
+  },
+  {
+   "id": "PBC-04",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall",
+     "text_sha256": "2a62628ab1ec94582ce144393ca7cf13f290b7e01241e3d17f96d75f65dbbb64"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 60,
+     "score": 0.03058,
+     "bm25_rank": 8,
+     "dense_rank": 3,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "(3) If located in Standard Zoning Districts and required by the Zoning Director, cross- access shall be provided to all abutting parcels that have commercial FLU designation. If required, the cross-a",
+     "text_sha256": "7cba18632683e223d30c8ac91db9995eaa621ec2b2447c9a62d32637f7394fd4"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03021,
+     "bm25_rank": 11,
+     "dense_rank": 2,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": true,
+     "snippet": "Section 8 Transportation Uses A. Transportation Use Matrix Table 4.B.8.A \u2013 Transportation Use Matrix Standard Zoning Districts Planned Development Districts (PDDs) Traditional Development Districts (T",
+     "text_sha256": "7ea0f26c9be3f7b86bc7c0ad74ee3e9e53b13f7c4ec3ebcec5dba301ea6838a1"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 75,
+     "score": 0.03016,
+     "bm25_rank": 3,
+     "dense_rank": 10,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "3. Entertainment, Indoor a. Definition An establishment offering recreational opportunities or games of skill to the general public for a fee in a wholly enclosed building. b. Typical Uses Indoor Ent",
+     "text_sha256": "24e0068dc69fc946ed2666f3647fbce973c46db474e650cf74bf068227272de7"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 154,
+     "score": 0.02944,
+     "bm25_rank": 10,
+     "dense_rank": 6,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "e. Approval Process Exceptions to the approval processes for modification to Electrical Transmission Poles or Utility Structures specified in Table 4.B.9.A, Commercial Communication Towers Matrix, St",
+     "text_sha256": "200d1b4390f950d729a5e23192ce27a9d0143e2668b2ea7f9c00f5f6c9e03934"
+    }
+   ],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Permitted versus conditional use classification",
+   "claims": [],
+   "citations": [],
+   "primary_claim_ids": [],
+   "audit_claim_ids": [],
+   "cross_references": {
+    "on_cited_pages": [],
+    "on_retrieved_pages_not_cited": [],
+    "unresolved_on_cited_pages": []
+   },
+   "semantic_entailment": "not_checked",
+   "checks_version": "K-v2",
+   "quote_matcher": "Q-v1",
+   "model_label": null,
+   "model_abstained": false,
+   "notes": [
+    "invalid JSON from model"
+   ],
+   "review_status": {
+    "status": "Needs review",
+    "reasons": [
+     {
+      "code": "no_usable_model_output",
+      "detail": "output missing, unparseable or not in the C-v0.2 structure"
+     },
+     {
+      "code": "coverage_not_human_verified",
+      "detail": ""
+     }
+    ],
+    "counts": {
+     "claims": 0,
+     "primary": 0,
+     "structurally_validated": 0,
+     "unsupported": 0,
+     "partial": 0,
+     "dependent_flagged": 0,
+     "citations": 0,
+     "citations_valid": 0,
+     "citations_rejected": 0,
+     "flags_high": 0,
+     "flags_review": 0,
+     "flags_note": 0
+    },
+    "semantic_entailment": "not_checked",
+    "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+   },
+   "llm_error": "invalid JSON from model",
+   "latency_s": 13.074,
+   "synthetic": false
+  },
+  {
+   "id": "PBC-05",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall",
+     "text_sha256": "2a62628ab1ec94582ce144393ca7cf13f290b7e01241e3d17f96d75f65dbbb64"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 75,
+     "score": 0.032,
+     "bm25_rank": 2,
+     "dense_rank": 3,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "3. Entertainment, Indoor a. Definition An establishment offering recreational opportunities or games of skill to the general public for a fee in a wholly enclosed building. b. Typical Uses Indoor Ent",
+     "text_sha256": "24e0068dc69fc946ed2666f3647fbce973c46db474e650cf74bf068227272de7"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 172,
+     "score": 0.03128,
+     "bm25_rank": 6,
+     "dense_rank": 2,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "(4) In order to be exempt under this provision, the PBC Department or applicable district shall: (a) schedule and conduct a public hearing; the notice of the public hearing shall be published at leas",
+     "text_sha256": "c5c666299225f83cd8b7d0030c26e3951437dc04092eca4e9182c8cff58c8e44"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 190,
+     "score": 0.03009,
+     "bm25_rank": 5,
+     "dense_rank": 8,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "3) Art. 4.B.10.B.7.d, Performance Guarantee Requirements. 4) Art. 4.B.10.B.7.e, Maintenance and Monitoring. d. Location A Type 3 Excavation may be allowed in accordance with this Section. Mining may",
+     "text_sha256": "4bef2a7146e2ccbb01703ad3bb243b4a793af379b7deffb2a8f34e20769d272f"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 5,
+     "score": 0.02853,
+     "bm25_rank": 3,
+     "dense_rank": 19,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "5. Electric Transmission Substation ................................................................................................... 122 6. Landfill or Incinerator ................................",
+     "text_sha256": "a1bed6e1fdd0ce31f83b77d79710c1058b132fb78c7849cd57d313ce8c6e2745"
+    }
+   ],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Special approval or hearing procedure",
+   "claims": [],
+   "citations": [],
+   "primary_claim_ids": [],
+   "audit_claim_ids": [],
+   "cross_references": {
+    "on_cited_pages": [],
+    "on_retrieved_pages_not_cited": [],
+    "unresolved_on_cited_pages": []
+   },
+   "semantic_entailment": "not_checked",
+   "checks_version": "K-v2",
+   "quote_matcher": "Q-v1",
+   "model_label": null,
+   "model_abstained": false,
+   "notes": [
+    "invalid JSON from model"
+   ],
+   "review_status": {
+    "status": "Needs review",
+    "reasons": [
+     {
+      "code": "no_usable_model_output",
+      "detail": "output missing, unparseable or not in the C-v0.2 structure"
+     },
+     {
+      "code": "coverage_not_human_verified",
+      "detail": ""
+     }
+    ],
+    "counts": {
+     "claims": 0,
+     "primary": 0,
+     "structurally_validated": 0,
+     "unsupported": 0,
+     "partial": 0,
+     "dependent_flagged": 0,
+     "citations": 0,
+     "citations_valid": 0,
+     "citations_rejected": 0,
+     "flags_high": 0,
+     "flags_review": 0,
+     "flags_note": 0
+    },
+    "semantic_entailment": "not_checked",
+    "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+   },
+   "llm_error": "invalid JSON from model",
+   "latency_s": 12.808,
+   "synthetic": false
+  },
+  {
+   "id": "PBC-06",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03227,
+     "bm25_rank": 3,
+     "dense_rank": 1,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall",
+     "text_sha256": "2a62628ab1ec94582ce144393ca7cf13f290b7e01241e3d17f96d75f65dbbb64"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 9,
+     "score": 0.03175,
+     "bm25_rank": 4,
+     "dense_rank": 2,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "ARTICLE 4 USE REGULATIONS CHAPTER A USER GUIDE AND GENERAL PROVISIONS Section 1 Overview In order to ensure that all development in unincorporated PBC is consistent with the Comprehensive Plan, it is",
+     "text_sha256": "2837ec63928892a64d431a75b62f0200314655f65f5087d96094182640b65eaf"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 63,
+     "score": 0.02996,
+     "bm25_rank": 11,
+     "dense_rank": 3,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "b) In-Line Includes Unmanned Retail Structures that are adjacent to, attached to, or located within 15 feet of a principal structure, and not separated by vehicular access drives. 2) Accessory Use \u2013",
+     "text_sha256": "04f9df6702d959aaf635d6a45bad6278484884ae8df8f2ead333b632aa20dd17"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 88,
+     "score": 0.02946,
+     "bm25_rank": 2,
+     "dense_rank": 15,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "e. Public Schools 1) Applicability Public Schools are subject to site requirements contained in Florida Building Code, Building Section 423 per F.S. \u00a7 1013.37. Public Schools are not subject to the a",
+     "text_sha256": "3b63ff0e1eb7c6f74bdc5d383b633d8854168c65f072fe9e57b3263d5e919bee"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 149,
+     "score": 0.02899,
+     "bm25_rank": 8,
+     "dense_rank": 10,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "2) Leased Parcels Landscaping shall be maintained pursuant to Art. 7, Landscaping. The Applicant shall execute a perpetual maintenance agreement with the Property Owner to ensure the maintenance of t",
+     "text_sha256": "0173ddd51885b386418b78c572addb6d14332fafc4aea52892e3ec6bbb8c3f3f"
+    }
+   ],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Airport overlay or airport compatibility provisions",
+   "claims": [],
+   "citations": [],
+   "primary_claim_ids": [],
+   "audit_claim_ids": [],
+   "cross_references": {
+    "on_cited_pages": [],
+    "on_retrieved_pages_not_cited": [],
+    "unresolved_on_cited_pages": []
+   },
+   "semantic_entailment": "not_checked",
+   "checks_version": "K-v2",
+   "quote_matcher": "Q-v1",
+   "model_label": null,
+   "model_abstained": false,
+   "notes": [
+    "invalid JSON from model"
+   ],
+   "review_status": {
+    "status": "Needs review",
+    "reasons": [
+     {
+      "code": "no_usable_model_output",
+      "detail": "output missing, unparseable or not in the C-v0.2 structure"
+     },
+     {
+      "code": "coverage_not_human_verified",
+      "detail": ""
+     }
+    ],
+    "counts": {
+     "claims": 0,
+     "primary": 0,
+     "structurally_validated": 0,
+     "unsupported": 0,
+     "partial": 0,
+     "dependent_flagged": 0,
+     "citations": 0,
+     "citations_valid": 0,
+     "citations_rejected": 0,
+     "flags_high": 0,
+     "flags_review": 0,
+     "flags_note": 0
+    },
+    "semantic_entailment": "not_checked",
+    "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+   },
+   "llm_error": "invalid JSON from model",
+   "latency_s": 12.365,
+   "synthetic": false
+  },
+  {
+   "id": "PBC-07",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall",
+     "text_sha256": "2a62628ab1ec94582ce144393ca7cf13f290b7e01241e3d17f96d75f65dbbb64"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 193,
+     "score": 0.03175,
+     "bm25_rank": 4,
+     "dense_rank": 2,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "b) Separation from Other Land Uses Minimum separations from protected land uses are defined in Art. 4.B.10.C.5.i, Compatibility Standards. Unless otherwise specified, separation shall be measured fro",
+     "text_sha256": "382f92923cf8d82d7c876042f8547cea31be7b01dd02806282decdf49683982b"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.03102,
+     "bm25_rank": 3,
+     "dense_rank": 6,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "3. Landing Strip a. Definition A ground facility designed to accommodate landing and take-off operations of aircraft, including facilities or structures, needed for landing strip functions. b. Access",
+     "text_sha256": "d4a7389d1c3346dd21c3c6857e7e6a5a04445a01b06e5999cdc8a833ecaf0fee"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 128,
+     "score": 0.02991,
+     "bm25_rank": 10,
+     "dense_rank": 4,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "j. Aircraft Hazard To ensure the safety of low-flying aircraft, any application shall demonstrate compliance with 14 CFR \u00a7 77.9 and notification requirements to the Administrator of the FAA. In the e",
+     "text_sha256": "f67744633e3965b005c48cf200b3095cf580fe1c4af7355e5ba13b19591f5dca"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 195,
+     "score": 0.02988,
+     "bm25_rank": 5,
+     "dense_rank": 9,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "3) Type 3B Excavation a) Restrictions in the RR and SA FLU Designation (1) Lot Size A minimum of 100 acres. (2) Maximum Surface Area The maximum excavated surface area shall be determined by the BCC.",
+     "text_sha256": "9cefaf93305975b13713d7569391003dd041127206a70f3e723cfddf506ec0ff"
+    }
+   ],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Noise provisions explicitly relevant to aviation facilities",
+   "claims": [],
+   "citations": [],
+   "primary_claim_ids": [],
+   "audit_claim_ids": [],
+   "cross_references": {
+    "on_cited_pages": [],
+    "unresolved_on_cited_pages": [],
+    "on_retrieved_pages_not_cited": [
+     {
+      "doc_id": "pbc_article4",
+      "page": 128,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 128,
+      "exact": "\u00a7 77.9",
+      "target": "F.S. \u00a7 77.9",
+      "availability": "external_not_captured",
+      "availability_detail": "statute text is not part of the corpus"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 128,
+      "exact": "14 CFR \u00a7 77.9",
+      "target": "14 CFR 77.9",
+      "availability": "external_not_captured",
+      "availability_detail": "federal regulation text is not part of the corpus"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 135,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 135,
+      "exact": "F.S. \u00a7 125.022(4)",
+      "target": "F.S. \u00a7 125.022(4)",
+      "availability": "external_not_captured",
+      "availability_detail": "statute text is not part of the corpus"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 136,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 136,
+      "exact": "Table 4.B.8.C",
+      "target": "Table 4.B.8.C",
+      "availability": "captured_heading_found",
+      "availability_detail": "heading on page(s) 136"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 193,
+      "exact": "Art. 4.B",
+      "target": "Article 4.B",
+      "availability": "captured_document",
+      "availability_detail": "Article 4 is captured but the specific subsection is not verified"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 193,
+      "exact": "Art. 4.B",
+      "target": "Article 4.B",
+      "availability": "captured_document",
+      "availability_detail": "Article 4 is captured but the specific subsection is not verified"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 193,
+      "exact": "Art. 5.E",
+      "target": "Article 5.E",
+      "availability": "not_captured",
+      "availability_detail": "no captured document covers Article 5"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 193,
+      "exact": "Art. 4.B",
+      "target": "Article 4.B",
+      "availability": "captured_document",
+      "availability_detail": "Article 4 is captured but the specific subsection is not verified"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 193,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 193,
+      "exact": "Table 5.E.4.B",
+      "target": "Table 5.E.4.B",
+      "availability": "not_captured",
+      "availability_detail": "no heading with this number found in captured text"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 193,
+      "exact": "Table 4.B.10.C",
+      "target": "Table 4.B.10.C",
+      "availability": "captured_heading_found",
+      "availability_detail": "heading on page(s) 193, 195"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 195,
+      "exact": "Art. 4.B",
+      "target": "Article 4.B",
+      "availability": "captured_document",
+      "availability_detail": "Article 4 is captured but the specific subsection is not verified"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 195,
+      "exact": "Art. 4.B",
+      "target": "Article 4.B",
+      "availability": "captured_document",
+      "availability_detail": "Article 4 is captured but the specific subsection is not verified"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 195,
+      "exact": "Art. 4.B",
+      "target": "Article 4.B",
+      "availability": "captured_document",
+      "availability_detail": "Article 4 is captured but the specific subsection is not verified"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 195,
+      "exact": "Art. 4.B",
+      "target": "Article 4.B",
+      "availability": "captured_document",
+      "availability_detail": "Article 4 is captured but the specific subsection is not verified"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 195,
+      "exact": "Article 4",
+      "target": "Article 4",
+      "availability": "captured_document",
+      "availability_detail": "document(s) covering Article 4: pbc_article4"
+     },
+     {
+      "doc_id": "pbc_article4",
+      "page": 195,
+      "exact": "Table 4.B.10.C",
+      "target": "Table 4.B.10.C",
+      "availability": "captured_heading_found",
+      "availability_detail": "heading on page(s) 193, 195"
+     }
+    ]
+   },
+   "semantic_entailment": "not_checked",
+   "checks_version": "K-v2",
+   "quote_matcher": "Q-v1",
+   "model_label": "NoEvidence",
+   "model_abstained": false,
+   "notes": [],
+   "review_status": {
+    "status": "Needs review",
+    "reasons": [
+     {
+      "code": "no_evidence_found_coverage_unverified",
+      "detail": "absence is not concluded without human-verified coverage"
+     },
+     {
+      "code": "coverage_not_human_verified",
+      "detail": ""
+     }
+    ],
+    "counts": {
+     "claims": 0,
+     "primary": 0,
+     "structurally_validated": 0,
+     "unsupported": 0,
+     "partial": 0,
+     "dependent_flagged": 0,
+     "citations": 0,
+     "citations_valid": 0,
+     "citations_rejected": 0,
+     "flags_high": 0,
+     "flags_review": 0,
+     "flags_note": 0
+    },
+    "semantic_entailment": "not_checked",
+    "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+   },
+   "llm_error": null,
+   "latency_s": 0.797,
+   "synthetic": false
+  },
+  {
+   "id": "PBC-08",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall",
+     "text_sha256": "2a62628ab1ec94582ce144393ca7cf13f290b7e01241e3d17f96d75f65dbbb64"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.032,
+     "bm25_rank": 3,
+     "dense_rank": 2,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "3. Landing Strip a. Definition A ground facility designed to accommodate landing and take-off operations of aircraft, including facilities or structures, needed for landing strip functions. b. Access",
+     "text_sha256": "d4a7389d1c3346dd21c3c6857e7e6a5a04445a01b06e5999cdc8a833ecaf0fee"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03126,
+     "bm25_rank": 5,
+     "dense_rank": 3,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": true,
+     "snippet": "Section 8 Transportation Uses A. Transportation Use Matrix Table 4.B.8.A \u2013 Transportation Use Matrix Standard Zoning Districts Planned Development Districts (PDDs) Traditional Development Districts (T",
+     "text_sha256": "7ea0f26c9be3f7b86bc7c0ad74ee3e9e53b13f7c4ec3ebcec5dba301ea6838a1"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 128,
+     "score": 0.02951,
+     "bm25_rank": 4,
+     "dense_rank": 12,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "j. Aircraft Hazard To ensure the safety of low-flying aircraft, any application shall demonstrate compliance with 14 CFR \u00a7 77.9 and notification requirements to the Administrator of the FAA. In the e",
+     "text_sha256": "f67744633e3965b005c48cf200b3095cf580fe1c4af7355e5ba13b19591f5dca"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 155,
+     "score": 0.02951,
+     "bm25_rank": 12,
+     "dense_rank": 4,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "c) Adjacent Properties with Bona Fide Agriculture Uses Parcels with an agricultural FLU designation and zoning district, supporting Bona Fide Agriculture, provided that separation distances from occu",
+     "text_sha256": "b767cfb7f16ad5e63dc5e8d7f59b592bf26eaaa44025888716d69bd1639bd7d8"
+    }
+   ],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "References to state or federal aviation approvals",
+   "claims": [],
+   "citations": [],
+   "primary_claim_ids": [],
+   "audit_claim_ids": [],
+   "cross_references": {
+    "on_cited_pages": [],
+    "on_retrieved_pages_not_cited": [],
+    "unresolved_on_cited_pages": []
+   },
+   "semantic_entailment": "not_checked",
+   "checks_version": "K-v2",
+   "quote_matcher": "Q-v1",
+   "model_label": null,
+   "model_abstained": false,
+   "notes": [
+    "LLM call failed (HTTP 402)"
+   ],
+   "review_status": {
+    "status": "Needs review",
+    "reasons": [
+     {
+      "code": "no_usable_model_output",
+      "detail": "output missing, unparseable or not in the C-v0.2 structure"
+     },
+     {
+      "code": "coverage_not_human_verified",
+      "detail": ""
+     }
+    ],
+    "counts": {
+     "claims": 0,
+     "primary": 0,
+     "structurally_validated": 0,
+     "unsupported": 0,
+     "partial": 0,
+     "dependent_flagged": 0,
+     "citations": 0,
+     "citations_valid": 0,
+     "citations_rejected": 0,
+     "flags_high": 0,
+     "flags_review": 0,
+     "flags_note": 0
+    },
+    "semantic_entailment": "not_checked",
+    "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+   },
+   "llm_error": "LLM call failed (HTTP 402)",
+   "latency_s": 0.287,
+   "synthetic": false
+  },
+  {
+   "id": "PBC-09",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03227,
+     "bm25_rank": 1,
+     "dense_rank": 3,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall",
+     "text_sha256": "2a62628ab1ec94582ce144393ca7cf13f290b7e01241e3d17f96d75f65dbbb64"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.03202,
+     "bm25_rank": 4,
+     "dense_rank": 1,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": true,
+     "snippet": "Section 8 Transportation Uses A. Transportation Use Matrix Table 4.B.8.A \u2013 Transportation Use Matrix Standard Zoning Districts Planned Development Districts (PDDs) Traditional Development Districts (T",
+     "text_sha256": "7ea0f26c9be3f7b86bc7c0ad74ee3e9e53b13f7c4ec3ebcec5dba301ea6838a1"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 136,
+     "score": 0.032,
+     "bm25_rank": 3,
+     "dense_rank": 2,
+     "cited": false,
+     "evidence_type": "related-term",
+     "needs_original_pdf_check": false,
+     "snippet": "3. Landing Strip a. Definition A ground facility designed to accommodate landing and take-off operations of aircraft, including facilities or structures, needed for landing strip functions. b. Access",
+     "text_sha256": "d4a7389d1c3346dd21c3c6857e7e6a5a04445a01b06e5999cdc8a833ecaf0fee"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 161,
+     "score": 0.03009,
+     "bm25_rank": 5,
+     "dense_rank": 8,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "c. Setbacks If it is determined that the proposed tower cannot meet setback requirements due to increases in tower height to accommodate the collocation of at least one additional service provider, m",
+     "text_sha256": "73850f0cc6230e5538a32912b9022a883b8f0605a75bbb266d78127fdb5a8628"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 59,
+     "score": 0.02858,
+     "bm25_rank": 9,
+     "dense_rank": 11,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "31. Restaurant, Type 1 a. Definition An establishment equipped to sell food and beverages in one of the following methods: drive- through sales to patrons in automobiles for take-out who place orders",
+     "text_sha256": "da3ff42c9c60b9d8d6ed46669d9d19050f9ffc591b83e737bf8e3e415fa5436e"
+    }
+   ],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Dimensional, setback, or location requirements",
+   "claims": [],
+   "citations": [],
+   "primary_claim_ids": [],
+   "audit_claim_ids": [],
+   "cross_references": {
+    "on_cited_pages": [],
+    "on_retrieved_pages_not_cited": [],
+    "unresolved_on_cited_pages": []
+   },
+   "semantic_entailment": "not_checked",
+   "checks_version": "K-v2",
+   "quote_matcher": "Q-v1",
+   "model_label": null,
+   "model_abstained": false,
+   "notes": [
+    "budget: HTTP request cap reached (12/12, retries included)"
+   ],
+   "review_status": {
+    "status": "Needs review",
+    "reasons": [
+     {
+      "code": "no_usable_model_output",
+      "detail": "output missing, unparseable or not in the C-v0.2 structure"
+     },
+     {
+      "code": "coverage_not_human_verified",
+      "detail": ""
+     }
+    ],
+    "counts": {
+     "claims": 0,
+     "primary": 0,
+     "structurally_validated": 0,
+     "unsupported": 0,
+     "partial": 0,
+     "dependent_flagged": 0,
+     "citations": 0,
+     "citations_valid": 0,
+     "citations_rejected": 0,
+     "flags_high": 0,
+     "flags_review": 0,
+     "flags_note": 0
+    },
+    "semantic_entailment": "not_checked",
+    "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+   },
+   "llm_error": "budget: HTTP request cap reached (12/12, retries included)",
+   "latency_s": 0.0,
+   "synthetic": false
+  },
+  {
+   "id": "PBC-10",
+   "jurisdiction": "Palm Beach",
+   "hits": [
+    {
+     "doc_id": "pbc_article4",
+     "page": 135,
+     "score": 0.03279,
+     "bm25_rank": 1,
+     "dense_rank": 1,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Transportation Standards for Aviation-Related Uses All Airports, Heliports, Landing Strips, and Seaplane Facilities not owned and operated by the State of Florida, PBC, or a Hospital shall",
+     "text_sha256": "2a62628ab1ec94582ce144393ca7cf13f290b7e01241e3d17f96d75f65dbbb64"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 133,
+     "score": 0.032,
+     "bm25_rank": 3,
+     "dense_rank": 2,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": true,
+     "snippet": "Section 8 Transportation Uses A. Transportation Use Matrix Table 4.B.8.A \u2013 Transportation Use Matrix Standard Zoning Districts Planned Development Districts (PDDs) Traditional Development Districts (T",
+     "text_sha256": "7ea0f26c9be3f7b86bc7c0ad74ee3e9e53b13f7c4ec3ebcec5dba301ea6838a1"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 1,
+     "score": 0.03054,
+     "bm25_rank": 6,
+     "dense_rank": 5,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "ARTICLE 4 USE REGULATIONS Page CHAPTER A USER GUIDE AND GENERAL PROVISIONS ................................................................................ 9 Section 1 Overview ......................",
+     "text_sha256": "80bd3c384d599a4b4c98af05c4f2cb0f6753aa1aa995c46638b1c4ebbd656ce8"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 141,
+     "score": 0.02804,
+     "bm25_rank": 8,
+     "dense_rank": 15,
+     "cited": false,
+     "evidence_type": "no spec term (retrieved only)",
+     "needs_original_pdf_check": false,
+     "snippet": "B. General Standards Commercial Communication Towers include provisions for any tower, pole, or structure that supports a device whose principal use is to facilitate transmissions for AM/FM radio, te",
+     "text_sha256": "e63544c9fe79ac749ca9a15e0ce3368fa6b14cdeef8126aa973160fbf77b56bc"
+    },
+    {
+     "doc_id": "pbc_article4",
+     "page": 5,
+     "score": 0.02677,
+     "bm25_rank": 2,
+     "dense_rank": 34,
+     "cited": false,
+     "evidence_type": "exact-term",
+     "needs_original_pdf_check": false,
+     "snippet": "5. Electric Transmission Substation ................................................................................................... 122 6. Landfill or Incinerator ................................",
+     "text_sha256": "a1bed6e1fdd0ce31f83b77d79710c1058b132fb78c7849cd57d313ce8c6e2745"
+    }
+   ],
+   "label": "Needs review",
+   "coverage_verified": false,
+   "question": "Cross-references requiring another code section",
+   "claims": [],
+   "citations": [],
+   "primary_claim_ids": [],
+   "audit_claim_ids": [],
+   "cross_references": {
+    "on_cited_pages": [],
+    "on_retrieved_pages_not_cited": [],
+    "unresolved_on_cited_pages": []
+   },
+   "semantic_entailment": "not_checked",
+   "checks_version": "K-v2",
+   "quote_matcher": "Q-v1",
+   "model_label": null,
+   "model_abstained": false,
+   "notes": [
+    "not sent: HTTP request cap reached (12/12, retries included)"
+   ],
+   "review_status": {
+    "status": "Needs review",
+    "reasons": [
+     {
+      "code": "no_usable_model_output",
+      "detail": "output missing, unparseable or not in the C-v0.2 structure"
+     },
+     {
+      "code": "coverage_not_human_verified",
+      "detail": ""
+     }
+    ],
+    "counts": {
+     "claims": 0,
+     "primary": 0,
+     "structurally_validated": 0,
+     "unsupported": 0,
+     "partial": 0,
+     "dependent_flagged": 0,
+     "citations": 0,
+     "citations_valid": 0,
+     "citations_rejected": 0,
+     "flags_high": 0,
+     "flags_review": 0,
+     "flags_note": 0
+    },
+    "semantic_entailment": "not_checked",
+    "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+   },
+   "llm_error": "not sent: HTTP request cap reached (12/12, retries included)",
+   "latency_s": 0.0,
+   "synthetic": false
+  }
+ ]
+}

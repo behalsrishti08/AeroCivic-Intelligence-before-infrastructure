@@ -1,0 +1,3255 @@
+{
+ "fcfs|default": [
+  {
+   "design": [
+    6,
+    4,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 48.0,
+   "pass_rate_feasible": 0.0,
+   "worst_delay": 217.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 49.0,
+   "pass_rate_feasible": 0.2655,
+   "worst_delay": 152.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 50.0,
+   "pass_rate_feasible": 0.5,
+   "worst_delay": 132.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 51.0,
+   "pass_rate_feasible": 0.5241,
+   "worst_delay": 120.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 52.0,
+   "pass_rate_feasible": 0.6,
+   "worst_delay": 122.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 53.0,
+   "pass_rate_feasible": 0.6655,
+   "worst_delay": 111.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 65.0,
+   "pass_rate_feasible": 0.4697,
+   "worst_delay": 99.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 66.0,
+   "pass_rate_feasible": 0.7182,
+   "worst_delay": 97.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 67.0,
+   "pass_rate_feasible": 0.7758,
+   "worst_delay": 92.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 68.0,
+   "pass_rate_feasible": 0.8545,
+   "worst_delay": 97.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 69.0,
+   "pass_rate_feasible": 0.9273,
+   "worst_delay": 87.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 70.0,
+   "pass_rate_feasible": 0.9303,
+   "worst_delay": 87.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 73.0,
+   "pass_rate_feasible": 0.7971,
+   "worst_delay": 82.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 74.0,
+   "pass_rate_feasible": 0.8928,
+   "worst_delay": 73.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 75.0,
+   "pass_rate_feasible": 0.9797,
+   "worst_delay": 73.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 88.0,
+   "pass_rate_feasible": 0.8785,
+   "worst_delay": 69.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 89.0,
+   "pass_rate_feasible": 0.9492,
+   "worst_delay": 69.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 90.0,
+   "pass_rate_feasible": 0.952,
+   "worst_delay": 69.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 94.0,
+   "pass_rate_feasible": 0.9222,
+   "worst_delay": 52.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 95.0,
+   "pass_rate_feasible": 0.9972,
+   "worst_delay": 47.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 109.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 42.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 115.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 37.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 116.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 36.0
+  },
+  {
+   "design": [
+    10,
+    10,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 117.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 25.0
+  },
+  {
+   "design": [
+    10,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 118.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 16.0
+  }
+ ],
+ "fcfs|grid_heavy": [
+  {
+   "design": [
+    6,
+    4,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 88.0,
+   "pass_rate_feasible": 0.0,
+   "worst_delay": 217.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 89.0,
+   "pass_rate_feasible": 0.2655,
+   "worst_delay": 152.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 90.0,
+   "pass_rate_feasible": 0.5,
+   "worst_delay": 132.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 91.0,
+   "pass_rate_feasible": 0.5241,
+   "worst_delay": 120.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 92.0,
+   "pass_rate_feasible": 0.6,
+   "worst_delay": 122.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 93.0,
+   "pass_rate_feasible": 0.6655,
+   "worst_delay": 111.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 105.0,
+   "pass_rate_feasible": 0.4697,
+   "worst_delay": 99.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 106.0,
+   "pass_rate_feasible": 0.7182,
+   "worst_delay": 97.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 107.0,
+   "pass_rate_feasible": 0.7758,
+   "worst_delay": 92.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 108.0,
+   "pass_rate_feasible": 0.8545,
+   "worst_delay": 97.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 109.0,
+   "pass_rate_feasible": 0.9273,
+   "worst_delay": 87.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 110.0,
+   "pass_rate_feasible": 0.9303,
+   "worst_delay": 87.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 113.0,
+   "pass_rate_feasible": 0.7971,
+   "worst_delay": 82.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 114.0,
+   "pass_rate_feasible": 0.8928,
+   "worst_delay": 73.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 115.0,
+   "pass_rate_feasible": 0.9797,
+   "worst_delay": 73.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 148.0,
+   "pass_rate_feasible": 0.8785,
+   "worst_delay": 69.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 149.0,
+   "pass_rate_feasible": 0.9492,
+   "worst_delay": 69.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 150.0,
+   "pass_rate_feasible": 0.952,
+   "worst_delay": 69.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 154.0,
+   "pass_rate_feasible": 0.9222,
+   "worst_delay": 52.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 155.0,
+   "pass_rate_feasible": 0.9972,
+   "worst_delay": 47.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 189.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 42.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 195.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 37.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 196.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 36.0
+  },
+  {
+   "design": [
+    10,
+    10,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 197.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 25.0
+  },
+  {
+   "design": [
+    10,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 198.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 16.0
+  }
+ ],
+ "fcfs|pad_heavy": [
+  {
+   "design": [
+    6,
+    4,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 58.0,
+   "pass_rate_feasible": 0.0,
+   "worst_delay": 217.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 64.0,
+   "pass_rate_feasible": 0.2655,
+   "worst_delay": 152.0
+  },
+  {
+   "design": [
+    8,
+    6,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 66.0,
+   "pass_rate_feasible": 0.2862,
+   "worst_delay": 152.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 70.0,
+   "pass_rate_feasible": 0.5,
+   "worst_delay": 132.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 72.0,
+   "pass_rate_feasible": 0.6,
+   "worst_delay": 122.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 76.0,
+   "pass_rate_feasible": 0.5241,
+   "worst_delay": 120.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 78.0,
+   "pass_rate_feasible": 0.6655,
+   "worst_delay": 111.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 80.0,
+   "pass_rate_feasible": 0.4697,
+   "worst_delay": 99.0
+  },
+  {
+   "design": [
+    8,
+    6,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 82.0,
+   "pass_rate_feasible": 0.5333,
+   "worst_delay": 99.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 86.0,
+   "pass_rate_feasible": 0.7182,
+   "worst_delay": 97.0
+  },
+  {
+   "design": [
+    8,
+    6,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 88.0,
+   "pass_rate_feasible": 0.5623,
+   "worst_delay": 87.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 88.0,
+   "pass_rate_feasible": 0.8545,
+   "worst_delay": 97.0
+  },
+  {
+   "design": [
+    10,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 90.0,
+   "pass_rate_feasible": 0.8697,
+   "worst_delay": 97.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 92.0,
+   "pass_rate_feasible": 0.7391,
+   "worst_delay": 87.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 92.0,
+   "pass_rate_feasible": 0.7758,
+   "worst_delay": 92.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 94.0,
+   "pass_rate_feasible": 0.8928,
+   "worst_delay": 73.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 94.0,
+   "pass_rate_feasible": 0.9273,
+   "worst_delay": 87.0
+  },
+  {
+   "design": [
+    10,
+    8,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 96.0,
+   "pass_rate_feasible": 0.9072,
+   "worst_delay": 73.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 100.0,
+   "pass_rate_feasible": 0.9797,
+   "worst_delay": 73.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 108.0,
+   "pass_rate_feasible": 0.8785,
+   "worst_delay": 69.0
+  },
+  {
+   "design": [
+    10,
+    8,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 110.0,
+   "pass_rate_feasible": 0.8955,
+   "worst_delay": 69.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 114.0,
+   "pass_rate_feasible": 0.9222,
+   "worst_delay": 52.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 114.0,
+   "pass_rate_feasible": 0.9492,
+   "worst_delay": 69.0
+  },
+  {
+   "design": [
+    10,
+    8,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 116.0,
+   "pass_rate_feasible": 0.9417,
+   "worst_delay": 47.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 120.0,
+   "pass_rate_feasible": 0.9972,
+   "worst_delay": 47.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 134.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 42.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 140.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 37.0
+  },
+  {
+   "design": [
+    10,
+    10,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 142.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 25.0
+  },
+  {
+   "design": [
+    10,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 148.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 16.0
+  }
+ ],
+ "least_laxity|default": [
+  {
+   "design": [
+    6,
+    4,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 48.0,
+   "pass_rate_feasible": 0.0,
+   "worst_delay": 222.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 49.0,
+   "pass_rate_feasible": 0.3172,
+   "worst_delay": 157.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 50.0,
+   "pass_rate_feasible": 0.631,
+   "worst_delay": 128.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 51.0,
+   "pass_rate_feasible": 0.6621,
+   "worst_delay": 117.0
+  },
+  {
+   "design": [
+    6,
+    12,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 52.0,
+   "pass_rate_feasible": 0.6655,
+   "worst_delay": 115.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 52.0,
+   "pass_rate_feasible": 0.7172,
+   "worst_delay": 124.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 53.0,
+   "pass_rate_feasible": 0.7759,
+   "worst_delay": 107.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 54.0,
+   "pass_rate_feasible": 0.7793,
+   "worst_delay": 101.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 66.0,
+   "pass_rate_feasible": 0.7636,
+   "worst_delay": 87.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 67.0,
+   "pass_rate_feasible": 0.8303,
+   "worst_delay": 84.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 68.0,
+   "pass_rate_feasible": 0.8939,
+   "worst_delay": 83.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 69.0,
+   "pass_rate_feasible": 0.9515,
+   "worst_delay": 77.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 70.0,
+   "pass_rate_feasible": 0.9576,
+   "worst_delay": 77.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 73.0,
+   "pass_rate_feasible": 0.8232,
+   "worst_delay": 74.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 74.0,
+   "pass_rate_feasible": 0.9101,
+   "worst_delay": 72.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 75.0,
+   "pass_rate_feasible": 0.9826,
+   "worst_delay": 64.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 88.0,
+   "pass_rate_feasible": 0.9011,
+   "worst_delay": 62.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 89.0,
+   "pass_rate_feasible": 0.952,
+   "worst_delay": 60.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 94.0,
+   "pass_rate_feasible": 0.9417,
+   "worst_delay": 57.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 95.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 43.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 109.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 34.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 115.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 32.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 116.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 31.0
+  },
+  {
+   "design": [
+    10,
+    10,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 117.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 25.0
+  },
+  {
+   "design": [
+    10,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 118.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 16.0
+  }
+ ],
+ "least_laxity|grid_heavy": [
+  {
+   "design": [
+    6,
+    4,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 88.0,
+   "pass_rate_feasible": 0.0,
+   "worst_delay": 222.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 89.0,
+   "pass_rate_feasible": 0.3172,
+   "worst_delay": 157.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 90.0,
+   "pass_rate_feasible": 0.631,
+   "worst_delay": 128.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 91.0,
+   "pass_rate_feasible": 0.6621,
+   "worst_delay": 117.0
+  },
+  {
+   "design": [
+    6,
+    12,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 92.0,
+   "pass_rate_feasible": 0.6655,
+   "worst_delay": 115.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 92.0,
+   "pass_rate_feasible": 0.7172,
+   "worst_delay": 124.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 93.0,
+   "pass_rate_feasible": 0.7759,
+   "worst_delay": 107.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 94.0,
+   "pass_rate_feasible": 0.7793,
+   "worst_delay": 101.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 106.0,
+   "pass_rate_feasible": 0.7636,
+   "worst_delay": 87.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 107.0,
+   "pass_rate_feasible": 0.8303,
+   "worst_delay": 84.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 108.0,
+   "pass_rate_feasible": 0.8939,
+   "worst_delay": 83.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 109.0,
+   "pass_rate_feasible": 0.9515,
+   "worst_delay": 77.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 110.0,
+   "pass_rate_feasible": 0.9576,
+   "worst_delay": 77.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 113.0,
+   "pass_rate_feasible": 0.8232,
+   "worst_delay": 74.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 114.0,
+   "pass_rate_feasible": 0.9101,
+   "worst_delay": 72.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 115.0,
+   "pass_rate_feasible": 0.9826,
+   "worst_delay": 64.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 148.0,
+   "pass_rate_feasible": 0.9011,
+   "worst_delay": 62.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 149.0,
+   "pass_rate_feasible": 0.952,
+   "worst_delay": 60.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 154.0,
+   "pass_rate_feasible": 0.9417,
+   "worst_delay": 57.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 155.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 43.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 189.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 34.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 195.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 32.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 196.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 31.0
+  },
+  {
+   "design": [
+    10,
+    10,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 197.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 25.0
+  },
+  {
+   "design": [
+    10,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 198.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 16.0
+  }
+ ],
+ "least_laxity|pad_heavy": [
+  {
+   "design": [
+    6,
+    4,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 58.0,
+   "pass_rate_feasible": 0.0,
+   "worst_delay": 222.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 64.0,
+   "pass_rate_feasible": 0.3172,
+   "worst_delay": 157.0
+  },
+  {
+   "design": [
+    8,
+    6,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 66.0,
+   "pass_rate_feasible": 0.3379,
+   "worst_delay": 157.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 70.0,
+   "pass_rate_feasible": 0.631,
+   "worst_delay": 128.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 72.0,
+   "pass_rate_feasible": 0.7172,
+   "worst_delay": 124.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 76.0,
+   "pass_rate_feasible": 0.6621,
+   "worst_delay": 117.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 78.0,
+   "pass_rate_feasible": 0.7759,
+   "worst_delay": 107.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 84.0,
+   "pass_rate_feasible": 0.7793,
+   "worst_delay": 101.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 86.0,
+   "pass_rate_feasible": 0.7636,
+   "worst_delay": 87.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 88.0,
+   "pass_rate_feasible": 0.8939,
+   "worst_delay": 83.0
+  },
+  {
+   "design": [
+    10,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 90.0,
+   "pass_rate_feasible": 0.903,
+   "worst_delay": 83.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 92.0,
+   "pass_rate_feasible": 0.7594,
+   "worst_delay": 82.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 94.0,
+   "pass_rate_feasible": 0.9101,
+   "worst_delay": 72.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 94.0,
+   "pass_rate_feasible": 0.9515,
+   "worst_delay": 77.0
+  },
+  {
+   "design": [
+    10,
+    8,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 96.0,
+   "pass_rate_feasible": 0.9188,
+   "worst_delay": 72.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 100.0,
+   "pass_rate_feasible": 0.9826,
+   "worst_delay": 64.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 108.0,
+   "pass_rate_feasible": 0.9011,
+   "worst_delay": 62.0
+  },
+  {
+   "design": [
+    10,
+    8,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 110.0,
+   "pass_rate_feasible": 0.9096,
+   "worst_delay": 62.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 114.0,
+   "pass_rate_feasible": 0.9417,
+   "worst_delay": 57.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 114.0,
+   "pass_rate_feasible": 0.952,
+   "worst_delay": 60.0
+  },
+  {
+   "design": [
+    10,
+    8,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 116.0,
+   "pass_rate_feasible": 0.9556,
+   "worst_delay": 47.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 120.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 43.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 134.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 34.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 140.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 32.0
+  },
+  {
+   "design": [
+    10,
+    10,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 142.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 25.0
+  },
+  {
+   "design": [
+    10,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 148.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 16.0
+  }
+ ],
+ "joint_ll_edf|default": [
+  {
+   "design": [
+    6,
+    4,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 48.0,
+   "pass_rate_feasible": 0.0,
+   "worst_delay": 224.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 49.0,
+   "pass_rate_feasible": 0.2621,
+   "worst_delay": 168.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 50.0,
+   "pass_rate_feasible": 0.5931,
+   "worst_delay": 134.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 51.0,
+   "pass_rate_feasible": 0.6586,
+   "worst_delay": 124.0
+  },
+  {
+   "design": [
+    6,
+    12,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 52.0,
+   "pass_rate_feasible": 0.6655,
+   "worst_delay": 115.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 52.0,
+   "pass_rate_feasible": 0.6966,
+   "worst_delay": 129.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 53.0,
+   "pass_rate_feasible": 0.769,
+   "worst_delay": 114.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 54.0,
+   "pass_rate_feasible": 0.7793,
+   "worst_delay": 101.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 66.0,
+   "pass_rate_feasible": 0.7485,
+   "worst_delay": 94.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 67.0,
+   "pass_rate_feasible": 0.8152,
+   "worst_delay": 84.0
+  },
+  {
+   "design": [
+    6,
+    12,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 68.0,
+   "pass_rate_feasible": 0.8364,
+   "worst_delay": 84.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 68.0,
+   "pass_rate_feasible": 0.8879,
+   "worst_delay": 89.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 69.0,
+   "pass_rate_feasible": 0.9455,
+   "worst_delay": 79.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 70.0,
+   "pass_rate_feasible": 0.9576,
+   "worst_delay": 77.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 73.0,
+   "pass_rate_feasible": 0.8087,
+   "worst_delay": 74.0
+  },
+  {
+   "design": [
+    6,
+    12,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 74.0,
+   "pass_rate_feasible": 0.829,
+   "worst_delay": 74.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 75.0,
+   "pass_rate_feasible": 0.9768,
+   "worst_delay": 64.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 76.0,
+   "pass_rate_feasible": 0.9826,
+   "worst_delay": 64.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 89.0,
+   "pass_rate_feasible": 0.9548,
+   "worst_delay": 60.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 94.0,
+   "pass_rate_feasible": 0.9444,
+   "worst_delay": 59.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 95.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 43.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 109.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 38.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 110.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 34.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 116.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 31.0
+  },
+  {
+   "design": [
+    10,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 118.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 19.0
+  }
+ ],
+ "joint_ll_edf|grid_heavy": [
+  {
+   "design": [
+    6,
+    4,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 88.0,
+   "pass_rate_feasible": 0.0,
+   "worst_delay": 224.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 89.0,
+   "pass_rate_feasible": 0.2621,
+   "worst_delay": 168.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 90.0,
+   "pass_rate_feasible": 0.5931,
+   "worst_delay": 134.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 91.0,
+   "pass_rate_feasible": 0.6586,
+   "worst_delay": 124.0
+  },
+  {
+   "design": [
+    6,
+    12,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 92.0,
+   "pass_rate_feasible": 0.6655,
+   "worst_delay": 115.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 92.0,
+   "pass_rate_feasible": 0.6966,
+   "worst_delay": 129.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 93.0,
+   "pass_rate_feasible": 0.769,
+   "worst_delay": 114.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 94.0,
+   "pass_rate_feasible": 0.7793,
+   "worst_delay": 101.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 106.0,
+   "pass_rate_feasible": 0.7485,
+   "worst_delay": 94.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 107.0,
+   "pass_rate_feasible": 0.8152,
+   "worst_delay": 84.0
+  },
+  {
+   "design": [
+    6,
+    12,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 108.0,
+   "pass_rate_feasible": 0.8364,
+   "worst_delay": 84.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 108.0,
+   "pass_rate_feasible": 0.8879,
+   "worst_delay": 89.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 109.0,
+   "pass_rate_feasible": 0.9455,
+   "worst_delay": 79.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 110.0,
+   "pass_rate_feasible": 0.9576,
+   "worst_delay": 77.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 113.0,
+   "pass_rate_feasible": 0.8087,
+   "worst_delay": 74.0
+  },
+  {
+   "design": [
+    6,
+    12,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 114.0,
+   "pass_rate_feasible": 0.829,
+   "worst_delay": 74.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 115.0,
+   "pass_rate_feasible": 0.9768,
+   "worst_delay": 64.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 116.0,
+   "pass_rate_feasible": 0.9826,
+   "worst_delay": 64.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 149.0,
+   "pass_rate_feasible": 0.9548,
+   "worst_delay": 60.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 154.0,
+   "pass_rate_feasible": 0.9444,
+   "worst_delay": 59.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 155.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 43.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 189.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 38.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 190.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 34.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 196.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 31.0
+  },
+  {
+   "design": [
+    10,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 198.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 19.0
+  }
+ ],
+ "joint_ll_edf|pad_heavy": [
+  {
+   "design": [
+    6,
+    4,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 58.0,
+   "pass_rate_feasible": 0.0,
+   "worst_delay": 224.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 64.0,
+   "pass_rate_feasible": 0.2621,
+   "worst_delay": 168.0
+  },
+  {
+   "design": [
+    8,
+    6,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 66.0,
+   "pass_rate_feasible": 0.2862,
+   "worst_delay": 168.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 70.0,
+   "pass_rate_feasible": 0.5931,
+   "worst_delay": 134.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 72.0,
+   "pass_rate_feasible": 0.6966,
+   "worst_delay": 129.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 76.0,
+   "pass_rate_feasible": 0.6586,
+   "worst_delay": 124.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 78.0,
+   "pass_rate_feasible": 0.769,
+   "worst_delay": 114.0
+  },
+  {
+   "design": [
+    6,
+    6,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 80.0,
+   "pass_rate_feasible": 0.4515,
+   "worst_delay": 113.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     0.0,
+     0.0
+    ]
+   ],
+   "cost": 84.0,
+   "pass_rate_feasible": 0.7793,
+   "worst_delay": 101.0
+  },
+  {
+   "design": [
+    6,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 86.0,
+   "pass_rate_feasible": 0.7485,
+   "worst_delay": 94.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 88.0,
+   "pass_rate_feasible": 0.8879,
+   "worst_delay": 89.0
+  },
+  {
+   "design": [
+    10,
+    8,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 90.0,
+   "pass_rate_feasible": 0.897,
+   "worst_delay": 89.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 92.0,
+   "pass_rate_feasible": 0.8152,
+   "worst_delay": 84.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 94.0,
+   "pass_rate_feasible": 0.9455,
+   "worst_delay": 79.0
+  },
+  {
+   "design": [
+    6,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 98.0,
+   "pass_rate_feasible": 0.8087,
+   "worst_delay": 74.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 100.0,
+   "pass_rate_feasible": 0.9768,
+   "worst_delay": 64.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    4.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 106.0,
+   "pass_rate_feasible": 0.9826,
+   "worst_delay": 64.0
+  },
+  {
+   "design": [
+    8,
+    8,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 114.0,
+   "pass_rate_feasible": 0.9444,
+   "worst_delay": 59.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 114.0,
+   "pass_rate_feasible": 0.9548,
+   "worst_delay": 60.0
+  },
+  {
+   "design": [
+    10,
+    8,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 116.0,
+   "pass_rate_feasible": 0.9583,
+   "worst_delay": 54.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    6.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 120.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 43.0
+  },
+  {
+   "design": [
+    8,
+    10,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 134.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 38.0
+  },
+  {
+   "design": [
+    10,
+    10,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 136.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 36.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    8.0,
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "cost": 140.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 34.0
+  },
+  {
+   "design": [
+    8,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 146.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 31.0
+  },
+  {
+   "design": [
+    10,
+    12,
+    8.0,
+    [
+     3.0,
+     2.0
+    ]
+   ],
+   "cost": 148.0,
+   "pass_rate_feasible": 1.0,
+   "worst_delay": 19.0
+  }
+ ],
+ "_note": "HYPOTHETICAL cost units; selection of the 'knee' is a stakeholder choice, not computed. Front computed on training conditions only."
+}

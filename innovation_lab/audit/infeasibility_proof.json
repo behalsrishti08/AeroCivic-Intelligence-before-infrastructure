@@ -1,0 +1,148 @@
+{
+ "note": "Independent verification of the Round 6 \"250 kWh shortfall\" infeasibility result.",
+ "rows": [
+  {
+   "seed": 0,
+   "required_kwh": 6000.0,
+   "closed_form_bound_kwh": 5525.0,
+   "lp_max_kwh": 5525.0,
+   "round6_maxflow_kwh": 5750.0,
+   "detail": {
+    "grid_part_kwh": 3525.0,
+    "battery_room_kwh": 3983.3,
+    "pool_kwh": 2000.0
+   },
+   "lp_status": 0
+  },
+  {
+   "seed": 1,
+   "required_kwh": 6000.0,
+   "closed_form_bound_kwh": 5541.7,
+   "lp_max_kwh": 5541.7,
+   "round6_maxflow_kwh": 5791.7,
+   "detail": {
+    "grid_part_kwh": 3541.7,
+    "battery_room_kwh": 4000.0,
+    "pool_kwh": 2000.0
+   },
+   "lp_status": 0
+  },
+  {
+   "seed": 2,
+   "required_kwh": 6000.0,
+   "closed_form_bound_kwh": 5600.0,
+   "lp_max_kwh": 5600.0,
+   "round6_maxflow_kwh": 5791.7,
+   "detail": {
+    "grid_part_kwh": 3600.0,
+    "battery_room_kwh": 3983.3,
+    "pool_kwh": 2000.0
+   },
+   "lp_status": 0
+  },
+  {
+   "seed": 3,
+   "required_kwh": 6000.0,
+   "closed_form_bound_kwh": 5466.7,
+   "lp_max_kwh": 5466.7,
+   "round6_maxflow_kwh": 5666.7,
+   "detail": {
+    "grid_part_kwh": 3466.7,
+    "battery_room_kwh": 3983.3,
+    "pool_kwh": 2000.0
+   },
+   "lp_status": 0
+  },
+  {
+   "seed": 4,
+   "required_kwh": 6000.0,
+   "closed_form_bound_kwh": 5391.7,
+   "lp_max_kwh": 5391.7,
+   "round6_maxflow_kwh": 5583.3,
+   "detail": {
+    "grid_part_kwh": 3391.7,
+    "battery_room_kwh": 3941.7,
+    "pool_kwh": 2000.0
+   },
+   "lp_status": 0
+  },
+  {
+   "seed": 5,
+   "required_kwh": 6000.0,
+   "closed_form_bound_kwh": 5200.0,
+   "lp_max_kwh": 5200.0,
+   "round6_maxflow_kwh": 5416.7,
+   "detail": {
+    "grid_part_kwh": 3200.0,
+    "battery_room_kwh": 3975.0,
+    "pool_kwh": 2000.0
+   },
+   "lp_status": 0
+  },
+  {
+   "seed": 6,
+   "required_kwh": 6000.0,
+   "closed_form_bound_kwh": 5583.3,
+   "lp_max_kwh": 5583.3,
+   "round6_maxflow_kwh": 5750.0,
+   "detail": {
+    "grid_part_kwh": 3583.3,
+    "battery_room_kwh": 3983.3,
+    "pool_kwh": 2000.0
+   },
+   "lp_status": 0
+  },
+  {
+   "seed": 7,
+   "required_kwh": 6000.0,
+   "closed_form_bound_kwh": 5550.0,
+   "lp_max_kwh": 5550.0,
+   "round6_maxflow_kwh": 5708.3,
+   "detail": {
+    "grid_part_kwh": 3550.0,
+    "battery_room_kwh": 3900.0,
+    "pool_kwh": 2000.0
+   },
+   "lp_status": 0
+  },
+  {
+   "seed": 8,
+   "required_kwh": 6000.0,
+   "closed_form_bound_kwh": 5525.0,
+   "lp_max_kwh": 5525.0,
+   "round6_maxflow_kwh": 5750.0,
+   "detail": {
+    "grid_part_kwh": 3525.0,
+    "battery_room_kwh": 3975.0,
+    "pool_kwh": 2000.0
+   },
+   "lp_status": 0
+  },
+  {
+   "seed": 9,
+   "required_kwh": 6000.0,
+   "closed_form_bound_kwh": 5541.7,
+   "lp_max_kwh": 5541.7,
+   "round6_maxflow_kwh": 5791.7,
+   "detail": {
+    "grid_part_kwh": 3541.7,
+    "battery_room_kwh": 4000.0,
+    "pool_kwh": 2000.0
+   },
+   "lp_status": 0
+  }
+ ],
+ "delay_limit_sweep_seed0": {
+  "45": 5525.0,
+  "50": 5775.0,
+  "55": 6000.0,
+  "60": 6000.0,
+  "75": 6000.0
+ },
+ "storage_sweep_seed0_strict45": {
+  "2.0": 5525.0,
+  "2.25": 5775.0,
+  "2.5": 6000.0,
+  "3.0": 6000.0
+ }
+}

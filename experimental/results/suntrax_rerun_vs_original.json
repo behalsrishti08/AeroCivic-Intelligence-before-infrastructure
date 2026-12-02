@@ -1,0 +1,46 @@
+{
+ "kind": "suntrax_rerun_offline",
+ "scenario": "Polk County, SunTrax point, pads 1 -> 4",
+ "original": {
+  "issues": 4,
+  "local_pages_captured": 0,
+  "official_sources_captured": 0,
+  "official_sources_identified_only": 7,
+  "issues_flagged_sources_not_read": 8,
+  "excerpts": 0,
+  "page_citations": 0,
+  "actions": 11,
+  "conflicts": 1,
+  "provenance_section": false
+ },
+ "rerun": {
+  "issues": 4,
+  "official_sources_captured": 2,
+  "local_pages_captured": 0,
+  "excerpts": 3,
+  "excerpt_scopes": [
+   "federal/state guidance (not local code)"
+  ],
+  "excerpt_pages": [
+   [
+    "faa_eb105a",
+    14
+   ],
+   [
+    "fdot_landuse_guidebook",
+    9
+   ],
+   [
+    "fdot_business_plan",
+    8
+   ]
+  ],
+  "issues_flagged_sources_not_read": 4,
+  "issues_flagged_no_local_code": 4,
+  "conflicts": 1,
+  "provenance_section": true,
+  "obstacle_records_within_3km": 5,
+  "obstacle_vintage": "CURRENCY DATE = 09/27/26"
+ },
+ "reading": "Federal/state guidance pages are now read and excerpted with PDF page numbers; LOCAL CODE coverage is unchanged (Polk County has no captured pages), so no local-code finding can be made. Excerpts are retrieved text, not compliance findings."
+}

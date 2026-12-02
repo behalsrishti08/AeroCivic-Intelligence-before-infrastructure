@@ -1,0 +1,265 @@
+{
+ "id": "nasa-to-planning-map",
+ "status": "research considerations, not regulations; mapping is author-asserted and needs review",
+ "source_sha256": "9f454768997f8ee26ed85cd44bef81c17d5160e661402d127c03b07597fa71c0",
+ "mapping": [
+  {
+   "figure": 1,
+   "category": "Federal Regulatory",
+   "n_items_ocr": 28,
+   "maps_to_issue_ids": [
+    "landing-area-notice",
+    "airspace-notice",
+    "noise-environment"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "airport-integration",
+    "approval-ordering",
+    "faa-airspace-notice",
+    "federal-environmental-review",
+    "law-currency"
+   ]
+  },
+  {
+   "figure": 2,
+   "category": "State, Tribal & Local Regulatory",
+   "n_items_ocr": 24,
+   "maps_to_issue_ids": [
+    "land-use",
+    "state-site-approval"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "approval-ordering",
+    "fdot-site-approval",
+    "law-currency",
+    "local-building-permits",
+    "zoning-land-use"
+   ]
+  },
+  {
+   "figure": 3,
+   "category": "Physical - Fixed",
+   "n_items_ocr": 12,
+   "maps_to_issue_ids": [
+    "design-criteria"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "battery-fire-response",
+    "charging-standards-permits",
+    "design-criteria",
+    "downwash-ground-risk",
+    "onsite-storage",
+    "site-hazard-analysis"
+   ]
+  },
+  {
+   "figure": 4,
+   "category": "Physical - Mobile and Temporary",
+   "n_items_ocr": 10,
+   "maps_to_issue_ids": [
+    "design-criteria"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "design-criteria"
+   ]
+  },
+  {
+   "figure": 5,
+   "category": "Surrounding Uses",
+   "n_items_ocr": 23,
+   "maps_to_issue_ids": [
+    "land-use",
+    "noise-environment"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "noise-compatibility",
+    "obstacles-airspace",
+    "public-engagement",
+    "surrounding-uses",
+    "wetlands-stormwater",
+    "zoning-land-use"
+   ]
+  },
+  {
+   "figure": 6,
+   "category": "Vertiport Configuration",
+   "n_items_ocr": 74,
+   "maps_to_issue_ids": [
+    "design-criteria",
+    "ground-access"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "design-criteria"
+   ]
+  },
+  {
+   "figure": 7,
+   "category": "Economic",
+   "n_items_ocr": 23,
+   "maps_to_issue_ids": [],
+   "coverage": "mapped_to_planning_considerations",
+   "proposed_topic": "no planning question exists yet; add only after review (not invented here)",
+   "maps_to_consideration_ids": [
+    "capital-cost",
+    "demand-business-case",
+    "financing-public-funding",
+    "insurance-liability",
+    "operator-anchor",
+    "site-control",
+    "utility-interconnection"
+   ]
+  },
+  {
+   "figure": 8,
+   "category": "Environmental",
+   "n_items_ocr": 29,
+   "maps_to_issue_ids": [
+    "noise-environment"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "emissions-sustainability",
+    "federal-environmental-review",
+    "noise-compatibility",
+    "wetlands-stormwater"
+   ]
+  },
+  {
+   "figure": 9,
+   "category": "Airspace",
+   "n_items_ocr": 34,
+   "maps_to_issue_ids": [
+    "airspace-notice",
+    "hazard-zones"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "faa-airspace-notice",
+    "obstacles-airspace"
+   ]
+  },
+  {
+   "figure": 10,
+   "category": "Demand",
+   "n_items_ocr": 17,
+   "maps_to_issue_ids": [
+    "ground-access"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "demand-business-case"
+   ]
+  },
+  {
+   "figure": 11,
+   "category": "Contingency",
+   "n_items_ocr": 34,
+   "maps_to_issue_ids": [
+    "design-criteria"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "hurricane-flood",
+    "power-continuity"
+   ]
+  },
+  {
+   "figure": 12,
+   "category": "Equity",
+   "n_items_ocr": 20,
+   "maps_to_issue_ids": [
+    "accessibility-community"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "public-engagement"
+   ]
+  },
+  {
+   "figure": 13,
+   "category": "Communications and Data",
+   "n_items_ocr": 28,
+   "maps_to_issue_ids": [],
+   "coverage": "mapped_to_planning_considerations",
+   "proposed_topic": "no planning question exists yet; add only after review (not invented here)",
+   "maps_to_consideration_ids": [
+    "comms-data"
+   ]
+  },
+  {
+   "figure": 14,
+   "category": "Security",
+   "n_items_ocr": 42,
+   "maps_to_issue_ids": [],
+   "coverage": "mapped_to_planning_considerations",
+   "proposed_topic": "no planning question exists yet; add only after review (not invented here)",
+   "maps_to_consideration_ids": [
+    "security-cyber"
+   ]
+  },
+  {
+   "figure": 15,
+   "category": "Utilities",
+   "n_items_ocr": 21,
+   "maps_to_issue_ids": [
+    "power-charging"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "charging-standards-permits",
+    "onsite-storage",
+    "utility-interconnection"
+   ]
+  },
+  {
+   "figure": 16,
+   "category": "Safety",
+   "n_items_ocr": 7,
+   "maps_to_issue_ids": [
+    "design-criteria",
+    "hazard-zones"
+   ],
+   "coverage": "mapped",
+   "maps_to_consideration_ids": [
+    "battery-fire-response",
+    "downwash-ground-risk",
+    "site-hazard-analysis"
+   ]
+  },
+  {
+   "figure": 17,
+   "category": "Automation",
+   "n_items_ocr": 23,
+   "maps_to_issue_ids": [],
+   "coverage": "mapped_to_planning_considerations",
+   "proposed_topic": "no planning question exists yet; add only after review (not invented here)",
+   "maps_to_consideration_ids": [
+    "automation-ops"
+   ]
+  },
+  {
+   "figure": 18,
+   "category": "Other",
+   "n_items_ocr": 18,
+   "maps_to_issue_ids": [],
+   "coverage": "mapped_to_planning_considerations",
+   "proposed_topic": "no planning question exists yet; add only after review (not invented here)",
+   "maps_to_consideration_ids": [
+    "aircraft-readiness",
+    "design-criteria",
+    "emissions-sustainability",
+    "ground-access",
+    "public-engagement"
+   ]
+  }
+ ],
+ "unmapped": [],
+ "verified_vs_ocr": "Category names/captions: verified from PDF text. Items: OCR, approximate. Mapping: author-asserted.",
+ "extension_note": "2026-11-28: all 18 NASA groupings now map to at least one planning consideration (data/kb/planning_considerations.json). Five groupings (Economic, Communications and Data, Security, Automation, Other) have no entry in the 11-issue cross-stakeholder list and are mapped only to considerations. Mapping is our interpretation, not NASA's; the items inside each grouping are OCR-approximate."
+}

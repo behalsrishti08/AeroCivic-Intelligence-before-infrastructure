@@ -1,0 +1,192 @@
+{
+  "training": 22500,
+  "evaluation": 13000,
+  "results": {
+    "holdout": {
+      "none": {
+        "wait": 88.82,
+        "flow": 81.89125,
+        "done": 24,
+        "battery_kwh": 0.0,
+        "passes": 4
+      },
+      "immediate": {
+        "wait": 44.354,
+        "flow": 46.94375,
+        "done": 24,
+        "battery_kwh": 1682.9166666666667,
+        "passes": 293
+      },
+      "reserve": {
+        "wait": 43.956,
+        "flow": 47.57,
+        "done": 24,
+        "battery_kwh": 1682.9166666666667,
+        "passes": 298
+      },
+      "queue": {
+        "wait": 50.9,
+        "flow": 54.189166666666665,
+        "done": 24,
+        "battery_kwh": 1412.1666666666667,
+        "passes": 236
+      },
+      "RL 0 seed 0": {
+        "wait": 60.934,
+        "flow": 59.16166666666667,
+        "done": 24,
+        "battery_kwh": 1044.0833333333333,
+        "passes": 140
+      },
+      "RL 0 seed 1": {
+        "wait": 63.166,
+        "flow": 60.85458333333333,
+        "done": 24,
+        "battery_kwh": 967.9166666666666,
+        "passes": 132
+      },
+      "RL 0 seed 2": {
+        "wait": 62.308,
+        "flow": 59.7325,
+        "done": 24,
+        "battery_kwh": 999.25,
+        "passes": 128
+      },
+      "RL 0.1 seed 0": {
+        "wait": 62.542,
+        "flow": 59.849583333333335,
+        "done": 24,
+        "battery_kwh": 1002.8333333333334,
+        "passes": 126
+      },
+      "RL 0.1 seed 1": {
+        "wait": 59.232,
+        "flow": 57.7525,
+        "done": 24,
+        "battery_kwh": 1117.9166666666667,
+        "passes": 158
+      },
+      "RL 0.1 seed 2": {
+        "wait": 63.958,
+        "flow": 61.61708333333333,
+        "done": 24,
+        "battery_kwh": 934.3333333333334,
+        "passes": 112
+      },
+      "RL 1 seed 0": {
+        "wait": 62.34,
+        "flow": 60.76833333333333,
+        "done": 24,
+        "battery_kwh": 983.75,
+        "passes": 113
+      },
+      "RL 1 seed 1": {
+        "wait": 62.462,
+        "flow": 60.25125,
+        "done": 24,
+        "battery_kwh": 981.8333333333334,
+        "passes": 123
+      },
+      "RL 1 seed 2": {
+        "wait": 63.184,
+        "flow": 61.01375,
+        "done": 24,
+        "battery_kwh": 958.9166666666666,
+        "passes": 118
+      }
+    },
+    "shifted": {
+      "none": {
+        "wait": 90.576,
+        "flow": 81.33916666666667,
+        "done": 24,
+        "battery_kwh": 0.0,
+        "passes": 26
+      },
+      "immediate": {
+        "wait": 45.608,
+        "flow": 47.04541666666667,
+        "done": 24,
+        "battery_kwh": 1539.1666666666667,
+        "passes": 267
+      },
+      "reserve": {
+        "wait": 45.018,
+        "flow": 47.704166666666666,
+        "done": 24,
+        "battery_kwh": 1538.75,
+        "passes": 273
+      },
+      "queue": {
+        "wait": 51.46,
+        "flow": 54.681666666666665,
+        "done": 24,
+        "battery_kwh": 1279.75,
+        "passes": 216
+      },
+      "RL 0 seed 0": {
+        "wait": 62.844,
+        "flow": 59.52791666666667,
+        "done": 24,
+        "battery_kwh": 943.9166666666666,
+        "passes": 144
+      },
+      "RL 0 seed 1": {
+        "wait": 64.922,
+        "flow": 61.19541666666667,
+        "done": 24,
+        "battery_kwh": 877.25,
+        "passes": 136
+      },
+      "RL 0 seed 2": {
+        "wait": 63.858,
+        "flow": 59.724583333333335,
+        "done": 24,
+        "battery_kwh": 912.5,
+        "passes": 143
+      },
+      "RL 0.1 seed 0": {
+        "wait": 64.43,
+        "flow": 60.33,
+        "done": 24,
+        "battery_kwh": 900.0,
+        "passes": 136
+      },
+      "RL 0.1 seed 1": {
+        "wait": 62.266,
+        "flow": 58.32791666666667,
+        "done": 24,
+        "battery_kwh": 986.0,
+        "passes": 148
+      },
+      "RL 0.1 seed 2": {
+        "wait": 66.358,
+        "flow": 62.415,
+        "done": 24,
+        "battery_kwh": 830.5833333333334,
+        "passes": 119
+      },
+      "RL 1 seed 0": {
+        "wait": 63.768,
+        "flow": 60.884166666666665,
+        "done": 24,
+        "battery_kwh": 893.1666666666666,
+        "passes": 127
+      },
+      "RL 1 seed 1": {
+        "wait": 65.282,
+        "flow": 60.52166666666667,
+        "done": 24,
+        "battery_kwh": 882.0833333333334,
+        "passes": 131
+      },
+      "RL 1 seed 2": {
+        "wait": 64.926,
+        "flow": 60.89416666666666,
+        "done": 24,
+        "battery_kwh": 879.1666666666666,
+        "passes": 122
+      }
+    }
+  }
+}

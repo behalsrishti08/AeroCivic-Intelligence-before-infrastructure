@@ -1,0 +1,199 @@
+{
+ "id": "delay-and-outcome-cases",
+ "retrieved_on": "2026-11-28",
+ "status": "Seed set from public sources read on this date. Not a census. Causes are recorded ONLY where a source states them; otherwise 'not established'. Non-Florida cases are labelled comparative and are never used to infer Florida outcomes.",
+ "method": "Searched for delayed, cancelled, withdrawn, annulled, denied and completed vertiport/heliport projects; kept those with a stated cause or a clear outcome; recorded how each source was read.",
+ "gaps": [
+  "No Florida vertiport cancellation or denial with a stated cause was found",
+  "No primary court or commission record was read (all via commentary or snippets)",
+  "No documented utility-driven delay for a vertiport project was found; the utility lead-time statement comes from FDOT guidance, not a case",
+  "Insurance and financing delays: no project-level record found"
+ ],
+ "cases": [
+  {
+   "id": "wpb-cityplace",
+   "name": "West Palm Beach CityPlace vertistop",
+   "place": "West Palm Beach, FL",
+   "florida": true,
+   "label": "FLORIDA",
+   "kind": "approved_after_contested_hearing",
+   "what_happened": "Planning board recommended approval in September; the City Commission then voted unanimously to amend the CityPlace rules to permit an electric vertistop on a parking-garage roof. Opponents raised noise, flight paths, interaction with emergency procedures, and why the site was downtown rather than at the airport.",
+   "documented_cause": "Not a delay or failure. Approval of a zoning amendment is not construction, FAA clearance or operation.",
+   "cause_basis": "stated by source for the concerns; outcome per news report",
+   "sources": [
+    "BISNOW"
+   ],
+   "considerations": [
+    "zoning-land-use",
+    "public-engagement",
+    "noise-compatibility",
+    "battery-fire-response"
+   ],
+   "limits": "News snippet only; the commission record was not read; date of the vote not confirmed from a primary source. Later steps (FAA, FDOT, utility) are not covered.",
+   "lesson_prompts": [
+    "Public hearings are where noise and emergency-response questions surface; prepare those answers before the hearing."
+   ]
+  },
+  {
+   "id": "suntrax-vertiports",
+   "name": "SunTrax vertiports (state-owned test campus)",
+   "place": "Auburndale, Polk County, FL",
+   "florida": true,
+   "label": "FLORIDA",
+   "kind": "in_progress_state_led",
+   "what_happened": "FDOT owns the campus and is building vertiports there. Press reports an FDOT October 2025 announcement of construction start with operation anticipated in early 2026; FDOT's August 2026 release says test flights are expected by end of 2026. Two vertiports are reported built or under construction.",
+   "documented_cause": "No delay cause is documented. The two milestones (vertiport operational, test flights begin) are different, so the difference is not evidence of delay.",
+   "cause_basis": "not established",
+   "sources": [
+    "DRONEXL",
+    "FDOTPR"
+   ],
+   "considerations": [
+    "site-control",
+    "fdot-site-approval",
+    "financing-public-funding"
+   ],
+   "limits": "Snippets only. One entity holds the land, funding and regulatory role, which most developers do not; it is a poor model for a private developer's timeline.",
+   "lesson_prompts": [
+    "A single-owner, state-funded site avoids the site-control and financing steps a private developer faces."
+   ]
+  },
+  {
+   "id": "mco-vertiport",
+   "name": "MCO vertiport and operator solicitation",
+   "place": "Orlando, FL",
+   "florida": true,
+   "label": "FLORIDA",
+   "kind": "in_progress",
+   "what_happened": "FDOT built a vertiport near Terminal C used for a Nov 2026 Joby test flight with MCO. Separately, GOAA issued ITN 25-141 in March 2025 seeking operators/developers for MCO and a Central Florida network, with a published schedule through 2025.",
+   "documented_cause": "No delay cause documented. The outcome of the operator solicitation was not found.",
+   "cause_basis": "not established",
+   "sources": [
+    "GOAA",
+    "FDOTPR"
+   ],
+   "considerations": [
+    "operator-anchor",
+    "airport-integration",
+    "faa-airspace-notice"
+   ],
+   "limits": "Snippets only. A demonstration vertiport is not a commercial operation.",
+   "lesson_prompts": [
+    "An airport sponsor selects the operator by solicitation: expect a procurement step before building at an airport."
+   ]
+  },
+  {
+   "id": "miami-beach-heliport",
+   "name": "Private heliport proposal, Miami Beach",
+   "place": "Miami Beach, FL",
+   "florida": true,
+   "label": "FLORIDA",
+   "kind": "contested_hearing_pending",
+   "what_happened": "A land-use committee recommended a private heliport to the planning board after a public hearing with some neighbour opposition; final city commission approval was still required at the time of reporting.",
+   "documented_cause": "Opposition from some neighbours; others supported it. No outcome known to us.",
+   "cause_basis": "stated by source",
+   "sources": [
+    "INSJ"
+   ],
+   "considerations": [
+    "public-engagement",
+    "noise-compatibility",
+    "zoning-land-use"
+   ],
+   "limits": "A heliport, not a vertiport; used only as a local analogue for the hearing path. Outcome unknown.",
+   "lesson_prompts": [
+    "Local hearings can run in stages (committee, planning board, commission)."
+   ]
+  },
+  {
+   "id": "faa-review-time",
+   "name": "FAA vertiport airspace reviews running long",
+   "place": "United States",
+   "florida": false,
+   "label": "COMPARATIVE (non-Florida)",
+   "kind": "systemic_bottleneck",
+   "what_happened": "FAA's AAM infrastructure page says it aims to issue off-airport vertiport airspace determinations in about 90 working days and that vertiport reviews are running longer than the goal.",
+   "documented_cause": "Review workload or complexity is not given as a cause; only the fact that reviews run longer is stated.",
+   "cause_basis": "stated by source (fact), cause not stated",
+   "sources": [
+    "FAAINF"
+   ],
+   "considerations": [
+    "faa-airspace-notice"
+   ],
+   "limits": "Federal, not Florida-specific. No actual durations given.",
+   "lesson_prompts": [
+    "File early and keep the FAA step off the critical path assumptions until a real duration is known."
+   ]
+  },
+  {
+   "id": "paris-austerlitz",
+   "name": "Paris-Austerlitz floating vertiport (Olympics demonstration)",
+   "place": "Paris, France",
+   "florida": false,
+   "label": "COMPARATIVE (non-Florida)",
+   "kind": "authorization_annulled",
+   "what_happened": "France's Conseil d'Etat annulled on 18 Dec 2024 the ministerial order creating the vertiport. A law-firm analysis says the order's operating limits (hourly movements, hours, total flights) were treated as restrictions on helicopter traffic over a dense area, which required prior consultation of the noise-authority body, and that consultation did not take place. The court ruled on that procedural defect alone. The experiment was due to end 31 Dec 2024.",
+   "documented_cause": "A missed mandatory consultation step, per the law-firm analysis; the decision text itself could not be read here.",
+   "cause_basis": "stated by legal commentary",
+   "sources": [
+    "PARIS"
+   ],
+   "considerations": [
+    "public-engagement",
+    "noise-compatibility",
+    "law-currency"
+   ],
+   "limits": "Different legal system; temporary experiment; commentary, not the judgment. The lesson is about process, not about merits.",
+   "lesson_prompts": [
+    "A skipped consultation can undo an otherwise approved project; list every mandatory consultation early."
+   ]
+  },
+  {
+   "id": "haines-heliports",
+   "name": "Haines Borough heliport permit denials",
+   "place": "Haines, Alaska, USA",
+   "florida": false,
+   "label": "COMPARATIVE (non-Florida)",
+   "kind": "denied_repeatedly",
+   "what_happened": "A heliport conditional-use application was rejected several times by the borough planning commission and assembly over years; a court upheld a denial, citing undue noise to neighbours within about a mile.",
+   "documented_cause": "Noise under the local conditional-use criteria, per local reporting.",
+   "cause_basis": "stated by local news",
+   "sources": [
+    "HAINES"
+   ],
+   "considerations": [
+    "noise-compatibility",
+    "public-engagement",
+    "zoning-land-use"
+   ],
+   "limits": "Heliports in a small borough; local news; not Florida. Shows that conditional-use criteria can make noise decisive.",
+   "lesson_prompts": [
+    "Know the local conditional-use criteria and how noise is judged before committing resources."
+   ]
+  },
+  {
+   "id": "osaka-dubai",
+   "name": "Completed vertiports: Osaka (Expo 2025) and Dubai (near DXB)",
+   "place": "Osaka, Japan; Dubai, UAE",
+   "florida": false,
+   "label": "COMPARATIVE (non-Florida)",
+   "kind": "completed_comparative",
+   "what_happened": "Osaka Metro announced completion of its vertiport in March 2025 after being selected by open bid in Jan 2024. Dubai's RTA and Skyports announced a vertiport near DXB reached technical completion, with operations subject to regulatory approvals.",
+   "documented_cause": "Not applicable (completions).",
+   "cause_basis": "stated by sources",
+   "sources": [
+    "OSAKA",
+    "DUBAI"
+   ],
+   "considerations": [
+    "operator-anchor",
+    "site-control"
+   ],
+   "limits": "Company and trade press; different regulatory systems; government-led or event-driven. Completion is not commercial success.",
+   "lesson_prompts": [
+    "Both had a clear operator/owner and a defined purpose (event, airport adjacency) before building."
+   ]
+  }
+ ]
+}

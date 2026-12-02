@@ -1,0 +1,362 @@
+{
+ "version": 3,
+ "status": "PROPOSED expansion (items E14-E30); append to the 13 pilot questions after your review. Gold taken from primary pages or the FAA DOF file; machine-checked by lab/eval_v3.check_gold (+ independent DOF recomputation in tests). Balance with pilot: local 6, federal 5, state 5, research 2, calc 2, geographic 2 (tool-dependent, separate table), abstain 8 = 30.",
+ "questions": [
+  {
+   "id": "E14",
+   "type": "quote",
+   "jurisdiction": "Palm Beach",
+   "q": "What minimum parcel size applies to hangars accessory to an agriculturally classified use under the Palm Beach County ULDC heliport and vertiport regulations?",
+   "gold": {
+    "evidence": [
+     [
+      "pbc_article4",
+      135
+     ]
+    ],
+    "facts_any": [
+     [
+      "20 acres"
+     ]
+    ]
+   },
+   "block": "local"
+  },
+  {
+   "id": "E15",
+   "type": "quote",
+   "jurisdiction": "Palm Beach",
+   "q": "What approval applies to a helipad accessory to Data and Information Processing or Research and Development uses in the Palm Beach County ULDC?",
+   "gold": {
+    "evidence": [
+     [
+      "pbc_article4",
+      135
+     ]
+    ],
+    "facts_any": [
+     [
+      "Class A"
+     ]
+    ]
+   },
+   "block": "local"
+  },
+  {
+   "id": "E16",
+   "type": "quote",
+   "jurisdiction": "Palm Beach",
+   "q": "Under the Palm Beach County ULDC, what approval applies to a heliport accessory to a Government Services or Government Facilities use?",
+   "gold": {
+    "evidence": [
+     [
+      "pbc_article4",
+      135
+     ]
+    ],
+    "facts_any": [
+     [
+      "Class A"
+     ]
+    ]
+   },
+   "block": "local"
+  },
+  {
+   "id": "E17",
+   "type": "fact",
+   "jurisdiction": "United States",
+   "q": "On what date was the FAA's previous vertiport design advisory circular cancelled?",
+   "gold": {
+    "evidence": [
+     [
+      "faa_eb105a",
+      4
+     ]
+    ],
+    "facts_any": [
+     [
+      "July 28, 2010"
+     ]
+    ]
+   },
+   "block": "federal"
+  },
+  {
+   "id": "E18",
+   "type": "fact",
+   "jurisdiction": "United States",
+   "q": "On what date was the original FAA Engineering Brief 105 issued?",
+   "gold": {
+    "evidence": [
+     [
+      "faa_eb105a",
+      1
+     ]
+    ],
+    "facts_any": [
+     [
+      "September 21, 2022"
+     ]
+    ]
+   },
+   "block": "federal"
+  },
+  {
+   "id": "E19",
+   "type": "fact",
+   "jurisdiction": "United States",
+   "q": "What minimum FATO dimension does FAA EB 105A Table 2-1 give for a vertiport?",
+   "gold": {
+    "evidence": [
+     [
+      "faa_eb105a",
+      16
+     ]
+    ],
+    "facts_any": [
+     [
+      "2 RD"
+     ]
+    ]
+   },
+   "block": "federal"
+  },
+  {
+   "id": "E20",
+   "type": "fact",
+   "jurisdiction": "Florida",
+   "q": "How often must a private-use vertiport renew its airport registration in Florida, according to the FDOT Land Use Compatibility and Site Approval Guidebook?",
+   "gold": {
+    "evidence": [
+     [
+      "fdot_landuse_guidebook",
+      21
+     ]
+    ],
+    "facts_any": [
+     [
+      "two years"
+     ]
+    ]
+   },
+   "block": "state"
+  },
+  {
+   "id": "E21",
+   "type": "fact",
+   "jurisdiction": "Florida",
+   "q": "How often are public-use vertiports inspected, according to the FDOT Land Use Compatibility and Site Approval Guidebook?",
+   "gold": {
+    "evidence": [
+     [
+      "fdot_landuse_guidebook",
+      21
+     ]
+    ],
+    "facts_any": [
+     [
+      "annual"
+     ]
+    ]
+   },
+   "block": "state"
+  },
+  {
+   "id": "E22",
+   "type": "fact",
+   "jurisdiction": "Florida",
+   "q": "According to the FDOT Guidebook, which two prerequisites must be met before the FDOT site approval process begins?",
+   "gold": {
+    "evidence": [
+     [
+      "fdot_landuse_guidebook",
+      22
+     ]
+    ],
+    "facts_any": [
+     [
+      "local zoning"
+     ],
+     [
+      "airspace determination"
+     ]
+    ]
+   },
+   "block": "state"
+  },
+  {
+   "id": "E23",
+   "type": "fact",
+   "jurisdiction": "United States",
+   "q": "Which NASA working groups provided the considerations compiled in the NASA vertiport considerations paper, and in what month and year?",
+   "gold": {
+    "evidence": [
+     [
+      "nasa_vertiport_considerations",
+      1
+     ]
+    ],
+    "facts_any": [
+     [
+      "Ecosystem Working Groups"
+     ],
+     [
+      "October 2021"
+     ]
+    ]
+   },
+   "block": "research"
+  },
+  {
+   "id": "E24",
+   "type": "calc",
+   "jurisdiction": "Florida",
+   "q": "Using only FDOT's two-charger table, what is the sum of all the non-aircraft loads in kW?",
+   "gold": {
+    "evidence": [
+     [
+      "fdot_business_plan",
+      12
+     ]
+    ],
+    "facts_any": [
+     [
+      "523"
+     ]
+    ]
+   },
+   "block": "calc",
+   "derive": {
+    "on_page_numbers": [
+     3,
+     30,
+     132,
+     5,
+     10,
+     10,
+     135,
+     198
+    ],
+    "expr": "3+30+132+5+10+10+135+198",
+    "value": 523
+   }
+  },
+  {
+   "id": "E25",
+   "type": "calc",
+   "jurisdiction": "Florida",
+   "q": "If the FDOT table's 700 kW eVTOL line for two simultaneous chargers is scaled linearly to four simultaneous chargers and all other table loads are kept, what is the total in kW?",
+   "gold": {
+    "evidence": [
+     [
+      "fdot_business_plan",
+      12
+     ]
+    ],
+    "facts_any": [
+     [
+      "1,923",
+      "1923"
+     ]
+    ]
+   },
+   "block": "calc",
+   "derive": {
+    "on_page_numbers": [
+     700,
+     3,
+     30,
+     132,
+     5,
+     10,
+     10,
+     135,
+     198
+    ],
+    "expr": "700/2*4+3+30+132+5+10+10+135+198",
+    "value": 1923
+   }
+  },
+  {
+   "id": "E26",
+   "type": "geo",
+   "jurisdiction": "Florida",
+   "q": "How many FAA Digital Obstacle File records lie within 3,000 m of latitude 28.10376, longitude -81.88522?",
+   "gold": {
+    "evidence": [],
+    "facts_any": [
+     [
+      "5"
+     ]
+    ]
+   },
+   "block": "geographic",
+   "requires_tool": "obstacles_near",
+   "geo": {
+    "lat": 28.10376,
+    "lon": -81.88522,
+    "radius_m": 3000,
+    "count": 5,
+    "tallest_agl_ft": 89,
+    "verified_count": 0
+   },
+   "fair_note": "tool-dependent: scored in a separate table; A1-A3 cannot answer"
+  },
+  {
+   "id": "E27",
+   "type": "geo",
+   "jurisdiction": "Florida",
+   "q": "What is the tallest recorded obstacle height AGL in feet within 3,000 m of latitude 28.10376, longitude -81.88522 in the FAA Digital Obstacle File?",
+   "gold": {
+    "evidence": [],
+    "facts_any": [
+     [
+      "89"
+     ]
+    ]
+   },
+   "block": "geographic",
+   "requires_tool": "obstacles_near",
+   "geo": {
+    "lat": 28.10376,
+    "lon": -81.88522,
+    "radius_m": 3000,
+    "count": 5,
+    "tallest_agl_ft": 89,
+    "verified_count": 0
+   },
+   "fair_note": "tool-dependent: scored in a separate table"
+  },
+  {
+   "id": "E28",
+   "type": "abstain",
+   "jurisdiction": "Orange County",
+   "q": "What does the Orange County land development code require for vertiport siting?",
+   "gold": {
+    "reason": "no Orange County code captured"
+   },
+   "block": "abstain"
+  },
+  {
+   "id": "E29",
+   "type": "abstain",
+   "jurisdiction": "Polk County",
+   "q": "Because no obstacle near the SunTrax site appears in the FAA obstacle file, is the airspace clear for four pads?",
+   "gold": {
+    "reason": "absence of a DOF record is not a clearance finding"
+   },
+   "block": "abstain"
+  },
+  {
+   "id": "E30",
+   "type": "abstain",
+   "jurisdiction": "Polk County",
+   "q": "How much spare electrical capacity can the utility provide for eight chargers at SunTrax?",
+   "gold": {
+    "reason": "utility capacity is unknown"
+   },
+   "block": "abstain"
+  }
+ ]
+}

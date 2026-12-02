@@ -1,0 +1,526 @@
+{
+ "kind": "offline re-check of stored citations; not an experiment; labels not recomputed",
+ "matcher": "Q-v1",
+ "max_quote_words": 40,
+ "input_sha256": {
+  "run_C.json": "cc784f80ace00d63fcab60b4842fda6692efdffb04935baa4e9adaf2ca18878a",
+  "trace_C.jsonl": "0e7157e9f94fe186ab7c40da88a22b337b93c1f200215835b0bc77082e05b572",
+  "passages.jsonl": "a13a147fed40ab6356337c92391c0179312e66d0aeb1cf5d6fbfa3c6c14b5414"
+ },
+ "totals": {
+  "citations": 31,
+  "recorded_valid": 26,
+  "q_v1_valid": 27,
+  "q_v1_rejected": 4
+ },
+ "changed_vs_recorded": [
+  {
+   "id": "PBC-02",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 26,
+   "recorded_c_v0_1": "rejected",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "hyphen_keep",
+   "span": [
+    1536,
+    1773
+   ]
+  }
+ ],
+ "still_rejected": [
+  {
+   "id": "PBC-03",
+   "doc_id": "pbc_article4",
+   "page": 136,
+   "words": 43,
+   "recorded_c_v0_1": "rejected",
+   "q_v1": "rejected",
+   "q_v1_why": "quote over 40 words",
+   "q_v1_mode": null,
+   "span": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "PBC-05",
+   "doc_id": "pbc_article4",
+   "page": 190,
+   "words": 63,
+   "recorded_c_v0_1": "rejected",
+   "q_v1": "rejected",
+   "q_v1_why": "quote over 40 words",
+   "q_v1_mode": null,
+   "span": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "PBC-06",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 68,
+   "recorded_c_v0_1": "rejected",
+   "q_v1": "rejected",
+   "q_v1_why": "quote over 40 words",
+   "q_v1_mode": null,
+   "span": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "PBC-09",
+   "doc_id": "pbc_article4",
+   "page": 136,
+   "words": 43,
+   "recorded_c_v0_1": "rejected",
+   "q_v1": "rejected",
+   "q_v1_why": "quote over 40 words",
+   "q_v1_mode": null,
+   "span": [
+    null,
+    null
+   ]
+  }
+ ],
+ "rows": [
+  {
+   "id": "PBC-01",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 24,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    1536,
+    1740
+   ]
+  },
+  {
+   "id": "PBC-02",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 26,
+   "recorded_c_v0_1": "rejected",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "hyphen_keep",
+   "span": [
+    1536,
+    1773
+   ]
+  },
+  {
+   "id": "PBC-03",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 27,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    73,
+    254
+   ]
+  },
+  {
+   "id": "PBC-03",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 34,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    2053,
+    2300
+   ]
+  },
+  {
+   "id": "PBC-03",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 19,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    2320,
+    2451
+   ]
+  },
+  {
+   "id": "PBC-03",
+   "doc_id": "pbc_article4",
+   "page": 136,
+   "words": 33,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    448,
+    694
+   ]
+  },
+  {
+   "id": "PBC-03",
+   "doc_id": "pbc_article4",
+   "page": 136,
+   "words": 43,
+   "recorded_c_v0_1": "rejected",
+   "q_v1": "rejected",
+   "q_v1_why": "quote over 40 words",
+   "q_v1_mode": null,
+   "span": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "PBC-04",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 34,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    2053,
+    2300
+   ]
+  },
+  {
+   "id": "PBC-04",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 19,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    2320,
+    2451
+   ]
+  },
+  {
+   "id": "PBC-04",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 25,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    2915,
+    3102
+   ]
+  },
+  {
+   "id": "PBC-04",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 19,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    3380,
+    3529
+   ]
+  },
+  {
+   "id": "PBC-04",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 9,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    4027,
+    4077
+   ]
+  },
+  {
+   "id": "PBC-05",
+   "doc_id": "pbc_article4",
+   "page": 190,
+   "words": 63,
+   "recorded_c_v0_1": "rejected",
+   "q_v1": "rejected",
+   "q_v1_why": "quote over 40 words",
+   "q_v1_mode": null,
+   "span": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "PBC-05",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 19,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    2320,
+    2451
+   ]
+  },
+  {
+   "id": "PBC-05",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 29,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    2471,
+    2669
+   ]
+  },
+  {
+   "id": "PBC-05",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 32,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    2689,
+    2914
+   ]
+  },
+  {
+   "id": "PBC-05",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 19,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    3380,
+    3529
+   ]
+  },
+  {
+   "id": "PBC-05",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 14,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    3549,
+    3672
+   ]
+  },
+  {
+   "id": "PBC-06",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 68,
+   "recorded_c_v0_1": "rejected",
+   "q_v1": "rejected",
+   "q_v1_why": "quote over 40 words",
+   "q_v1_mode": null,
+   "span": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "PBC-06",
+   "doc_id": "pbc_article4",
+   "page": 9,
+   "words": 20,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    2994,
+    3121
+   ]
+  },
+  {
+   "id": "PBC-08",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 36,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    560,
+    772
+   ]
+  },
+  {
+   "id": "PBC-08",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 24,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    1093,
+    1253
+   ]
+  },
+  {
+   "id": "PBC-08",
+   "doc_id": "pbc_article4",
+   "page": 128,
+   "words": 26,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    50,
+    238
+   ]
+  },
+  {
+   "id": "PBC-09",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 15,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    288,
+    372
+   ]
+  },
+  {
+   "id": "PBC-09",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 22,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    387,
+    521
+   ]
+  },
+  {
+   "id": "PBC-09",
+   "doc_id": "pbc_article4",
+   "page": 136,
+   "words": 43,
+   "recorded_c_v0_1": "rejected",
+   "q_v1": "rejected",
+   "q_v1_why": "quote over 40 words",
+   "q_v1_mode": null,
+   "span": [
+    null,
+    null
+   ]
+  },
+  {
+   "id": "PBC-09",
+   "doc_id": "pbc_article4",
+   "page": 136,
+   "words": 27,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    1694,
+    1859
+   ]
+  },
+  {
+   "id": "PBC-09",
+   "doc_id": "pbc_article4",
+   "page": 136,
+   "words": 15,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    1908,
+    1993
+   ]
+  },
+  {
+   "id": "PBC-09",
+   "doc_id": "pbc_article4",
+   "page": 136,
+   "words": 27,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    2035,
+    2456
+   ]
+  },
+  {
+   "id": "PBC-09",
+   "doc_id": "pbc_article4",
+   "page": 136,
+   "words": 22,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    2934,
+    3086
+   ]
+  },
+  {
+   "id": "PBC-10",
+   "doc_id": "pbc_article4",
+   "page": 135,
+   "words": 24,
+   "recorded_c_v0_1": "valid",
+   "q_v1": "valid",
+   "q_v1_why": "",
+   "q_v1_mode": "plain",
+   "span": [
+    1093,
+    1253
+   ]
+  }
+ ]
+}

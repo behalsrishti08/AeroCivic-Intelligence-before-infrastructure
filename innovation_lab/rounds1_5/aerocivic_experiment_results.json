@@ -1,0 +1,169 @@
+{
+  "genesis": {
+    "candidates": 165,
+    "matching": 42,
+    "pareto": [
+      {
+        "pads": 4,
+        "chargers": 4,
+        "peak_mw": 1.0,
+        "utilization": 0.5
+      },
+      {
+        "pads": 5,
+        "chargers": 5,
+        "peak_mw": 1.25,
+        "utilization": 0.5
+      },
+      {
+        "pads": 6,
+        "chargers": 6,
+        "peak_mw": 1.5,
+        "utilization": 0.5
+      },
+      {
+        "pads": 6,
+        "chargers": 7,
+        "peak_mw": 1.75,
+        "utilization": 0.5
+      },
+      {
+        "pads": 6,
+        "chargers": 8,
+        "peak_mw": 2.0,
+        "utilization": 0.5
+      },
+      {
+        "pads": 6,
+        "chargers": 9,
+        "peak_mw": 2.25,
+        "utilization": 0.5
+      },
+      {
+        "pads": 6,
+        "chargers": 10,
+        "peak_mw": 2.5,
+        "utilization": 0.5
+      },
+      {
+        "pads": 6,
+        "chargers": 11,
+        "peak_mw": 2.75,
+        "utilization": 0.5
+      },
+      {
+        "pads": 6,
+        "chargers": 12,
+        "peak_mw": 3.0,
+        "utilization": 0.5
+      }
+    ]
+  },
+  "council_fixture": [
+    {
+      "field": "rated_kw",
+      "value": 4000,
+      "status": "supported"
+    },
+    {
+      "field": "rated_kw",
+      "value": 3000,
+      "status": "contradicted"
+    },
+    {
+      "field": "utility_capacity_kw",
+      "value": 4000,
+      "status": "unknown"
+    },
+    {
+      "field": "charger_count",
+      "value": 8,
+      "status": "supported"
+    }
+  ],
+  "ripple": [
+    {
+      "grid_mw": 0,
+      "battery_mwh": 2,
+      "duration_h": 2,
+      "uncovered_mwh": 6
+    },
+    {
+      "grid_mw": 1,
+      "battery_mwh": 2,
+      "duration_h": 2,
+      "uncovered_mwh": 4
+    },
+    {
+      "grid_mw": 2,
+      "battery_mwh": 2,
+      "duration_h": 2,
+      "uncovered_mwh": 2
+    },
+    {
+      "grid_mw": 3,
+      "battery_mwh": 2,
+      "duration_h": 2,
+      "uncovered_mwh": 0
+    },
+    {
+      "grid_mw": 4,
+      "battery_mwh": 2,
+      "duration_h": 2,
+      "uncovered_mwh": 0
+    }
+  ],
+  "queue": [
+    {
+      "chargers": 2,
+      "mean_wait_min": 110.0,
+      "max_wait_min": 220,
+      "last_completion_min": 365
+    },
+    {
+      "chargers": 4,
+      "mean_wait_min": 25.0,
+      "max_wait_min": 50,
+      "last_completion_min": 195
+    },
+    {
+      "chargers": 6,
+      "mean_wait_min": 0.0,
+      "max_wait_min": 0,
+      "last_completion_min": 145
+    },
+    {
+      "chargers": 8,
+      "mean_wait_min": 0.0,
+      "max_wait_min": 0,
+      "last_completion_min": 145
+    }
+  ],
+  "mission_control_fixture": [
+    {
+      "seq": 1,
+      "stage": "scenario",
+      "status": "complete"
+    },
+    {
+      "seq": 2,
+      "stage": "energy",
+      "status": "complete"
+    },
+    {
+      "seq": 3,
+      "stage": "evidence",
+      "status": "complete"
+    },
+    {
+      "seq": 4,
+      "stage": "impact",
+      "status": "complete"
+    },
+    {
+      "seq": 5,
+      "stage": "assurance",
+      "status": "complete"
+    }
+  ]
+}

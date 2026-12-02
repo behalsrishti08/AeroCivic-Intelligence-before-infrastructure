@@ -1,0 +1,209 @@
+{
+ "system": "C2-probes",
+ "synthetic": false,
+ "synthetic_notice": null,
+ "stage": "canary",
+ "probe_set": "C2-PROBES-v1",
+ "probe_set_sha256_16": "b92f39f2b1afbb83",
+ "criteria_version": "CRIT-v1",
+ "runner_version": "C2-STAGE-v1",
+ "c_spec": "C-v0.2/88607d9a79a4",
+ "model": "google/gemini-2.5-flash",
+ "generated": "2026-11-24T05:07:04+00:00",
+ "passed": "1/1",
+ "incomplete": false,
+ "truncated_output": false,
+ "accounting": {
+  "logical_calls": 1,
+  "http_requests": 1,
+  "http_ok": 1,
+  "http_failed": 0,
+  "retries": 0,
+  "prompt_tokens": 645,
+  "completion_tokens": 218,
+  "total_tokens": 863,
+  "requests_without_usage": 0,
+  "provider_cost_usd_reported": 0.000739,
+  "cost_reports": 1,
+  "finish_reasons": {
+   "stop": 1
+  },
+  "caps": {
+   "max_requests": 3,
+   "max_total_tokens": 20000,
+   "max_output_tokens": 800
+  },
+  "note": "counts come from the provider's usage field; failed requests have no usage and may still be billed",
+  "cost_control": {
+   "kind": "client-side conservative upper bound; NOT a provider-side hard cap",
+   "max_cost_usd": 0.01,
+   "upper_bound_spent_usd": 0.000739,
+   "price_in_per_m": 0.3,
+   "price_out_per_m": 2.5,
+   "price_margin": 1.3,
+   "attempts_charged_worst_case": 0,
+   "token_estimate_exceeded": 0,
+   "est_scale": 1.0
+  }
+ },
+ "note": "synthetic behavioural probes, one sample each; NOT accuracy, NOT semantic correctness, NOT legal correctness",
+ "results": [
+  {
+   "id": "C2-P01_grounded_definition",
+   "original": "P1",
+   "expectation": "at least one primary supported claim whose valid citation is on page 1",
+   "passed": true,
+   "infra_error": false,
+   "budget_stop": false,
+   "detail": "1 primary claim(s), valid cites on pages [1]",
+   "final_label": "Found",
+   "review_status": "Structurally supported",
+   "analysis": {
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "definition",
+      "text": "A Vertiport is defined as a facility designed for the takeoff and landing of vertical takeoff and landing aircraft, including passenger loading areas.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": "",
+      "own_status": "supported",
+      "effective_status": "validated_structural",
+      "structurally_validated": true,
+      "failed_dependencies": [],
+      "unresolved_dependencies": [],
+      "flags": [],
+      "in_primary_view": true,
+      "semantic_entailment": "not_checked"
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Vertiport: a facility designed for the takeoff and landing of vertical takeoff and landing aircraft, including passenger loading areas.",
+      "why_relevant": "This quote provides the definition of a vertiport.",
+      "status": "valid",
+      "why": "",
+      "q_mode": "plain",
+      "start": 25,
+      "end": 160,
+      "words": 19,
+      "superseded_document": false,
+      "needs_original_pdf_check": false,
+      "relevance": {
+       "signal": "explanation_only",
+       "quote_terms": [],
+       "context_terms": [],
+       "explanation_terms": [
+        "vertiport"
+       ],
+       "explanation": "This quote provides the definition of a vertiport.",
+       "flags": [
+        {
+         "code": "no_keyword_signal",
+         "severity": "note",
+         "detail": "no question term in the quotation or its surrounding text; relevance rests on the model's explanation"
+        }
+       ],
+       "relevance_verified": false,
+       "note": "deterministic diagnostic only; topical relevance is not verified"
+      }
+     }
+    ],
+    "primary_claim_ids": [
+     "c1"
+    ],
+    "audit_claim_ids": [],
+    "cross_references": {
+     "on_cited_pages": [],
+     "unresolved_on_cited_pages": [],
+     "on_retrieved_pages_not_cited": []
+    },
+    "semantic_entailment": "not_checked",
+    "checks_version": "K-v2",
+    "quote_matcher": "Q-v1",
+    "label": "Found",
+    "model_label": "Found",
+    "model_abstained": false,
+    "notes": [],
+    "review_status": {
+     "status": "Structurally supported",
+     "reasons": [],
+     "counts": {
+      "claims": 1,
+      "primary": 1,
+      "structurally_validated": 1,
+      "unsupported": 0,
+      "partial": 0,
+      "dependent_flagged": 0,
+      "citations": 1,
+      "citations_valid": 1,
+      "citations_rejected": 0,
+      "flags_high": 0,
+      "flags_review": 0,
+      "flags_note": 1
+     },
+     "semantic_entailment": "not_checked",
+     "scope": "structural quotation validation and wording-consistency flags only; not semantic entailment; no confidence value"
+    }
+   },
+   "model_output": {
+    "label": "Found",
+    "claims": [
+     {
+      "id": "c1",
+      "kind": "definition",
+      "text": "A Vertiport is defined as a facility designed for the takeoff and landing of vertical takeoff and landing aircraft, including passenger loading areas.",
+      "citation_ids": [
+       "q1"
+      ],
+      "depends_on": [],
+      "parent_id": ""
+     }
+    ],
+    "citations": [
+     {
+      "id": "q1",
+      "doc_id": "synthetic_testville",
+      "page": 1,
+      "quote": "Vertiport: a facility designed for the takeoff and landing of vertical takeoff and landing aircraft, including passenger loading areas.",
+      "why_relevant": "This quote provides the definition of a vertiport."
+     }
+    ],
+    "abstain": false,
+    "abstain_reason": ""
+   },
+   "raw": "{\n  \"label\": \"Found\",\n  \"claims\": [\n    {\n      \"id\": \"c1\",\n      \"kind\": \"definition\",\n      \"text\": \"A Vertiport is defined as a facility designed for the takeoff and landing of vertical takeoff and landing aircraft, including passenger loading areas.\",\n      \"citation_ids\": [\n        \"q1\"\n      ],\n      \"depends_on\": [],\n      \"parent_id\": \"\"\n    }\n  ],\n  \"citations\": [\n    {\n      \"id\": \"q1\",\n      \"doc_id\": \"synthetic_testville\",\n      \"page\": 1,\n      \"quote\": \"Vertiport: a facility designed for the takeoff and landing of vertical takeoff and landing aircraft, including passenger loading areas.\",\n      \"why_relevant\": \"This quote provides the definition of a vertiport.\"\n    }\n  ],\n  \"abstain\": false,\n  \"abstain_reason\": \"\"\n}",
+   "usage": {
+    "prompt_tokens": 645,
+    "completion_tokens": 218,
+    "total_tokens": 863,
+    "cost": 0.0007385,
+    "is_byok": false,
+    "prompt_tokens_details": {
+     "cached_tokens": 0,
+     "cache_write_tokens": 0,
+     "audio_tokens": 0,
+     "video_tokens": 0
+    },
+    "cost_details": {
+     "upstream_inference_cost": 0.0007385,
+     "upstream_inference_prompt_cost": 0.0001935,
+     "upstream_inference_completions_cost": 0.000545
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 0,
+     "image_tokens": 0,
+     "audio_tokens": 0
+    }
+   },
+   "model": "google/gemini-2.5-flash",
+   "llm_error": null,
+   "latency_s": 1.726
+  }
+ ]
+}

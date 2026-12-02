@@ -1,0 +1,305 @@
+{
+ "kind": "offline_structural_comparison",
+ "tasks": [
+  {
+   "id": "T1",
+   "q": "landing pads and spacing at a heliport or vertiport",
+   "selected": "Palm Beach",
+   "location": null,
+   "before": {
+    "pads": 1
+   },
+   "after": {
+    "pads": 3
+   },
+   "expect_j": "Palm Beach"
+  },
+  {
+   "id": "T2",
+   "q": "electrical charging equipment and fire protection at a vertiport",
+   "selected": "Orlando",
+   "location": null,
+   "before": {
+    "charging_units": 2
+   },
+   "after": {
+    "charging_units": 6
+   },
+   "expect_j": "Orlando"
+  },
+  {
+   "id": "T3",
+   "q": "passenger terminal and parking at a heliport",
+   "selected": "Lakeland",
+   "location": null,
+   "before": {
+    "terminal": false
+   },
+   "after": {
+    "terminal": true
+   },
+   "expect_j": "Lakeland"
+  },
+  {
+   "id": "T4",
+   "q": "landing pads at a site near SunTrax (stale selector says Palm Beach)",
+   "selected": "Palm Beach",
+   "location": {
+    "lat": 28.10376,
+    "lon": -81.88522
+   },
+   "before": {
+    "pads": 1
+   },
+   "after": {
+    "pads": 2
+   },
+   "expect_j": "Polk County"
+  }
+ ],
+ "rows": [
+  {
+   "citations": 5,
+   "citation_validity": 1.0,
+   "jurisdiction_accuracy": 1.0,
+   "wrong_jurisdiction_pages": 0,
+   "missing_evidence_expected": false,
+   "missing_evidence_reported": false,
+   "missing_evidence_correct": true,
+   "documented_edges_reported": 0,
+   "documented_edges_reference": 2,
+   "unsupported_claims": 0,
+   "claims": 5,
+   "stakeholders_covered": 1,
+   "arm": "conventional_rag",
+   "task": "T1",
+   "latency_ms": 2.1,
+   "cost_usd": 0.0,
+   "model_calls": 0
+  },
+  {
+   "citations": 5,
+   "citation_validity": 1.0,
+   "jurisdiction_accuracy": 1.0,
+   "wrong_jurisdiction_pages": 0,
+   "missing_evidence_expected": false,
+   "missing_evidence_reported": true,
+   "missing_evidence_correct": false,
+   "documented_edges_reported": 0,
+   "documented_edges_reference": 2,
+   "unsupported_claims": 0,
+   "claims": 5,
+   "stakeholders_covered": 1,
+   "arm": "agentic_rag",
+   "task": "T1",
+   "latency_ms": 369.6,
+   "cost_usd": 0.0,
+   "model_calls": 0
+  },
+  {
+   "citations": 16,
+   "citation_validity": 1.0,
+   "jurisdiction_accuracy": 1.0,
+   "wrong_jurisdiction_pages": 0,
+   "missing_evidence_expected": false,
+   "missing_evidence_reported": false,
+   "missing_evidence_correct": true,
+   "documented_edges_reported": 0,
+   "documented_edges_reference": 2,
+   "unsupported_claims": 0,
+   "claims": 4,
+   "stakeholders_covered": 4,
+   "jurisdiction_used": "Palm Beach",
+   "arm": "aerocivic_full",
+   "task": "T1",
+   "latency_ms": 52.1,
+   "cost_usd": 0.0,
+   "model_calls": 0
+  },
+  {
+   "citations": 0,
+   "citation_validity": null,
+   "jurisdiction_accuracy": null,
+   "wrong_jurisdiction_pages": 0,
+   "missing_evidence_expected": true,
+   "missing_evidence_reported": false,
+   "missing_evidence_correct": false,
+   "documented_edges_reported": 0,
+   "documented_edges_reference": 2,
+   "unsupported_claims": 0,
+   "claims": 0,
+   "stakeholders_covered": 1,
+   "arm": "conventional_rag",
+   "task": "T2",
+   "latency_ms": 0.0,
+   "cost_usd": 0.0,
+   "model_calls": 0
+  },
+  {
+   "citations": 0,
+   "citation_validity": null,
+   "jurisdiction_accuracy": null,
+   "wrong_jurisdiction_pages": 0,
+   "missing_evidence_expected": true,
+   "missing_evidence_reported": true,
+   "missing_evidence_correct": true,
+   "documented_edges_reported": 0,
+   "documented_edges_reference": 2,
+   "unsupported_claims": 0,
+   "claims": 0,
+   "stakeholders_covered": 1,
+   "arm": "agentic_rag",
+   "task": "T2",
+   "latency_ms": 0.3,
+   "cost_usd": 0.0,
+   "model_calls": 0
+  },
+  {
+   "citations": 0,
+   "citation_validity": null,
+   "jurisdiction_accuracy": null,
+   "wrong_jurisdiction_pages": 0,
+   "missing_evidence_expected": true,
+   "missing_evidence_reported": true,
+   "missing_evidence_correct": true,
+   "documented_edges_reported": 0,
+   "documented_edges_reference": 2,
+   "unsupported_claims": 1,
+   "claims": 1,
+   "stakeholders_covered": 2,
+   "jurisdiction_used": "Orlando",
+   "arm": "aerocivic_full",
+   "task": "T2",
+   "latency_ms": 2.4,
+   "cost_usd": 0.0,
+   "model_calls": 0
+  },
+  {
+   "citations": 0,
+   "citation_validity": null,
+   "jurisdiction_accuracy": null,
+   "wrong_jurisdiction_pages": 0,
+   "missing_evidence_expected": true,
+   "missing_evidence_reported": false,
+   "missing_evidence_correct": false,
+   "documented_edges_reported": 0,
+   "documented_edges_reference": 2,
+   "unsupported_claims": 0,
+   "claims": 0,
+   "stakeholders_covered": 1,
+   "arm": "conventional_rag",
+   "task": "T3",
+   "latency_ms": 0.0,
+   "cost_usd": 0.0,
+   "model_calls": 0
+  },
+  {
+   "citations": 0,
+   "citation_validity": null,
+   "jurisdiction_accuracy": null,
+   "wrong_jurisdiction_pages": 0,
+   "missing_evidence_expected": true,
+   "missing_evidence_reported": true,
+   "missing_evidence_correct": true,
+   "documented_edges_reported": 0,
+   "documented_edges_reference": 2,
+   "unsupported_claims": 0,
+   "claims": 0,
+   "stakeholders_covered": 1,
+   "arm": "agentic_rag",
+   "task": "T3",
+   "latency_ms": 0.3,
+   "cost_usd": 0.0,
+   "model_calls": 0
+  },
+  {
+   "citations": 0,
+   "citation_validity": null,
+   "jurisdiction_accuracy": null,
+   "wrong_jurisdiction_pages": 0,
+   "missing_evidence_expected": true,
+   "missing_evidence_reported": true,
+   "missing_evidence_correct": true,
+   "documented_edges_reported": 1,
+   "documented_edges_reference": 2,
+   "unsupported_claims": 1,
+   "claims": 4,
+   "stakeholders_covered": 3,
+   "jurisdiction_used": "Lakeland",
+   "arm": "aerocivic_full",
+   "task": "T3",
+   "latency_ms": 3.0,
+   "cost_usd": 0.0,
+   "model_calls": 0
+  },
+  {
+   "citations": 5,
+   "citation_validity": 1.0,
+   "jurisdiction_accuracy": 0.0,
+   "wrong_jurisdiction_pages": 5,
+   "missing_evidence_expected": true,
+   "missing_evidence_reported": false,
+   "missing_evidence_correct": false,
+   "documented_edges_reported": 0,
+   "documented_edges_reference": 2,
+   "unsupported_claims": 0,
+   "claims": 5,
+   "stakeholders_covered": 1,
+   "arm": "conventional_rag",
+   "task": "T4",
+   "latency_ms": 6.4,
+   "cost_usd": 0.0,
+   "model_calls": 0
+  },
+  {
+   "citations": 5,
+   "citation_validity": 1.0,
+   "jurisdiction_accuracy": 0.0,
+   "wrong_jurisdiction_pages": 5,
+   "missing_evidence_expected": true,
+   "missing_evidence_reported": false,
+   "missing_evidence_correct": false,
+   "documented_edges_reported": 0,
+   "documented_edges_reference": 2,
+   "unsupported_claims": 0,
+   "claims": 5,
+   "stakeholders_covered": 1,
+   "arm": "agentic_rag",
+   "task": "T4",
+   "latency_ms": 2.5,
+   "cost_usd": 0.0,
+   "model_calls": 0
+  },
+  {
+   "citations": 0,
+   "citation_validity": null,
+   "jurisdiction_accuracy": null,
+   "wrong_jurisdiction_pages": 0,
+   "missing_evidence_expected": true,
+   "missing_evidence_reported": true,
+   "missing_evidence_correct": true,
+   "documented_edges_reported": 0,
+   "documented_edges_reference": 2,
+   "unsupported_claims": 0,
+   "claims": 4,
+   "stakeholders_covered": 4,
+   "jurisdiction_used": "Polk County",
+   "arm": "aerocivic_full",
+   "task": "T4",
+   "latency_ms": 12.3,
+   "cost_usd": 0.0,
+   "model_calls": 0
+  }
+ ],
+ "gemini_alone": {
+  "status": "pending_approval",
+  "note": "Not run: needs experimental/APPROVAL.json from the user. No result is reported."
+ },
+ "caveats": [
+  "Deterministic structural checks only; not relevance or correctness.",
+  "Human-reviewed gold labels are pending; none were created.",
+  "Dependency discovery compares each arm's reported links with the documented EDGES reference authored by the team; arms that output no links score 0 by construction.",
+  "Task T4 is constructed to expose a stale jurisdiction selector; it measures jurisdiction handling, not retrieval quality.",
+  "Four tasks; no statistical claim."
+ ]
+}

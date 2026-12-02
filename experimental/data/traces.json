@@ -1,0 +1,97 @@
+{
+ "traces_version": "tr-0.1",
+ "runs": [
+  {
+   "file": "results/c2/run_C2_E2V_stage1_PBC03_vertex_gemini-2.5-flash.json",
+   "sha256": "a71a82ff9c059aeaf273fad7f8535583e54e8a6af63676bbd0cd619eb538204c",
+   "model": "vertex_ai/gemini-2.5-flash",
+   "run_status": "incomplete",
+   "accounting": {
+    "logical_calls": 1,
+    "http_requests": 1,
+    "http_ok": 0,
+    "http_failed": 1,
+    "retries": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "provider_cost_usd_reported": null
+   },
+   "spec_hash": "88607d9a79a4",
+   "evaluation_class": "new_vertex_gemini_evaluation",
+   "questions": [
+    {
+     "id": "PBC-03",
+     "exec_status": "http_failed",
+     "label": "Needs review",
+     "hits": 5,
+     "note": null
+    }
+   ],
+   "trace_lines": 1,
+   "trace_file": "results/c2/trace_C2_E2V_stage1_PBC03_vertex_gemini-2.5-flash.jsonl",
+   "note": "Stored record. Replay is not live. A 404 attempt is a failed call, not a model result."
+  },
+  {
+   "file": "results/c2/run_C2_E2V_stage1_PBC03_vertex_gemini-3.5-flash-lite.json",
+   "sha256": "6191621a41728b9178d5620b4fa96672785b307390c62319e911fa0777fd3062",
+   "model": "vertex_ai/gemini-3.5-flash-lite",
+   "run_status": "incomplete",
+   "accounting": {
+    "logical_calls": 1,
+    "http_requests": 1,
+    "http_ok": 0,
+    "http_failed": 1,
+    "retries": 0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "provider_cost_usd_reported": null
+   },
+   "spec_hash": "88607d9a79a4",
+   "evaluation_class": "new_vertex_gemini_evaluation",
+   "questions": [
+    {
+     "id": "PBC-03",
+     "exec_status": "http_failed",
+     "label": "Needs review",
+     "hits": 5,
+     "note": null
+    }
+   ],
+   "trace_lines": 1,
+   "trace_file": "results/c2/trace_C2_E2V_stage1_PBC03_vertex_gemini-3.5-flash-lite.jsonl",
+   "note": "Stored record. Replay is not live. A 404 attempt is a failed call, not a model result."
+  },
+  {
+   "file": "results/c2/run_C2_E2V_stage1_PBC03_vertex_gemini-3.5-flash-lite_global.json",
+   "sha256": "7cb5b82636afa45bd94ef5243924fa7832ff9b360e40b04885999222f1ef3ac5",
+   "model": "vertex_ai/gemini-3.5-flash-lite",
+   "run_status": "complete",
+   "accounting": {
+    "logical_calls": 1,
+    "http_requests": 1,
+    "http_ok": 1,
+    "http_failed": 0,
+    "retries": 0,
+    "prompt_tokens": 6046,
+    "completion_tokens": 1703,
+    "provider_cost_usd_reported": null
+   },
+   "spec_hash": "88607d9a79a4",
+   "evaluation_class": "new_vertex_gemini_evaluation",
+   "questions": [
+    {
+     "id": "PBC-03",
+     "exec_status": "answered",
+     "label": "Found",
+     "hits": 5,
+     "note": null
+    }
+   ],
+   "trace_lines": 1,
+   "trace_file": "results/c2/trace_C2_E2V_stage1_PBC03_vertex_gemini-3.5-flash-lite_global.jsonl",
+   "note": "Stored record. Replay is not live. A 404 attempt is a failed call, not a model result."
+  }
+ ],
+ "human_evaluation": "none yet",
+ "accuracy": "not reported: gold labels pending"
+}

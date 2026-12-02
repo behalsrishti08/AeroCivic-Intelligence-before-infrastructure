@@ -1,0 +1,492 @@
+{
+ "kind": "corpus_capture_priority",
+ "unresolved_targets": 89,
+ "by_tier": {
+  "local code (same jurisdiction)": 56,
+  "Florida statute (state)": 31,
+  "federal regulation": 2
+ },
+ "capture_next": [
+  {
+   "target": "Article 2.B",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 21,
+   "mentions": 24,
+   "pages": [
+    [
+     "pbc_article4",
+     10
+    ],
+    [
+     "pbc_article4",
+     12
+    ],
+    [
+     "pbc_article4",
+     17
+    ],
+    [
+     "pbc_article4",
+     21
+    ],
+    [
+     "pbc_article4",
+     23
+    ],
+    [
+     "pbc_article4",
+     24
+    ]
+   ]
+  },
+  {
+   "target": "Article 2.C",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 14,
+   "mentions": 16,
+   "pages": [
+    [
+     "pbc_article4",
+     10
+    ],
+    [
+     "pbc_article4",
+     11
+    ],
+    [
+     "pbc_article4",
+     17
+    ],
+    [
+     "pbc_article4",
+     18
+    ],
+    [
+     "pbc_article4",
+     21
+    ],
+    [
+     "pbc_article4",
+     24
+    ]
+   ]
+  },
+  {
+   "target": "Article 5.E",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 12,
+   "mentions": 18,
+   "pages": [
+    [
+     "pbc_article4",
+     32
+    ],
+    [
+     "pbc_article4",
+     46
+    ],
+    [
+     "pbc_article4",
+     48
+    ],
+    [
+     "pbc_article4",
+     59
+    ],
+    [
+     "pbc_article4",
+     60
+    ],
+    [
+     "pbc_article4",
+     95
+    ]
+   ]
+  },
+  {
+   "target": "Article 7.C",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 11,
+   "mentions": 14,
+   "pages": [
+    [
+     "pbc_article4",
+     43
+    ],
+    [
+     "pbc_article4",
+     44
+    ],
+    [
+     "pbc_article4",
+     105
+    ],
+    [
+     "pbc_article4",
+     106
+    ],
+    [
+     "pbc_article4",
+     107
+    ],
+    [
+     "pbc_article4",
+     115
+    ]
+   ]
+  },
+  {
+   "target": "Table 3.B.14.E",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 11,
+   "mentions": 11,
+   "pages": [
+    [
+     "pbc_article4",
+     19
+    ],
+    [
+     "pbc_article4",
+     46
+    ],
+    [
+     "pbc_article4",
+     49
+    ],
+    [
+     "pbc_article4",
+     56
+    ],
+    [
+     "pbc_article4",
+     57
+    ],
+    [
+     "pbc_article4",
+     58
+    ]
+   ]
+  },
+  {
+   "target": "Chapter 62",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 9,
+   "mentions": 12,
+   "pages": [
+    [
+     "pbc_article4",
+     106
+    ],
+    [
+     "pbc_article4",
+     119
+    ],
+    [
+     "pbc_article4",
+     120
+    ],
+    [
+     "pbc_article4",
+     121
+    ],
+    [
+     "pbc_article4",
+     131
+    ],
+    [
+     "pbc_article4",
+     170
+    ]
+   ]
+  },
+  {
+   "target": "Article 7",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 9,
+   "mentions": 11,
+   "pages": [
+    [
+     "pbc_article4",
+     44
+    ],
+    [
+     "pbc_article4",
+     49
+    ],
+    [
+     "pbc_article4",
+     88
+    ],
+    [
+     "pbc_article4",
+     108
+    ],
+    [
+     "pbc_article4",
+     109
+    ],
+    [
+     "pbc_article4",
+     111
+    ]
+   ]
+  },
+  {
+   "target": "Article 3.B",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 9,
+   "mentions": 9,
+   "pages": [
+    [
+     "pbc_article4",
+     9
+    ],
+    [
+     "pbc_article4",
+     12
+    ],
+    [
+     "pbc_article4",
+     35
+    ],
+    [
+     "pbc_article4",
+     36
+    ],
+    [
+     "pbc_article4",
+     37
+    ],
+    [
+     "pbc_article4",
+     43
+    ]
+   ]
+  },
+  {
+   "target": "Article 5.B",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 8,
+   "mentions": 10,
+   "pages": [
+    [
+     "pbc_article4",
+     11
+    ],
+    [
+     "pbc_article4",
+     57
+    ],
+    [
+     "pbc_article4",
+     62
+    ],
+    [
+     "pbc_article4",
+     105
+    ],
+    [
+     "pbc_article4",
+     110
+    ],
+    [
+     "pbc_article4",
+     111
+    ]
+   ]
+  },
+  {
+   "target": "Article 6",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 7,
+   "mentions": 7,
+   "pages": [
+    [
+     "pbc_article4",
+     28
+    ],
+    [
+     "pbc_article4",
+     67
+    ],
+    [
+     "pbc_article4",
+     69
+    ],
+    [
+     "pbc_article4",
+     84
+    ],
+    [
+     "pbc_article4",
+     112
+    ],
+    [
+     "pbc_article4",
+     148
+    ]
+   ]
+  },
+  {
+   "target": "F.S. § 419.001",
+   "tier": "Florida statute (state)",
+   "availability": "external_not_captured",
+   "depends_pages": 6,
+   "mentions": 11,
+   "pages": [
+    [
+     "pbc_article4",
+     15
+    ],
+    [
+     "pbc_article4",
+     17
+    ],
+    [
+     "pbc_article4",
+     18
+    ],
+    [
+     "pbc_article4",
+     23
+    ],
+    [
+     "pbc_article4",
+     24
+    ],
+    [
+     "pbc_article4",
+     25
+    ]
+   ]
+  },
+  {
+   "target": "Article 2",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 6,
+   "mentions": 6,
+   "pages": [
+    [
+     "pbc_article4",
+     33
+    ],
+    [
+     "pbc_article4",
+     39
+    ],
+    [
+     "pbc_article4",
+     76
+    ],
+    [
+     "pbc_article4",
+     126
+    ],
+    [
+     "pbc_article4",
+     150
+    ],
+    [
+     "pbc_article4",
+     164
+    ]
+   ]
+  },
+  {
+   "target": "Article 5",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 5,
+   "mentions": 5,
+   "pages": [
+    [
+     "pbc_article4",
+     66
+    ],
+    [
+     "pbc_article4",
+     69
+    ],
+    [
+     "pbc_article4",
+     88
+    ],
+    [
+     "pbc_article4",
+     123
+    ],
+    [
+     "pbc_article4",
+     150
+    ]
+   ]
+  },
+  {
+   "target": "Table 3.D.1.A",
+   "tier": "local code (same jurisdiction)",
+   "availability": "not_captured",
+   "depends_pages": 5,
+   "mentions": 5,
+   "pages": [
+    [
+     "pbc_article4",
+     115
+    ],
+    [
+     "pbc_article4",
+     122
+    ],
+    [
+     "pbc_article4",
+     123
+    ],
+    [
+     "pbc_article4",
+     126
+    ],
+    [
+     "pbc_article4",
+     202
+    ]
+   ]
+  },
+  {
+   "target": "F.S. § 397.487",
+   "tier": "Florida statute (state)",
+   "availability": "external_not_captured",
+   "depends_pages": 4,
+   "mentions": 6,
+   "pages": [
+    [
+     "pbc_article4",
+     17
+    ],
+    [
+     "pbc_article4",
+     21
+    ],
+    [
+     "pbc_article4",
+     22
+    ],
+    [
+     "pbc_article4",
+     24
+    ]
+   ]
+  }
+ ],
+ "completeness": "not claimed (X-v1 regex index)",
+ "meaning": "Targets cited from captured pages but not captured, ranked by how many captured pages cite them. Capturing the top items closes the most dangling references."
+}

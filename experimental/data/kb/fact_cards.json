@@ -1,0 +1,45 @@
+{
+ "note": "Hand-written fact cards, each from a source read in this project. Shared by every evaluation condition that retrieves.",
+ "cards": [
+  {
+   "id": "fdot-bp-2charger",
+   "source_id": "fdot-business-plan",
+   "jurisdiction": "Florida",
+   "text": "FDOT AAM Business Plan (Nov 2025), table 'Assumed Power Requirements for 2-Charger Vertiport': total 1,223 kW; the eVTOL charging line is 700 kW for two simultaneous chargers; the source states no per-charger rating. Actual needs depend on manufacturer specifications and owner/operator needs.",
+   "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/aviation/aam/fdot-aam-business-plan-_nov_2025_final.pdf",
+   "verified": "2026-11-28 (rows re-added)"
+  },
+  {
+   "id": "fdot-bp-1mw",
+   "source_id": "fdot-business-plan",
+   "jurisdiction": "Florida",
+   "text": "FDOT AAM Business Plan (Nov 2025): at least 1 megawatt power supply (and potentially higher) should be planned for vertiports. This is a planning statement, not a requirement.",
+   "url": "https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/aviation/aam/fdot-aam-business-plan-_nov_2025_final.pdf",
+   "verified": "2026-11-28"
+  },
+  {
+   "id": "beta-charge-cube",
+   "source_id": "beta-spec",
+   "jurisdiction": "United States",
+   "text": "BETA Technologies Charge Cube: 320 kW per the manufacturer specification table; marketing and press material cite 350 kW, which the vendor does not explain. Mini Cube: 40/65 kW.",
+   "url": "",
+   "verified": "data/kb/aircraft_charging.json (2026-11-28)"
+  },
+  {
+   "id": "faa-draft-ac",
+   "source_id": "faa-ac-150-5390-4",
+   "jurisdiction": "United States",
+   "text": "FAA draft Advisory Circular 150/5390-4 (vertical flight aircraft infrastructure design) is a DRAFT, not a requirement. The FAA AAM infrastructure page (last updated 2026-10-23) states a comment deadline of 2027-01-11.",
+   "url": "",
+   "verified": "read 2026-11-28"
+  },
+  {
+   "id": "faa-eb105a-current",
+   "source_id": "faa-eb105a",
+   "jurisdiction": "United States",
+   "text": "FAA Engineering Brief 105A (vertiport design) remains the current FAA vertiport guidance until a final advisory circular is published; the draft AC 150/5390-4 is not a requirement.",
+   "url": "",
+   "verified": "read 2026-11-28"
+  }
+ ]
+}

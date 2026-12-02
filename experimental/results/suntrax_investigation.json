@@ -1,0 +1,658 @@
+{
+ "kind": "decision_impact",
+ "conceptual": true,
+ "jurisdiction": "Polk County",
+ "jurisdiction_basis": "resolved_by_boundary",
+ "resolution": {
+  "point": {
+   "lat": 28.10376,
+   "lon": -81.88522
+  },
+  "limitations": [
+   "U.S. Census Bureau boundaries are statistical/legal-area approximations at the stated vintage; annexations after that date are not reflected, and Census place boundaries are not a substitute for a city's or county's own jurisdiction record.",
+   "Resolution identifies the geographic area only. It does not say which code applies to a proposed use, and it makes no determination."
+  ],
+  "status": "resolved",
+  "county": "Polk County",
+  "municipality": null,
+  "unincorporated": true,
+  "applicable_local": "Polk County",
+  "also_consider": [],
+  "doc_jurisdiction": null,
+  "corpus_coverage": "No local code documents are captured for Polk County: this is an evidence gap, not an absence of rules.",
+  "basis": "point-in-polygon",
+  "datasets": {
+   "counties": {
+    "source": "U.S. Census Bureau TIGERweb",
+    "layer_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/State_County/MapServer/1",
+    "retrieved_at": "2026-11-28T03:40:14Z",
+    "service_description": "States and Counties (or statistically equivalent entities)",
+    "simplification_deg": 0.0005,
+    "features": 67,
+    "licence": "public domain (U.S. government work)",
+    "limitation": "Statistical/legal-area approximations at the service's stated vintage; annexations since then are not reflected."
+   },
+   "places": {
+    "source": "U.S. Census Bureau TIGERweb",
+    "layer_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+    "retrieved_at": "2026-11-28T03:40:14Z",
+    "service_description": "Estates, County Subdivisions, Subbarrios, Consolidated Cities, Incorporated Places, and Census Designated Places",
+    "simplification_deg": 0.0005,
+    "features": 411,
+    "licence": "public domain (U.S. government work)",
+    "limitation": "Statistical/legal-area approximations at the service's stated vintage; annexations since then are not reflected."
+   }
+  }
+ },
+ "changed": [
+  {
+   "key": "pads",
+   "from_": 1,
+   "to": 4
+  }
+ ],
+ "baseline": {
+  "assumptions": {
+   "aircraft_class": "generic eVTOL, small",
+   "pads": 1,
+   "charging_units": 2,
+   "terminal": true
+  },
+  "brief_sha256": "45656ee3a11dca111d3405df62a3b85e10873703640932842f44fc95cbadf8b5",
+  "summary": {
+   "issues": 11,
+   "captured_pages": 0,
+   "identified_sources": 17,
+   "missing_items": 11,
+   "potential_interactions": 11
+  }
+ },
+ "after": {
+  "assumptions": {
+   "aircraft_class": "generic eVTOL, small",
+   "pads": 4,
+   "charging_units": 2,
+   "terminal": true
+  },
+  "brief_sha256": "4990d348fac727557af4cf8fcd5ac08cef88d077a63650ddcb08853dc76f2bfd",
+  "summary": {
+   "issues": 11,
+   "captured_pages": 0,
+   "identified_sources": 17,
+   "missing_items": 11,
+   "potential_interactions": 11
+  }
+ },
+ "findings": [
+  {
+   "issue_id": "design-criteria",
+   "issue": "Vertiport design criteria versus the assumed aircraft and pads",
+   "stakeholders": [
+    "faa",
+    "suntrax",
+    "local"
+   ],
+   "changes": [
+    {
+     "change": "pads",
+     "from_": 1,
+     "to": 4
+    }
+   ],
+   "basis": "derived",
+   "why_it_matters": "More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 3 stakeholder perspective(s) and feeds 1 downstream step(s).",
+   "evidence_before": {
+    "captured": 0,
+    "identified": 2,
+    "official_captured": 0,
+    "missing": 1,
+    "questions": 2,
+    "map_facts": 0
+   },
+   "evidence_after": {
+    "captured": 0,
+    "identified": 2,
+    "official_captured": 0,
+    "missing": 1,
+    "questions": 2,
+    "map_facts": 0
+   },
+   "supports": [
+    {
+     "kind": "official_source",
+     "id": "faa-eb105a",
+     "title": "Engineering Brief 105A, Vertiport Design (supplement to AC 150/5390-2D)",
+     "url": "https://www.faa.gov/airports/engineering/engineering_briefs/eb_105a_vertiports",
+     "tier": "identified"
+    },
+    {
+     "kind": "official_source",
+     "id": "suntrax-fdot",
+     "title": "News release, SunTrax (10 Aug 2026)",
+     "url": "https://www.fdot.gov/info/co/news/2026/08102026",
+     "tier": "identified"
+    },
+    {
+     "kind": "map_fact",
+     "layer": "faa_class_airspace",
+     "status": "not_loaded"
+    }
+   ],
+   "new_questions": [
+    "Which design criteria apply to the assumed aircraft class and number of pads?",
+    "What test data from AAM test operations could inform dimensions, and is any of it public?"
+   ],
+   "downstream": [
+    {
+     "source": "design-criteria",
+     "target": "landing-area-notice",
+     "relation": "informs",
+     "basis": "derived"
+    }
+   ],
+   "review_flags": [
+    "requires human review",
+    "no local-code pages captured for Polk County",
+    "official sources identified but not read by the tool",
+    "potential conflict to reconcile"
+   ]
+  },
+  {
+   "issue_id": "airspace-notice",
+   "issue": "Airspace notice for the structures and aircraft operations",
+   "stakeholders": [
+    "faa",
+    "local"
+   ],
+   "changes": [
+    {
+     "change": "pads",
+     "from_": 1,
+     "to": 4
+    }
+   ],
+   "basis": "derived",
+   "why_it_matters": "More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 2 stakeholder perspective(s).",
+   "evidence_before": {
+    "captured": 0,
+    "identified": 2,
+    "official_captured": 0,
+    "missing": 1,
+    "questions": 2,
+    "map_facts": 0
+   },
+   "evidence_after": {
+    "captured": 0,
+    "identified": 2,
+    "official_captured": 0,
+    "missing": 1,
+    "questions": 2,
+    "map_facts": 0
+   },
+   "supports": [
+    {
+     "kind": "official_source",
+     "id": "faa-7460",
+     "title": "Form 7460-1, Notice of Proposed Construction or Alteration (14 CFR Part 77)",
+     "url": "https://www.faa.gov/documentLibrary/media/Form/FAA_7460-1.pdf",
+     "tier": "identified"
+    },
+    {
+     "kind": "official_source",
+     "id": "faa-pham-11-2",
+     "title": "Evaluating Aeronautical Effect, new airport proposals",
+     "url": "https://www.faa.gov/air_traffic/publications/atpubs/pham_html/chap11_section_2.html",
+     "tier": "identified"
+    },
+    {
+     "kind": "map_fact",
+     "layer": "faa_class_airspace",
+     "status": "not_loaded"
+    },
+    {
+     "kind": "map_fact",
+     "layer": "fdot_aviation_inventory",
+     "status": "not_integrated"
+    }
+   ],
+   "new_questions": [
+    "Which structures, heights and locations would require a Part 77 notice, and with what lead time?",
+    "Does local code reference or require the federal notice?"
+   ],
+   "downstream": [],
+   "review_flags": [
+    "requires human review",
+    "no local-code pages captured for Polk County",
+    "official sources identified but not read by the tool"
+   ]
+  },
+  {
+   "issue_id": "ground-access",
+   "issue": "Ground access, parking and connection to the road network",
+   "stakeholders": [
+    "fdot",
+    "local"
+   ],
+   "changes": [
+    {
+     "change": "pads",
+     "from_": 1,
+     "to": 4
+    }
+   ],
+   "basis": "derived",
+   "why_it_matters": "More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 2 stakeholder perspective(s) and feeds 1 downstream step(s).",
+   "evidence_before": {
+    "captured": 0,
+    "identified": 2,
+    "official_captured": 0,
+    "missing": 1,
+    "questions": 2,
+    "map_facts": 0
+   },
+   "evidence_after": {
+    "captured": 0,
+    "identified": 2,
+    "official_captured": 0,
+    "missing": 1,
+    "questions": 2,
+    "map_facts": 0
+   },
+   "supports": [
+    {
+     "kind": "official_source",
+     "id": "fdot-aam",
+     "title": "Advanced Air Mobility (resources page)",
+     "url": "https://fdot.gov/aviation/advanced-air-mobility",
+     "tier": "identified"
+    },
+    {
+     "kind": "official_source",
+     "id": "fdot-business-plan",
+     "title": "AAM Business Plan (Nov 2025)",
+     "url": "https://fdot.gov/aviation/advanced-air-mobility",
+     "tier": "identified"
+    },
+    {
+     "kind": "map_fact",
+     "layer": "census_bg",
+     "status": "not_loaded"
+    },
+    {
+     "kind": "map_fact",
+     "layer": "census_roads",
+     "status": "not_loaded"
+    }
+   ],
+   "new_questions": [
+    "Which road authority would review access, and what local access standards apply?",
+    "How would passengers connect to existing transit?"
+   ],
+   "downstream": [
+    {
+     "source": "ground-access",
+     "target": "land-use",
+     "relation": "depends_on",
+     "basis": "derived"
+    }
+   ],
+   "review_flags": [
+    "requires human review",
+    "no local-code pages captured for Polk County",
+    "official sources identified but not read by the tool"
+   ]
+  },
+  {
+   "issue_id": "noise-environment",
+   "issue": "Noise and environmental considerations",
+   "stakeholders": [
+    "local",
+    "faa",
+    "suntrax"
+   ],
+   "changes": [
+    {
+     "change": "pads",
+     "from_": 1,
+     "to": 4
+    }
+   ],
+   "basis": "derived",
+   "why_it_matters": "More pads change facility size, operations count and traffic; the notice, design criteria, access and noise questions all depend on them. It touches 3 stakeholder perspective(s).",
+   "evidence_before": {
+    "captured": 0,
+    "identified": 1,
+    "official_captured": 0,
+    "missing": 1,
+    "questions": 2,
+    "map_facts": 0
+   },
+   "evidence_after": {
+    "captured": 0,
+    "identified": 1,
+    "official_captured": 0,
+    "missing": 1,
+    "questions": 2,
+    "map_facts": 0
+   },
+   "supports": [
+    {
+     "kind": "official_source",
+     "id": "suntrax-usdot",
+     "title": "Secretary tours SunTrax (Aug 2026)",
+     "url": "https://www.transportation.gov/briefing-room/driving-news-trumps-transportation-secretary-sean-p-duffy-tours-suntrax-highlight-how",
+     "tier": "identified"
+    },
+    {
+     "kind": "map_fact",
+     "layer": "nwi",
+     "status": "not_loaded"
+    },
+    {
+     "kind": "map_fact",
+     "layer": "census_bg",
+     "status": "not_loaded"
+    }
+   ],
+   "new_questions": [
+    "Which noise or environmental provisions apply, and is any federal environmental review expected?",
+    "Will AAM test operations produce measured noise data usable for planning?"
+   ],
+   "downstream": [],
+   "review_flags": [
+    "requires human review",
+    "no local-code pages captured for Polk County",
+    "official sources identified but not read by the tool"
+   ]
+  }
+ ],
+ "stakeholders": {
+  "suntrax": {
+   "issues": [
+    "Vertiport design criteria versus the assumed aircraft and pads",
+    "Noise and environmental considerations"
+   ],
+   "questions": 4
+  },
+  "faa": {
+   "issues": [
+    "Vertiport design criteria versus the assumed aircraft and pads",
+    "Airspace notice for the structures and aircraft operations",
+    "Noise and environmental considerations"
+   ],
+   "questions": 6
+  },
+  "fdot": {
+   "issues": [
+    "Ground access, parking and connection to the road network"
+   ],
+   "questions": 2
+  },
+  "local": {
+   "issues": [
+    "Vertiport design criteria versus the assumed aircraft and pads",
+    "Airspace notice for the structures and aircraft operations",
+    "Ground access, parking and connection to the road network",
+    "Noise and environmental considerations"
+   ],
+   "questions": 8
+  }
+ },
+ "reinvestigation": {
+  "pads": {
+   "status": "evidence_gap",
+   "reason": "No local-code documents are captured for Polk County; nothing was searched in another jurisdiction.",
+   "pages": [],
+   "gaps": [
+    {
+     "code": "no_documents_captured",
+     "jurisdiction": "Polk County"
+    }
+   ],
+   "steps": 0,
+   "llm_calls": 0,
+   "engine": null,
+   "question": "number of landing pads or landing areas at one heliport or vertiport, spacing and capacity"
+  }
+ },
+ "official_search": {
+  "pads": {
+   "state": "no_official_documents_ingested",
+   "hits": 0
+  }
+ },
+ "conflicts": [
+  {
+   "id": "guidance-vs-binding",
+   "text": "FAA presents EB 105A as non-binding guidance with voluntary conformity, so a local code that adopts, ignores or restates it creates a place where requirements may diverge.",
+   "basis": "documented",
+   "limits": "Whether any local code references EB 105A is not established.",
+   "status": "potential conflict to reconcile; not a finding"
+  }
+ ],
+ "action_register": [
+  {
+   "id": "airspace-notice#1",
+   "issue_id": "airspace-notice",
+   "issue": "Airspace notice for the structures and aircraft operations",
+   "action": "Read the retrieved local pages on height and airport compatibility.",
+   "suggested_categories": [
+    "federal aviation authority",
+    "local government or industry"
+   ],
+   "assigned_to": null,
+   "assignment_note": "Suggested categories only. Nobody has been assigned or asked.",
+   "status": "open",
+   "review": "unreviewed",
+   "origin": "standing action on an affected issue"
+  },
+  {
+   "id": "airspace-notice#2",
+   "issue_id": "airspace-notice",
+   "issue": "Airspace notice for the structures and aircraft operations",
+   "action": "Identify the Part 77 criteria that apply to the real site once it exists (not to this conceptual one).",
+   "suggested_categories": [
+    "federal aviation authority",
+    "local government or industry"
+   ],
+   "assigned_to": null,
+   "assignment_note": "Suggested categories only. Nobody has been assigned or asked.",
+   "status": "open",
+   "review": "unreviewed",
+   "origin": "standing action on an affected issue"
+  },
+  {
+   "id": "airspace-notice#3",
+   "issue_id": "airspace-notice",
+   "issue": "Airspace notice for the structures and aircraft operations",
+   "action": "Ask the FAA Airports district office how it would treat a proposal of this kind.",
+   "suggested_categories": [
+    "federal aviation authority",
+    "local government or industry"
+   ],
+   "assigned_to": null,
+   "assignment_note": "Suggested categories only. Nobody has been assigned or asked.",
+   "status": "open",
+   "review": "unreviewed",
+   "origin": "standing action on an affected issue"
+  },
+  {
+   "id": "design-criteria#1",
+   "issue_id": "design-criteria",
+   "issue": "Vertiport design criteria versus the assumed aircraft and pads",
+   "action": "Ingest EB 105A into the corpus so its provisions can be searched and cited.",
+   "suggested_categories": [
+    "federal aviation authority",
+    "research / testing body",
+    "local government or industry"
+   ],
+   "assigned_to": null,
+   "assignment_note": "Suggested categories only. Nobody has been assigned or asked.",
+   "status": "open",
+   "review": "unreviewed",
+   "origin": "standing action on an affected issue"
+  },
+  {
+   "id": "design-criteria#2",
+   "issue_id": "design-criteria",
+   "issue": "Vertiport design criteria versus the assumed aircraft and pads",
+   "action": "Ask SunTrax whether any test findings relevant to pad size or approach paths are publishable.",
+   "suggested_categories": [
+    "federal aviation authority",
+    "research / testing body",
+    "local government or industry"
+   ],
+   "assigned_to": null,
+   "assignment_note": "Suggested categories only. Nobody has been assigned or asked.",
+   "status": "open",
+   "review": "unreviewed",
+   "origin": "standing action on an affected issue"
+  },
+  {
+   "id": "noise-environment#1",
+   "issue_id": "noise-environment",
+   "issue": "Noise and environmental considerations",
+   "action": "Read the retrieved noise pages.",
+   "suggested_categories": [
+    "local government or industry",
+    "federal aviation authority",
+    "research / testing body"
+   ],
+   "assigned_to": null,
+   "assignment_note": "Suggested categories only. Nobody has been assigned or asked.",
+   "status": "open",
+   "review": "unreviewed",
+   "origin": "standing action on an affected issue"
+  },
+  {
+   "id": "noise-environment#2",
+   "issue_id": "noise-environment",
+   "issue": "Noise and environmental considerations",
+   "action": "Ask SunTrax about publishable noise measurements.",
+   "suggested_categories": [
+    "local government or industry",
+    "federal aviation authority",
+    "research / testing body"
+   ],
+   "assigned_to": null,
+   "assignment_note": "Suggested categories only. Nobody has been assigned or asked.",
+   "status": "open",
+   "review": "unreviewed",
+   "origin": "standing action on an affected issue"
+  },
+  {
+   "id": "ground-access#1",
+   "issue_id": "ground-access",
+   "issue": "Ground access, parking and connection to the road network",
+   "action": "Identify the road authority at the real site.",
+   "suggested_categories": [
+    "state transportation planning",
+    "local government or industry"
+   ],
+   "assigned_to": null,
+   "assignment_note": "Suggested categories only. Nobody has been assigned or asked.",
+   "status": "open",
+   "review": "unreviewed",
+   "origin": "standing action on an affected issue"
+  },
+  {
+   "id": "ground-access#2",
+   "issue_id": "ground-access",
+   "issue": "Ground access, parking and connection to the road network",
+   "action": "Capture the local access and parking provisions.",
+   "suggested_categories": [
+    "state transportation planning",
+    "local government or industry"
+   ],
+   "assigned_to": null,
+   "assignment_note": "Suggested categories only. Nobody has been assigned or asked.",
+   "status": "open",
+   "review": "unreviewed",
+   "origin": "standing action on an affected issue"
+  },
+  {
+   "id": "change#pads",
+   "issue_id": null,
+   "issue": "change: pads",
+   "action": "Re-check the landing-area notice, design-criteria and ground-access questions for the new pad count",
+   "suggested_categories": [
+    "federal aviation authority",
+    "local government or industry",
+    "research / testing body",
+    "state transportation planning"
+   ],
+   "assigned_to": null,
+   "assignment_note": "Suggested categories only; nobody assigned or contacted.",
+   "status": "open",
+   "review": "unreviewed",
+   "origin": "raised by the change"
+  },
+  {
+   "id": "conflict#guidance-vs-binding",
+   "issue_id": null,
+   "issue": "potential conflict",
+   "action": "Search the local code for references to FAA engineering briefs or design guidance.",
+   "suggested_categories": [
+    "federal aviation authority",
+    "local government or industry"
+   ],
+   "assigned_to": null,
+   "assignment_note": "Suggested categories only.",
+   "status": "open",
+   "review": "unreviewed",
+   "origin": "potential conflict"
+  }
+ ],
+ "human_review": [
+  {
+   "finding": "Vertiport design criteria versus the assumed aircraft and pads",
+   "flags": [
+    "requires human review",
+    "no local-code pages captured for Polk County",
+    "official sources identified but not read by the tool",
+    "potential conflict to reconcile"
+   ]
+  },
+  {
+   "finding": "Airspace notice for the structures and aircraft operations",
+   "flags": [
+    "requires human review",
+    "no local-code pages captured for Polk County",
+    "official sources identified but not read by the tool"
+   ]
+  },
+  {
+   "finding": "Ground access, parking and connection to the road network",
+   "flags": [
+    "requires human review",
+    "no local-code pages captured for Polk County",
+    "official sources identified but not read by the tool"
+   ]
+  },
+  {
+   "finding": "Noise and environmental considerations",
+   "flags": [
+    "requires human review",
+    "no local-code pages captured for Polk County",
+    "official sources identified but not read by the tool"
+   ]
+  }
+ ],
+ "dependency_graph": {
+  "counts": {
+   "nodes": 15,
+   "edges": 38,
+   "documented": 2,
+   "hypothesis": 3
+  }
+ },
+ "determination": "none: lists what moved, why, what supports it and what a human must check. No suitability, compliance, safety, feasibility or approval finding. Dimensions and layouts are illustrative.",
+ "limitations": [
+  "Trigger rules are authored by the AeroCivic team; 'hypothesis' rows are prompts.",
+  "Reinvestigation retrieves pages; it does not read or apply them.",
+  "Local-code evidence exists for: Palm Beach.",
+  "Federal and state sources are identified, and ingested only where the corpus manifest says so."
+ ],
+ "human_reviewed": false,
+ "sha256": "b76430680e2b2775998d8de137952b75b7547fd56ce400ee72c6e9ee04bfae49"
+}

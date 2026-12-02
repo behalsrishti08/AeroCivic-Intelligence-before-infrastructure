@@ -1,0 +1,32 @@
+{
+ "report": "retrieval-reuse verification",
+ "synthetic": false,
+ "synthetic_notice": null,
+ "files": {
+  "c2": {
+   "path": "results/c2/run_C2_dev10_google_gemini-2.5-flash.json",
+   "sha256": "50645a6557b400c8363400d0e57f2729208880af9005c77461867e332834a4f2"
+  },
+  "source": {
+   "path": "results/run_C.json",
+   "sha256": "cc784f80ace00d63fcab60b4842fda6692efdffb04935baa4e9adaf2ca18878a"
+  },
+  "b2": {
+   "path": "results/run_B2_bge.json",
+   "sha256": "bbc42cedfd6e2ef3a796987922fc48940bd29c37f011fbf0268f127d0c5b9300"
+  },
+  "passages": {
+   "path": "results/passages.jsonl",
+   "sha256": "a13a147fed40ab6356337c92391c0179312e66d0aeb1cf5d6fbfa3c6c14b5414"
+  }
+ },
+ "questions_with_hits_compared": 10,
+ "hits_compared": 50,
+ "differences": [],
+ "notes": [
+  "B2 snippets are evidence-centred windows and C snippets are page starts by design; snippets are compared with the source C run only",
+  "source C run and B2 run share the same juris hash"
+ ],
+ "identical": true,
+ "scope": "retrieval inputs only (ordered pages, scores/ranks, snippet, page-text hash); says nothing about answer quality"
+}

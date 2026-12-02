@@ -1,0 +1,306 @@
+{
+ "id": "org-questions",
+ "status": "Draft questions for the user to review. None has been sent. Placeholders are filled from the scenario; the energy figure is a planning illustration, not a design or a capacity.",
+ "questions": {
+  "utility": [
+   {
+    "q": "What capacity is available today on the feeder and substation that would serve this parcel, and what would an added peak load of about {peak_kw} kW (planning illustration from {chargers} charger(s); not a design) require?",
+    "considerations": [
+     "utility-interconnection"
+    ]
+   },
+   {
+    "q": "What is your process from application to energization for a load this size: studies, who pays, cost-sharing, and the typical elapsed time you are seeing for comparable requests?",
+    "considerations": [
+     "utility-interconnection"
+    ]
+   },
+   {
+    "q": "Does any large-load or commercial charging tariff, deposit or contract apply at this size, and what are its conditions?",
+    "considerations": [
+     "utility-interconnection",
+     "capital-cost"
+    ]
+   },
+   {
+    "q": "Are there other requests ahead of ours on this feeder that would change the available capacity?",
+    "considerations": [
+     "utility-interconnection"
+    ]
+   },
+   {
+    "q": "Would on-site storage or generation change what you would require us to connect, and what are your interconnection rules for it?",
+    "considerations": [
+     "onsite-storage",
+     "power-continuity"
+    ]
+   }
+  ],
+  "fdot_aviation": [
+   {
+    "q": "For a vertiport, which order will FDOT accept: local zoning first, or conditional local approval alongside the FAA determination and the site approval application?",
+    "considerations": [
+     "approval-ordering",
+     "fdot-site-approval"
+    ]
+   },
+   {
+    "q": "Do the steps on FDOT's airport/heliport page apply unchanged to a vertiport, and has anything changed since the 2024 Guidebook?",
+    "considerations": [
+     "fdot-site-approval",
+     "law-currency"
+    ]
+   },
+   {
+    "q": "Is a private-use vertiport registered and a public-use one licensed in the way the Guidebook describes, and what does the physical inspection check?",
+    "considerations": [
+     "fdot-site-approval"
+    ]
+   },
+   {
+    "q": "What is the typical processing time for a site approval order, and what most often delays applications?",
+    "considerations": [
+     "fdot-site-approval"
+    ]
+   },
+   {
+    "q": "Is this project eligible for FDOT funding or a public-private partnership under the 2026 act, and does eligibility depend on public use?",
+    "considerations": [
+     "financing-public-funding"
+    ]
+   },
+   {
+    "q": "Has FDOT adopted, or does it plan to adopt, a model vertiport siting code, and does it have any effect on local zoning for this project?",
+    "considerations": [
+     "law-currency",
+     "zoning-land-use"
+    ]
+   }
+  ],
+  "faa_adoro": [
+   {
+    "q": "Is this site treated as off-airport (Form 7480-1) or on-airport (Form 7460-1 with a layout plan update), and what is the current review time you are seeing?",
+    "considerations": [
+     "faa-airspace-notice",
+     "airport-integration"
+    ]
+   },
+   {
+    "q": "Should design start from EB 105A now, given the draft advisory circular that would replace it, and how will pending designs be treated when the circular is final?",
+    "considerations": [
+     "design-criteria",
+     "law-currency"
+    ]
+   },
+   {
+    "q": "Do the {chargers} charger(s) need their own airspace review, and is there interim siting guidance for charging beyond EB 105A?",
+    "considerations": [
+     "charging-standards-permits"
+    ]
+   },
+   {
+    "q": "Is there an FAA action or federal funding in this project that would trigger environmental review?",
+    "considerations": [
+     "federal-environmental-review"
+    ]
+   },
+   {
+    "q": "Are there known obstacles or procedures near this point that you would flag early?",
+    "considerations": [
+     "obstacles-airspace"
+    ]
+   }
+  ],
+  "local_planning": [
+   {
+    "q": "How does the code classify a vertiport or heliport in this district (permitted, conditional, prohibited), and has the code been amended for vertiports?",
+    "considerations": [
+     "zoning-land-use"
+    ]
+   },
+   {
+    "q": "What is the application, notice and hearing sequence, who must be notified, and what is the usual elapsed time?",
+    "considerations": [
+     "public-engagement",
+     "zoning-land-use"
+    ]
+   },
+   {
+    "q": "Will you accept an approval that is conditional on the FAA determination and the FDOT site approval?",
+    "considerations": [
+     "approval-ordering"
+    ]
+   },
+   {
+    "q": "Which noise measure and threshold does the review use, and what data would you want from the aircraft maker?",
+    "considerations": [
+     "noise-compatibility"
+    ]
+   },
+   {
+    "q": "Is the use consistent with the comprehensive plan and any special district on this parcel?",
+    "considerations": [
+     "zoning-land-use",
+     "surrounding-uses"
+    ]
+   }
+  ],
+  "local_building_fire": [
+   {
+    "q": "Which fire and electrical codes do you apply to aircraft charging and battery storage, and what plan review do you require?",
+    "considerations": [
+     "battery-fire-response",
+     "charging-standards-permits",
+     "onsite-storage"
+    ]
+   },
+   {
+    "q": "What documents would you like the fire service to receive before opening (layout, access, shutdown procedures)?",
+    "considerations": [
+     "battery-fire-response"
+    ]
+   },
+   {
+    "q": "What is the permit list, fee schedule and review time for the pads, chargers and any terminal?",
+    "considerations": [
+     "local-building-permits"
+    ]
+   },
+   {
+    "q": "Is the parcel in a flood hazard area and what floor or equipment elevation rules apply?",
+    "considerations": [
+     "hurricane-flood"
+    ]
+   }
+  ],
+  "emergency_services": [
+   {
+    "q": "What response capability, access and water supply exist near this site, and how do you handle lithium-ion battery incidents today?",
+    "considerations": [
+     "battery-fire-response"
+    ]
+   },
+   {
+    "q": "What pre-incident planning or training would you need from the operator?",
+    "considerations": [
+     "battery-fire-response",
+     "site-hazard-analysis"
+    ]
+   }
+  ],
+  "wmd_dep": [
+   {
+    "q": "For this parcel size and impervious area, which Environmental Resource Permit tier applies, and is a wetland determination needed first?",
+    "considerations": [
+     "wetlands-stormwater"
+    ]
+   },
+   {
+    "q": "What is the typical review time and which pre-application meeting do you recommend?",
+    "considerations": [
+     "wetlands-stormwater"
+    ]
+   }
+  ],
+  "airport_sponsor": [
+   {
+    "q": "If this is on or near the airport, what must be updated (layout plan, hazard zoning) and how are operators and developers selected?",
+    "considerations": [
+     "airport-integration",
+     "operator-anchor"
+    ]
+   },
+   {
+    "q": "Would charging provided at the site be treated as open to all users, and what lease terms apply?",
+    "considerations": [
+     "charging-standards-permits",
+     "operator-anchor"
+    ]
+   }
+  ],
+  "site_owner": [
+   {
+    "q": "What rights does the lease or deed give for pads, chargers, storage, structural loads and emergency access, and who must consent?",
+    "considerations": [
+     "site-control"
+    ]
+   },
+   {
+    "q": "Are there restrictions or other tenants whose consent affects aircraft operations or noise?",
+    "considerations": [
+     "site-control",
+     "surrounding-uses"
+    ]
+   }
+  ],
+  "oem_operator": [
+   {
+    "q": "Which aircraft and dimensions should the pad design assume, and what are its charging standard, power and noise data?",
+    "considerations": [
+     "design-criteria",
+     "charging-standards-permits",
+     "noise-compatibility"
+    ]
+   },
+   {
+    "q": "What is the certification and delivery schedule for the aircraft that would use this site, and what does the operator need from the site (data links, security, automation)?",
+    "considerations": [
+     "aircraft-readiness",
+     "comms-data",
+     "security-cyber",
+     "automation-ops"
+    ]
+   },
+   {
+    "q": "What minimum traffic or tenancy would the operator commit to?",
+    "considerations": [
+     "operator-anchor",
+     "demand-business-case"
+    ]
+   }
+  ],
+  "insurer_broker": [
+   {
+    "q": "Can a facility like this be insured today, with what limits and exclusions, and what safety evidence would underwriters want first?",
+    "considerations": [
+     "insurance-liability"
+    ]
+   },
+   {
+    "q": "How are cyber and battery-fire exposures treated?",
+    "considerations": [
+     "insurance-liability",
+     "security-cyber",
+     "battery-fire-response"
+    ]
+   }
+  ],
+  "lender_investor": [
+   {
+    "q": "What evidence package (approvals status, utility letter, operator commitment) is needed before financing decisions?",
+    "considerations": [
+     "capital-cost",
+     "demand-business-case",
+     "financing-public-funding"
+    ]
+   }
+  ],
+  "local_public_works": [
+   {
+    "q": "What traffic or access study thresholds apply, and what access permits would a terminal need?",
+    "considerations": [
+     "ground-access"
+    ]
+   }
+  ]
+ },
+ "likely_community_concerns": {
+  "items": [
+   "Noise levels and flight paths",
+   "How emergency situations and battery fires are handled",
+   "Why this location rather than an airport",
+   "Traffic and parking effects"
+  ],
+  "basis": "The four themes are the concerns reported at one West Palm Beach hearing (news snippet); not a general finding."
+ }
+}
