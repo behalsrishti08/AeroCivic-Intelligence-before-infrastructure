@@ -60,7 +60,34 @@ Live AI (optional, billable): see `docs/CLOUD_RECOVERY.md`, `docs/RELEASE_READIN
 - The public deployment does not include the evidence corpus (`results/passages.jsonl`); regulatory answers there report an evidence gap.
 - Public live Gemini mode is configured and budget-capped; end-to-end public verification of a model-written answer is pending. Live mode may use up to three Gemini tool-choice steps plus one synthesis call per question.
 
-## License and attribution
-Apache-2.0, see `LICENSE`. Authors and third-party material: see `NOTICE`. Source documents belong to their publishers. Code was written with AI assistance (Claude by Anthropic); runtime AI is Gemini on Vertex AI, limited to mission interpretation, tool choice and validated synthesis.
+## Licensing, Intellectual Property & Commercial Partnerships
 
-The earlier engineering-screening module README is preserved in `docs/ENGINEERING_SCREENING_README.md`.
+AeroCivic — Intelligence Before Infrastructure — is an evidence-grounded decision intelligence platform designed for advanced air mobility, infrastructure planning and public-sector innovation.
+
+### Open-Source License
+
+The publicly released components of AeroCivic are licensed under the Apache License, Version 2.0. See `LICENSE` for applicable terms and `NOTICE` for authorship and third-party attributions.
+
+Third-party datasets, research publications and source documents remain subject to their respective ownership and licensing terms.
+
+### Commercial Opportunities
+
+AeroCivic welcomes opportunities for:
+
+- Commercial partnerships and technology integration.
+- Government and institutional pilot programs.
+- Enterprise deployments and customized solutions.
+- Research and development collaborations.
+- Infrastructure planning and decision-support applications.
+
+Future products, hosted services, proprietary extensions and enterprise capabilities may be offered under separate commercial terms.
+
+### Brand and Intellectual Property
+
+The Apache-2.0 license does not grant permission to use AeroCivic's name, logo or brand identity beyond the permissions expressly provided by the license or applicable law.
+
+### Technology and Research
+
+AeroCivic combines evidence-grounded computational models, geospatial intelligence, validated engineering methods and controlled AI-assisted reasoning. Technical methodology, dependencies and historical engineering documentation are maintained within the project documentation.
+
+For commercial inquiries, licensing discussions and strategic partnerships, please contact the project authors.
